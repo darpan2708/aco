@@ -27,6 +27,7 @@
         "drupal/date_filter": "^1.0",
         "drupal/easy_breadcrumb": "^2.0",
         "drupal/entity_reference_revisions": "^1.12",
+        "drupal/key": "^1.22",
         "drupal/menu_item_extras": "^3.1",
         "drupal/metatag": "^2.1",
         "drupal/mix": "^1.10",
