@@ -1,0 +1,33 @@
+uuid: c9265888-881f-41a8-bcaa-42a313328c71
+langcode: en
+status: true
+dependencies:
+  module:
+    - options
+    - paragraphs
+id: paragraph.field_banner_fan_color
+field_name: field_banner_fan_color
+entity_type: paragraph
+type: list_string
+settings:
+  allowed_values:
+    -
+      value: red
+      label: Red
+    -
+      value: yellow
+      label: Yellow
+    -
+      value: blue
+      label: Blue
+    -
+      value: grey
+      label: Grey
+  allowed_values_function: ''
+module: options
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

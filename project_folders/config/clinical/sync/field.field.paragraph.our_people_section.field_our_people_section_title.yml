@@ -1,0 +1,19 @@
+uuid: b47a6e4d-a068-4523-8bdd-5432c3cfc4b8
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_our_people_section_title
+    - paragraphs.paragraphs_type.our_people_section
+id: paragraph.our_people_section.field_our_people_section_title
+field_name: field_our_people_section_title
+entity_type: paragraph
+bundle: our_people_section
+label: ' Our people section Title'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

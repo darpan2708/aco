@@ -1,0 +1,10 @@
+uuid: 795f6425-5b2e-4f04-8984-6ba9d6e1a799
+langcode: en
+status: true
+dependencies: {  }
+id: video_section
+label: 'Video Section'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

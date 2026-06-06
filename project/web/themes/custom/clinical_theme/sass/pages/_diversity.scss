@@ -1,0 +1,36 @@
+@use '../vars' as *;
+
+.diversity-page {
+
+    .accordion-module {
+        .container {
+            padding: 60px 0 120px;
+        }
+
+        + .image-text-block {
+            .container {
+                padding-top: 0;
+            }
+        }
+    }
+
+
+    .image-text-block {
+        .container {
+            padding: 30px 0;
+        }
+
+        &:first-child {
+            .container {
+                padding-top: 0;
+            }
+        }
+
+        + .accordion-module {
+            .container {
+                padding: 30px 0 120px;
+            }
+        }
+    }
+
+}

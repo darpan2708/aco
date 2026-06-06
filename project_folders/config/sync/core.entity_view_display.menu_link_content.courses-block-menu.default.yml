@@ -1,0 +1,26 @@
+uuid: 26477abf-9c4b-4b34-b514-61fdec5a8caa
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.menu_link_content.courses-block-menu.field_menu_name
+    - system.menu.courses-block-menu
+id: menu_link_content.courses-block-menu.default
+targetEntityType: menu_link_content
+bundle: courses-block-menu
+mode: default
+content:
+  children:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_menu_name:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 2
+    region: content
+hidden: {  }

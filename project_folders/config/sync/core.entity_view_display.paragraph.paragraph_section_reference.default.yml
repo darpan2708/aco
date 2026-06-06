@@ -1,0 +1,24 @@
+uuid: fd4dab36-3e18-4268-8f2f-6d2b2e067ce6
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.paragraph_section_reference.field_paragraph_section_referenc
+    - paragraphs.paragraphs_type.paragraph_section_reference
+  module:
+    - entity_reference_revisions
+id: paragraph.paragraph_section_reference.default
+targetEntityType: paragraph
+bundle: paragraph_section_reference
+mode: default
+content:
+  field_paragraph_section_referenc:
+    type: entity_reference_revisions_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden: {  }

@@ -1,0 +1,19 @@
+uuid: 6c8ca64c-a6d4-41e7-ac96-4d8c80064aa2
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_cta_text
+    - node.type.news_content
+id: node.news_content.field_cta_text
+field_name: field_cta_text
+entity_type: node
+bundle: news_content
+label: 'CTA Text'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

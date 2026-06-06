@@ -1,0 +1,21 @@
+uuid: 70e20d49-0463-475a-bd16-1ea437f7a227
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_background
+    - paragraphs.paragraphs_type.cta_section
+  module:
+    - options
+id: paragraph.cta_section.field_background
+field_name: field_background
+entity_type: paragraph
+bundle: cta_section
+label: Background
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

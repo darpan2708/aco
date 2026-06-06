@@ -1,0 +1,483 @@
+{#
+/**
+ * @file
+ * Default theme implementation to display a node.
+ *
+ * Available variables:
+ * - node: The node entity with limited access to object properties and methods.
+ *   Only method names starting with "get", "has", or "is" and a few common
+ *   methods such as "id", "label", and "bundle" are available. For example:
+ *   - node.getCreatedTime() will return the node creation timestamp.
+ *   - node.hasField('field_example') returns TRUE if the node bundle includes
+ *     field_example. (This does not indicate the presence of a value in this
+ *     field.)
+ *   - node.isPublished() will return whether the node is published or not.
+ *   Calling other methods, such as node.delete(), will result in an exception.
+ *   See \Drupal\node\Entity\Node for a full list of public properties and
+ *   methods for the node object.
+ * - label: (optional) The title of the node.
+ * - content: All node items. Use {{ content }} to print them all,
+ *   or print a subset such as {{ content.field_example }}. Use
+ *   {{ content|without('field_example') }} to temporarily suppress the printing
+ *   of a given child element.
+ * - author_picture: The node author user entity, rendered using the "compact"
+ *   view mode.
+ * - metadata: Metadata for this node.
+ * - date: (optional) Themed creation date field.
+ * - author_name: (optional) Themed author name field.
+ * - url: Direct URL of the current node.
+ * - display_submitted: Whether submission information should be displayed.
+ * - attributes: HTML attributes for the containing element.
+ *   The attributes.class element may contain one or more of the following
+ *   classes:
+ *   - node: The current template type (also known as a "theming hook").
+ *   - node--type-[type]: The current node type. For example, if the node is an
+ *     "Article" it would result in "node--type-article". Note that the machine
+ *     name will often be in a short form of the human readable label.
+ *   - node--view-mode-[view_mode]: The View Mode of the node; for example, a
+ *     teaser would result in: "node--view-mode-teaser", and
+ *     full: "node--view-mode-full".
+ *   The following are controlled through the node publishing options.
+ *   - node--promoted: Appears on nodes promoted to the front page.
+ *   - node--sticky: Appears on nodes ordered above other non-sticky nodes in
+ *     teaser listings.
+ *   - node--unpublished: Appears on unpublished nodes visible only to site
+ *     admins.
+ * - title_attributes: Same as attributes, except applied to the main title
+ *   tag that appears in the template.
+ * - content_attributes: Same as attributes, except applied to the main
+ *   content tag that appears in the template.
+ * - author_attributes: Same as attributes, except applied to the author of
+ *   the node tag that appears in the template.
+ * - title_prefix: Additional output populated by modules, intended to be
+ *   displayed in front of the main title tag that appears in the template.
+ * - title_suffix: Additional output populated by modules, intended to be
+ *   displayed after the main title tag that appears in the template.
+ * - view_mode: View mode; for example, "teaser" or "full".
+ * - teaser: Flag for the teaser state. Will be true if view_mode is 'teaser'.
+ * - page: Flag for the full page state. Will be true if view_mode is 'full'.
+ * - readmore: Flag for more state. Will be true if the teaser content of the
+ *   node cannot hold the main body content.
+ * - logged_in: Flag for authenticated user status. Will be true when the
+ *   current user is a logged-in member.
+ * - is_admin: Flag for admin user status. Will be true when the current user
+ *   is an administrator.
+ *
+ * @see template_preprocess_node()
+ *
+ * @ingroup themeable
+ */
+#}
+
+
+<main class="news-detail-page">
+	<section class="big-hero-block">
+		<div class="container flex">
+
+
+			{% if node.field_banner_img|length %}
+				{% set banner_img = node.field_banner_img[0] %}
+				{% if banner_img %}
+					<img src="{{ file_url(banner_img.entity.uri.value) }}" alt="{{ banner_img.alt }}">
+				{% endif %}
+			{% endif %}
+
+
+		</div>
+	</section>
+
+
+	{{ drupal_block('system_breadcrumb_block') }}
+
+
+	<section class="content-block with-sidebar">
+		<div class="container flex-start-space-between">
+			<div class="content-body flex-column-start">
+				{% set category_entity = node.field_news_category.entity %}
+				{% if category_entity.name.value %}
+					<span class="pre-heading">{{ category_entity.name.value }}</span>
+				{% endif %}
+
+				{% if node.title.value %}
+					<h1 class="heading64">{{node.title.value}}</h1>
+				{% endif %}
+
+				{% if node.field_sub_title.value %}
+					<span class="sub-heading">{{ node.field_sub_title.value }}</span>
+				{% endif %}
+
+				{% if node.field_description.value %}
+					{{ node.field_description.value|raw }}
+				{% endif %}
+
+				{% for item in node.field_body_reference %}
+					{% set paragraph = item.entity %}
+
+
+					{% if paragraph.bundle() == 'description_section' %}
+						{% if paragraph.field_body_title.value %}
+							<h1 class="heading64">{{paragraph.field_body_title.value}}</h1>
+						{% endif %}
+
+						{% if paragraph.field_body_subtitle.value %}
+							<span class="sub-heading">{{ paragraph.field_body_subtitle.value }}</span>
+						{% endif %}
+
+						{% if paragraph.field_body_description.value %}
+							{{ paragraph.field_body_description.value|raw }}
+						{% endif %}
+
+
+					{% endif %}
+
+
+					{% if paragraph.bundle() == 'image_section' %}
+
+						<figure>
+							{% if paragraph.field_body_image|length %}
+								{% set banner_img = paragraph.field_body_image[0] %}
+								{% if banner_img %}
+									<img src="{{ file_url(banner_img.entity.uri.value) }}" alt="{{ banner_img.alt }}">
+								{% endif %}
+							{% endif %}
+							{% if paragraph.field_body_image_caption.value %}
+								<figcaption>{{ paragraph.field_body_image_caption.value|raw }}</figcaption>
+							{% endif %}
+						</figure>
+
+					{% endif %}
+
+
+					{% if paragraph.bundle() == 'block_quote_section' %}
+						{% if paragraph.field_description.value %}
+							<blockquote>
+								{{ paragraph.field_description.value|raw }}
+							</blockquote>
+						{% endif %}
+					{% endif %}
+
+
+					{% if paragraph.bundle() == 'researcher_section' %}
+						{% set research_entity = paragraph.field_researcher %}
+						{% if research_entity is not empty %}
+							<div class="list-cards flex-column">
+								<h4 class="heading30">{{paragraph.field_title.value}}</h4>
+								<div class="list-cards-wrap flex-column">
+									{% for item in research_entity %}
+										{% set researcher_data = item.entity %}
+										{% if researcher_data %}
+											<div class="list-card-item flex-center">
+
+
+												{% if researcher_data.field_researcher_image|length %}
+													{% set banner_img = researcher_data.field_researcher_image[0] %}
+													{% if banner_img %}
+														<div class="image-wrap">
+
+															<img src="{{ file_url(banner_img.entity.uri.value) }}" alt="{{ banner_img.alt }}">
+														</div>
+
+													{% endif %}
+												{% endif %}
+
+												<div class="list-card-text">
+													{% if researcher_data.name.value is not empty %}
+														<h5 class="heading25">{{ researcher_data.name.value }}</h5>
+													{% endif %}
+													{% if researcher_data.description.value %}
+														{{ researcher_data.description.value|raw }}
+													{% endif %}
+												</div>
+											</div>
+										{% endif %}
+									{% endfor %}
+								</div>
+							</div>
+						{% endif %}
+					{% endif %}
+
+
+					{% if paragraph.bundle() == 'supported_by_section' %}
+						{% set image_entities = paragraph.field_support_img %}
+						{% if image_entities|length > 0 %}
+							<div class="partners-wrap flex-column-start">
+								<h4 class="heading30">{{paragraph.field_title.value}}</h4>
+								<div class="partners-carousel swiper carousel nav-center">
+									<div class="swiper-wrapper">
+										{% for item in image_entities %}
+											{% if item is not empty %}
+												{% set banner_img = item.entity %}
+												{% if banner_img %}
+													<div class="partners-item swiper-slide flex-column">
+														<img src="{{ file_url(banner_img.fileuri) }}" alt="{{ item.alt is not empty ? item.alt : 'support image' }}">
+													</div>
+												{% endif %}
+											{% endif %}
+										{% endfor %}
+									</div>
+									<div class="swiper-pagination"></div>
+									<div class="swiper-nav">
+										<div class="swiper-button-prev"></div>
+										<div class="swiper-button-next"></div>
+									</div>
+								</div>
+							</div>
+						{% endif %}
+					{% endif %}
+
+					{% if paragraph.bundle() == 'accordion_reference' %}
+						<div class="accordions-wrap">
+							{% for item in paragraph.field_accordion_reference %}
+								{% set accordion_entity = item.entity %}
+								{% if accordion_entity %}
+									{% set title = accordion_entity.field_title.value|default('')|trim %}
+									{% set description = accordion_entity.field_description.value|default('')|trim %}
+
+									{# Check if any image or video section exists #}
+									{% set has_media = false %}
+									{% for accordion_paragraph_reference in accordion_entity.field_accordion_paragraph %}
+										{% set accordion_paragraph = accordion_paragraph_reference.entity %}
+										{% if accordion_paragraph.bundle() in ['video_section', 'image_section', 'card_paragraph', 'link_paragraph', 'pdf_links'] %}
+											{% set has_media = true %}
+										{% endif %}
+									{% endfor %}
+
+									{# Render accordion item if title, description, or media exist #}
+									{% if title or description or has_media %}
+										<div class="accordion-item">
+											{% if title %}
+												<label class="acc-title">{{ title }}</label>
+											{% endif %}
+											<div class="acc-content">
+												<div>
+													{% if description %}
+														{{ description|raw }}
+													{% endif %}
+
+													{% for accordion_paragraph_reference in accordion_entity.field_accordion_paragraph %}
+														{% set accordion_paragraph = accordion_paragraph_reference.entity %}
+
+														{% if accordion_paragraph.bundle() == 'video_section' and accordion_paragraph.field_video_text.value is not empty %}
+															<figure>
+																{{ accordion_paragraph.field_video_text.value|raw }}
+																{% if accordion_paragraph.field_body_video_caption.value %}
+																	<figcaption>{{ accordion_paragraph.field_body_video_caption.value|raw }}</figcaption>
+																{% endif %}
+															</figure>
+														{% endif %}
+
+
+														{% if accordion_paragraph.bundle() == 'link_paragraph' and accordion_paragraph.field_link_reference|length > 0 %}
+															<a href="{{ accordion_paragraph.field_link_reference.0.url }}" class="btn btn-primary">{{ accordion_paragraph.field_link_reference.title }}</a>
+														{% endif %}
+
+														{% if accordion_paragraph.bundle() == 'pdf_links' %}
+															{% if accordion_paragraph.field_pdf.0 %}
+																{% set pdf_entity = accordion_paragraph.field_pdf.0.entity %}
+																{% if pdf_entity %}
+																	{% set file_uri = pdf_entity.field_media_document.entity.uri.value %}
+																	<a href="{{ file_url(file_uri) }}" class="btn btn-primary" target="_blank">
+																		{{accordion_paragraph.field_title.value|raw}}
+																	</a>
+																{% endif %}
+															{% endif %}
+														{% endif %}
+
+
+														{% if accordion_paragraph.bundle() == 'image_section' and accordion_paragraph.field_body_image|length > 0 %}
+															{% set banner_img = accordion_paragraph.field_body_image[0].entity %}
+															{% if banner_img and banner_img.uri.value is not empty %}
+																<figure>
+																	<img src="{{ file_url(banner_img.uri.value) }}" alt="{{ banner_img.alt|default('') }}">
+																	{% if accordion_paragraph.field_body_image_caption.value %}
+																		<figcaption>{{ accordion_paragraph.field_body_image_caption.value|raw }}</figcaption>
+																	{% endif %}
+																</figure>
+															{% endif %}
+														{% endif %}
+
+
+														{% if accordion_paragraph.bundle() == 'card_paragraph' %}
+
+															<section class="image-text-block reverse">
+																<div class="container flex-center-space-between">
+
+																	{% if accordion_paragraph.field_image_placement.value == "left" %}
+
+																		<div class="image-wrap">
+																			{% set accordion_image_entity = accordion_paragraph.field_image.entity %}
+																			{% set accordion_media_entity = accordion_image_entity.field_media_image.entity %}
+																			<img src="{{file_url(accordion_media_entity.uri.value)}}" alt="Image">
+																		</div>
+
+																	{% endif %}
+
+																	<div class="text-block-content flex-column-start">
+
+																		{% if accordion_paragraph.field_title.value is not empty %}
+																			<h4 class="heading42">{{accordion_paragraph.field_title.value}}</h4>
+																		{% endif %}
+
+																		{% if accordion_paragraph.field_description.value is not empty %}
+																			{{accordion_paragraph.field_description.value|raw}}
+																		{% endif %}
+
+																		{% if accordion_paragraph.field_link.0.url is not empty %}
+																			<a href="{{accordion_paragraph.field_link.0.url}}" class="btn btn-primary">{{accordion_paragraph.field_link.title}}</a>
+																		{% endif %}
+
+																	</div>
+
+
+																	{% if accordion_paragraph.field_image_placement.value == "right" %}
+
+																		<div class="image-wrap">
+																			{% set accordion_image_entity = accordion_paragraph.field_image.entity %}
+																			{% set accordion_media_entity = accordion_image_entity.field_media_image.entity %}
+																			<img src="{{file_url(accordion_media_entity.uri.value)}}" alt="Image">
+																		</div>
+
+																	{% endif %}
+
+
+																</div>
+															</section>
+														{% endif %}
+
+
+													{% endfor %}
+
+												</div>
+											</div>
+										</div>
+										<!-- Accordion Item -->
+									{% endif %}
+								{% endif %}
+							{% endfor %}
+						</div>
+						<!-- Accordion Wrap -->
+					{% endif %}
+
+					{% if paragraph.bundle() == 'video_section' %}
+
+
+						<figure>
+
+							{{paragraph.field_video_text.value|raw}}
+
+							{% if paragraph.field_body_video_caption.value %}
+								<figcaption>{{ paragraph.field_body_video_caption.value|raw }}</figcaption>
+							{% endif %}
+						</figure>
+
+
+					{% endif %}
+
+
+				{% endfor %}
+
+
+			</div>
+
+			<aside class="sidebar flex-column">
+				<div class="event-data flex-column">
+					{% if node.field_author_name.value is not empty or node.field_published_date.value is not empty %}
+						<div class="event-info-wrap flex-column">
+							{% if node.field_author_name.value is not empty %}
+								<div class="info-block flex-column">
+									<span>Author</span>
+									<p>{{ node.field_author_name.value }}</p>
+								</div>
+							{% endif %}
+
+							{% if node.field_published_date.value is not empty %}
+								<div class="info-block flex-column">
+									<span>Published</span>
+									<p>{{ node.field_published_date.value| date('d/m/Y') }}</p>
+								</div>
+							{% endif %}
+						</div>
+					{% endif %}
+
+
+					{% set related_tags_reference = node.field_related_tags %}
+					{% if related_tags_reference is not empty %}
+						<div class="tags-wrap list-wrap flex flex-wrap">
+							{% for item in related_tags_reference %}
+								{% set related_tags = item.entity %}
+								{% if related_tags %}
+									<span class="related-tag">{{ related_tags.name.value }}</span>
+								{% endif %}
+							{% endfor %}
+						</div>
+					{% endif %}
+
+
+					{% if node.field_cta_text.value is not empty and node.field_cta_link.uri is not empty %}
+						<div class="cta-block flex-column-center">
+							<h5 class="heading25">{{ node.field_cta_text.value }}</h5>
+							<a href="{{ node.field_cta_link.0.url }}" class="btn btn-primary">{{ node.field_cta_link.title }}</a>
+						</div>
+					{% endif %}
+
+				</div>
+			</aside>
+		</div>
+	</section>
+
+
+	{% set related_news_reference = node.field_related_news %}
+	{% if related_news_reference|length > 0 %}
+		<section class="news-block">
+			<div class="container flex-column-start">
+				<h2 class="heading64">Related News</h2>
+				<div class="news-carousel swiper carousel nav-center">
+					<div class="swiper-wrapper">
+						{% for item in related_news_reference %}
+							{% set related_news = item.entity %}
+							{% if related_news %}
+								<a href="{{ path('entity.node.canonical', {'node': related_news.id()}) }}" class="collection-item swiper-slide flex-column">
+									<div class="image-wrap">
+
+										{% if related_news.field_banner_img|length %}
+											{% set banner_img = related_news.field_banner_img[0] %}
+											{% if banner_img %}
+												<img src="{{ file_url(banner_img.entity.uri.value) }}" alt="{{ banner_img.alt }}">
+											{% endif %}
+										{% endif %}
+
+									</div>
+									<div class="content-wrap flex-column-start">
+										<div class="tags-wrap flex flex-start-space-between">
+											{% set news_category = related_news.field_news_category.entity %}
+											<span class="tag">{{news_category.name.value}}</span>
+										</div>
+										<h4 class="heading25">{{related_news.title.value}}</h4>
+										<span class="date category">{{related_news.field_published_date.value|date('F, Y')}}</span>
+										{% set description = related_news.field_description.value %}
+										{% if description is not iterable %}
+											{% set trimmed_description = description|striptags|slice(0, 65) %}
+										{% else %}
+											{% set trimmed_description = description|first|striptags|slice(0, 65) %}
+										{% endif %}
+
+										<p>{{ trimmed_description }}
+											{% if description|length > 65 %}...
+											{% endif %}
+										</p>
+										<span class="more-link">View</span>
+									</div>
+								</a>
+							{% endif %}
+						{% endfor %}
+					</div>
+					<div class="swiper-pagination"></div>
+					<div class="swiper-nav">
+						<div class="swiper-button-prev"></div>
+						<div class="swiper-button-next"></div>
+					</div>
+				</div>
+			</div>
+		</section>
+	{% endif %}
+</main>

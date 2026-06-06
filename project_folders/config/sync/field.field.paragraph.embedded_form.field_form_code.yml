@@ -1,0 +1,26 @@
+uuid: b4330bc6-b2e4-4801-b573-19f744fc69c3
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_form_code
+    - filter.format.full_html
+    - filter.format.plain_text
+    - paragraphs.paragraphs_type.embedded_form
+  module:
+    - text
+id: paragraph.embedded_form.field_form_code
+field_name: field_form_code
+entity_type: paragraph
+bundle: embedded_form
+label: 'Form Code'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats:
+    - full_html
+    - plain_text
+field_type: text_long

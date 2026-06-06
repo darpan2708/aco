@@ -1,0 +1,51 @@
+uuid: 5589393d-6736-4d18-8f4f-0e6b835d87ab
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.webform_paragraph.field_section_id
+    - field.field.paragraph.webform_paragraph.field_webform
+    - field.field.paragraph.webform_paragraph.field_webform_description
+    - field.field.paragraph.webform_paragraph.field_webform_title
+    - paragraphs.paragraphs_type.webform_paragraph
+  module:
+    - text
+    - webform
+id: paragraph.webform_paragraph.default
+targetEntityType: paragraph
+bundle: webform_paragraph
+mode: default
+content:
+  field_section_id:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_webform:
+    type: webform_entity_reference_entity_view
+    label: above
+    settings:
+      source_entity: true
+      lazy: false
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_webform_description:
+    type: text_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_webform_title:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 1
+    region: content
+hidden: {  }

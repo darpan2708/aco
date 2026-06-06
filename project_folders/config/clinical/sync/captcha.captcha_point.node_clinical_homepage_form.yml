@@ -1,0 +1,7 @@
+uuid: 45bc31e8-f36e-43df-8cdf-fadb407a8ccb
+langcode: en
+status: false
+dependencies: {  }
+formId: node_clinical_homepage_form
+captchaType: default
+label: node_clinical_homepage_form

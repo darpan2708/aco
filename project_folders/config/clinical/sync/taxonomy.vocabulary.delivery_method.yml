@@ -1,0 +1,9 @@
+uuid: 6e825722-7ce3-4063-bead-8d09d414e040
+langcode: en
+status: true
+dependencies: {  }
+name: 'Delivery Method'
+vid: delivery_method
+description: null
+weight: 0
+new_revision: false

@@ -1,0 +1,10 @@
+uuid: 6c2f5493-b9b2-4674-8ed4-906959b41ece
+langcode: en
+status: true
+dependencies: {  }
+id: pdf
+label: PDF
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

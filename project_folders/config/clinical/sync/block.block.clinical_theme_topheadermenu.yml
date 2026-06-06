@@ -1,0 +1,25 @@
+uuid: aad501fc-50a8-4a73-ae7b-0f192511a8f2
+langcode: en
+status: false
+dependencies:
+  config:
+    - system.menu.top-header-menu
+  module:
+    - system
+  theme:
+    - clinical_theme
+id: clinical_theme_topheadermenu
+theme: clinical_theme
+region: header
+weight: 0
+provider: null
+plugin: 'system_menu_block:top-header-menu'
+settings:
+  id: 'system_menu_block:top-header-menu'
+  label: 'Top Header Menu'
+  label_display: visible
+  provider: system
+  level: 1
+  depth: 0
+  expand_all_items: false
+visibility: {  }

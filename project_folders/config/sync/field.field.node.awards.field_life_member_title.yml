@@ -1,0 +1,24 @@
+uuid: 9573b1c4-0cc2-4a9d-9238-6ea34762f2bc
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_life_member_title
+    - filter.format.plain_text
+    - node.type.awards
+  module:
+    - text
+id: node.awards.field_life_member_title
+field_name: field_life_member_title
+entity_type: node
+bundle: awards
+label: 'Life Member Title'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats:
+    - plain_text
+field_type: text_long

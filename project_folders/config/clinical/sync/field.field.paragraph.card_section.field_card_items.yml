@@ -1,0 +1,61 @@
+uuid: 58b5252b-346a-4390-9858-98d4cc12ab29
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_card_items
+    - paragraphs.paragraphs_type.card_items
+    - paragraphs.paragraphs_type.card_section
+  module:
+    - entity_reference_revisions
+id: paragraph.card_section.field_card_items
+field_name: field_card_items
+entity_type: paragraph
+bundle: card_section
+label: 'Card Items'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      card_items: card_items
+    negate: 0
+    target_bundles_drag_drop:
+      about_us_our_mission:
+        weight: 12
+        enabled: false
+      aco_programs:
+        weight: 13
+        enabled: false
+      banner_paragraph_type:
+        weight: 14
+        enabled: false
+      card_items:
+        weight: 15
+        enabled: true
+      card_section:
+        weight: 16
+        enabled: false
+      cta_section:
+        weight: 17
+        enabled: false
+      get_involved:
+        weight: 18
+        enabled: false
+      hear_from_optometrists:
+        weight: 19
+        enabled: false
+      our_mission_items:
+        weight: 20
+        enabled: false
+      paragraph_section:
+        weight: 21
+        enabled: false
+      sign_up_section:
+        weight: 22
+        enabled: false
+field_type: entity_reference_revisions

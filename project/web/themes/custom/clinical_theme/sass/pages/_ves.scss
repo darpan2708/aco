@@ -1,0 +1,22 @@
+@use '../vars' as *;
+
+
+.ves-tier2-page {
+    section:not(.testimonials-slider-block):not(.cta-block):not(.hero-block) {
+        .container {
+            padding: 30px 0;
+        }
+    }
+
+    section.location-finder-block.location-finder-block {
+        .container {
+            padding: 0;
+        }
+    }
+    
+    .feature-products-block {
+        .container {
+            padding: 30px 0 60px;
+        }
+    }
+}

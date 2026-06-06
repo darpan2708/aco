@@ -1,0 +1,10 @@
+uuid: acae4d1b-abf9-4e7a-a103-e0a0bd00c0c1
+langcode: en
+status: true
+dependencies: {  }
+id: contact_listing_card
+label: 'Contact Listing Card'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

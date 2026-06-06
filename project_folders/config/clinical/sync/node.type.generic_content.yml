@@ -1,0 +1,17 @@
+uuid: d2687dc8-b59a-4e79-b336-3e02ba3500a8
+langcode: en
+status: true
+dependencies:
+  module:
+    - menu_ui
+third_party_settings:
+  menu_ui:
+    available_menus: {  }
+    parent: ''
+name: 'Generic Content'
+type: generic_content
+description: null
+help: null
+new_revision: true
+preview_mode: 1
+display_submitted: true

@@ -1,0 +1,24 @@
+uuid: 360fc706-122e-48e5-8de4-2041df1ed8dc
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.clinical_tier_1.field_meta_tag
+    - field.field.node.clinical_tier_1.field_tier_1_blocks
+    - node.type.clinical_tier_1
+  module:
+    - user
+id: node.clinical_tier_1.teaser
+targetEntityType: node
+bundle: clinical_tier_1
+mode: teaser
+content:
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  field_meta_tag: true
+  field_tier_1_blocks: true

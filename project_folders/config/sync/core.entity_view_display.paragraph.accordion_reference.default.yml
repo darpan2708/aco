@@ -1,0 +1,42 @@
+uuid: fed8240c-494c-4b07-befe-f32ce85ddcb0
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.accordion_reference.field_accordion_description
+    - field.field.paragraph.accordion_reference.field_accordion_reference
+    - field.field.paragraph.accordion_reference.field_accordion_section_title
+    - paragraphs.paragraphs_type.accordion_reference
+  module:
+    - entity_reference_revisions
+    - text
+id: paragraph.accordion_reference.default
+targetEntityType: paragraph
+bundle: accordion_reference
+mode: default
+content:
+  field_accordion_description:
+    type: text_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_accordion_reference:
+    type: entity_reference_revisions_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_accordion_section_title:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden: {  }

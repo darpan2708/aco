@@ -1,0 +1,23 @@
+uuid: f3ebcb83-14ba-4c49-b95e-dedff662437b
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_view
+    - paragraphs.paragraphs_type.view_paragraph
+id: paragraph.view_paragraph.field_view
+field_name: field_view
+entity_type: paragraph
+bundle: view_paragraph
+label: View
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:view'
+  handler_settings:
+    target_bundles: null
+    auto_create: false
+field_type: entity_reference

@@ -1,0 +1,22 @@
+uuid: 45d02390-d802-4e82-b892-6dd8b3a77f28
+langcode: en
+status: false
+dependencies:
+  module:
+    - system
+  theme:
+    - clinical_theme
+_core:
+  default_config_hash: erQSEZF2XUjNmgTl0uNRBzmg18ZGXwUcw2FhApoeuHk
+id: clinical_theme_content
+theme: clinical_theme
+region: content
+weight: 0
+provider: null
+plugin: system_main_block
+settings:
+  id: system_main_block
+  label: 'Main page content'
+  label_display: '0'
+  provider: system
+visibility: {  }

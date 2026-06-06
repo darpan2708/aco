@@ -1,0 +1,40 @@
+uuid: d9ab669a-4a53-4665-94e5-b3fe3b917ab6
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_aco_programs
+    - node.type.education_page
+    - paragraphs.paragraphs_type.aco_programs
+  module:
+    - entity_reference_revisions
+id: node.education_page.field_aco_programs
+field_name: field_aco_programs
+entity_type: node
+bundle: education_page
+label: 'ACO Education Programs'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      aco_programs: aco_programs
+    negate: 0
+    target_bundles_drag_drop:
+      aco_programs:
+        weight: 3
+        enabled: true
+      banner_paragraph_type:
+        weight: 4
+        enabled: false
+      don_t_take_it_from_us:
+        weight: 7
+        enabled: false
+      get_involved:
+        weight: 8
+        enabled: false
+field_type: entity_reference_revisions

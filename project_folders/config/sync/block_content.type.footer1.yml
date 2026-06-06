@@ -1,0 +1,8 @@
+uuid: 1a106764-b432-4e7e-9f98-ca3d75e35ed1
+langcode: en
+status: true
+dependencies: {  }
+id: footer1
+label: Footer1
+revision: false
+description: null

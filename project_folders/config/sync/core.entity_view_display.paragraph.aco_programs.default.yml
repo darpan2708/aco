@@ -1,0 +1,55 @@
+uuid: cc014a3a-636c-4b67-acff-acce169db356
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.aco_programs.field_aco_programs_description
+    - field.field.paragraph.aco_programs.field_aco_programs_image
+    - field.field.paragraph.aco_programs.field_aco_programs_link
+    - field.field.paragraph.aco_programs.field_aco_programs_title
+    - paragraphs.paragraphs_type.aco_programs
+  module:
+    - link
+    - text
+id: paragraph.aco_programs.default
+targetEntityType: paragraph
+bundle: aco_programs
+mode: default
+content:
+  field_aco_programs_description:
+    type: text_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_aco_programs_image:
+    type: entity_reference_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: false
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  field_aco_programs_link:
+    type: link
+    label: above
+    settings:
+      trim_length: 80
+      url_only: false
+      url_plain: false
+      rel: ''
+      target: ''
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_aco_programs_title:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden: {  }

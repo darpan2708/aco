@@ -1,0 +1,34 @@
+uuid: deda9d2c-be49-4194-816b-ba9f7eff7050
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.yearly_award.field_award_name
+    - field.field.paragraph.yearly_award.field_member_name
+    - paragraphs.paragraphs_type.yearly_award
+  module:
+    - text
+id: paragraph.yearly_award.default
+targetEntityType: paragraph
+bundle: yearly_award
+mode: default
+content:
+  field_award_name:
+    type: text_textarea
+    weight: 1
+    region: content
+    settings:
+      rows: 5
+      placeholder: ''
+    third_party_settings: {  }
+  field_member_name:
+    type: text_textarea
+    weight: 1
+    region: content
+    settings:
+      rows: 5
+      placeholder: ''
+    third_party_settings: {  }
+hidden:
+  created: true
+  status: true

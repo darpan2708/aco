@@ -1,0 +1,21 @@
+uuid: 304c040f-2cdb-4347-8d5e-de0d99284e44
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_meta_tag
+    - node.type.generic_structure
+  module:
+    - metatag
+id: node.generic_structure.field_meta_tag
+field_name: field_meta_tag
+entity_type: node
+bundle: generic_structure
+label: 'Meta Tag'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: metatag

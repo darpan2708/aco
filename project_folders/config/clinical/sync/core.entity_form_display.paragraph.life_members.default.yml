@@ -1,0 +1,25 @@
+uuid: 33d651aa-5065-4113-9ae6-2c5e03a63d06
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.life_members.field_life_members
+    - paragraphs.paragraphs_type.life_members
+  module:
+    - text
+id: paragraph.life_members.default
+targetEntityType: paragraph
+bundle: life_members
+mode: default
+content:
+  field_life_members:
+    type: text_textarea
+    weight: 0
+    region: content
+    settings:
+      rows: 5
+      placeholder: ''
+    third_party_settings: {  }
+hidden:
+  created: true
+  status: true

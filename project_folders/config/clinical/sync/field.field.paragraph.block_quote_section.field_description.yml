@@ -1,0 +1,26 @@
+uuid: ab9b8133-8a53-4497-b2bb-7b743c9ad7af
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_description
+    - filter.format.basic_html
+    - filter.format.full_html
+    - paragraphs.paragraphs_type.block_quote_section
+  module:
+    - text
+id: paragraph.block_quote_section.field_description
+field_name: field_description
+entity_type: paragraph
+bundle: block_quote_section
+label: 'Block Quote'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats:
+    - basic_html
+    - full_html
+field_type: text_long

@@ -1,0 +1,51 @@
+uuid: 7511e746-661e-4cc8-bf0a-c34dcd9e2a09
+dependencies:
+  module:
+    - block
+    - text
+    - user
+entity:
+  id:
+    -
+      value: 6
+  uuid:
+    -
+      value: 7511e746-661e-4cc8-bf0a-c34dcd9e2a09
+  revision_id:
+    -
+      value: 6
+  langcode:
+    -
+      value: en
+  type:
+    -
+      target_id: main_menu_block
+      target_type: block_content_type
+      target_uuid: 02c8f61f-463d-421c-b00a-98bd16131b01
+  revision_created:
+    -
+      value: '2025-01-31T12:37:25+00:00'
+      format: 'Y-m-d\TH:i:sP'
+  revision_user: {  }
+  status:
+    -
+      value: true
+  info:
+    -
+      value: 'Main Header Block'
+  changed:
+    -
+      value: '2025-01-31T12:37:25+00:00'
+      format: 'Y-m-d\TH:i:sP'
+  reusable:
+    -
+      value: true
+  default_langcode:
+    -
+      value: true
+  revision_translation_affected:
+    -
+      value: true
+  field_menu: {  }
+  field_referenced_block: {  }
+  field_top_header_menu: {  }

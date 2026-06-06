@@ -1,0 +1,40 @@
+uuid: 1ef683eb-9c51-4da9-bcfa-d565ea13ec1d
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.error_page.field_about_us_cta
+    - field.field.node.error_page.field_image_blocks
+    - node.type.error_page
+  module:
+    - entity_reference_revisions
+    - user
+id: node.error_page.default
+targetEntityType: node
+bundle: error_page
+mode: default
+content:
+  field_about_us_cta:
+    type: entity_reference_revisions_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 103
+    region: content
+  field_image_blocks:
+    type: entity_reference_revisions_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 103
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden: {  }

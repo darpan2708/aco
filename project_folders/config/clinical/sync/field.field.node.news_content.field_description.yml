@@ -1,0 +1,26 @@
+uuid: e8df96bc-f1df-4117-8497-077b9a7c1d44
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_description
+    - filter.format.basic_html
+    - filter.format.full_html
+    - node.type.news_content
+  module:
+    - text
+id: node.news_content.field_description
+field_name: field_description
+entity_type: node
+bundle: news_content
+label: Description
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats:
+    - basic_html
+    - full_html
+field_type: text_long

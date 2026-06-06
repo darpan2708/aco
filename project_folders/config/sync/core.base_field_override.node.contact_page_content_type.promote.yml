@@ -1,0 +1,22 @@
+uuid: 8f3e481d-8cda-49a0-a8c5-4db3544efb14
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.contact_page_content_type
+id: node.contact_page_content_type.promote
+field_name: promote
+entity_type: node
+bundle: contact_page_content_type
+label: 'Promoted to front page'
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

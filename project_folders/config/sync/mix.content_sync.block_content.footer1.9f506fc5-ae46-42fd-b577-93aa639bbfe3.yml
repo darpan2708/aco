@@ -1,0 +1,70 @@
+uuid: 9f506fc5-ae46-42fd-b577-93aa639bbfe3
+dependencies:
+  module:
+    - block
+    - text
+    - user
+entity:
+  id:
+    -
+      value: 7
+  uuid:
+    -
+      value: 9f506fc5-ae46-42fd-b577-93aa639bbfe3
+  revision_id:
+    -
+      value: 7
+  langcode:
+    -
+      value: en
+  type:
+    -
+      target_id: footer1
+      target_type: block_content_type
+      target_uuid: 1a106764-b432-4e7e-9f98-ca3d75e35ed1
+  revision_created:
+    -
+      value: '2024-12-23T09:28:31+00:00'
+      format: 'Y-m-d\TH:i:sP'
+  revision_user: {  }
+  status:
+    -
+      value: true
+  info:
+    -
+      value: 'Footer 1'
+  changed:
+    -
+      value: '2024-12-23T12:47:02+00:00'
+      format: 'Y-m-d\TH:i:sP'
+  reusable:
+    -
+      value: true
+  default_langcode:
+    -
+      value: true
+  revision_translation_affected:
+    -
+      value: true
+  field_aco_eye_health_menu:
+    -
+      target_id: aco-eye-health
+      target_type: menu
+      target_uuid: 72036ae7-5f34-43ec-a6a2-b1fa7ca34c21
+  field_australian_college_of_opto:
+    -
+      target_id: australian-college-of-optometry
+      target_type: menu
+      target_uuid: 86d4d74b-900d-4667-a251-5000b2318eb0
+  field_footer_logo_1:
+    -
+      target_id: 1
+      target_type: media
+      target_uuid: 453d8205-d8c0-41f5-8ba2-fd1bc0547eae
+      url: /media/1/edit
+  field_footer_logo_2:
+    -
+      target_id: 2
+      target_type: media
+      target_uuid: eeb199a4-50af-4d1b-a061-2741dcfe7e83
+      url: /media/2/edit

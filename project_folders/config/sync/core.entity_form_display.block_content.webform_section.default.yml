@@ -1,0 +1,51 @@
+uuid: 11347df4-2eb7-4393-b562-27b9f001123b
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.webform_section
+    - field.field.block_content.webform_section.field_description
+    - field.field.block_content.webform_section.field_title
+    - field.field.block_content.webform_section.field_webform_img
+    - image.style.thumbnail
+  module:
+    - image
+    - text
+id: block_content.webform_section.default
+targetEntityType: block_content
+bundle: webform_section
+mode: default
+content:
+  field_description:
+    type: text_textarea
+    weight: 27
+    region: content
+    settings:
+      rows: 5
+      placeholder: ''
+    third_party_settings: {  }
+  field_title:
+    type: string_textfield
+    weight: 26
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_webform_img:
+    type: image_image
+    weight: 28
+    region: content
+    settings:
+      progress_indicator: throbber
+      preview_image_style: thumbnail
+    third_party_settings: {  }
+  info:
+    type: string_textfield
+    weight: -5
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+hidden: {  }

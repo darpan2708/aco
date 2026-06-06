@@ -1,0 +1,19 @@
+uuid: 67c348ca-fae9-45a4-a2d4-47bd3468f9b1
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.menu_link_content.field_menu_description
+    - system.menu.sign-up
+id: menu_link_content.sign-up.field_menu_description
+field_name: field_menu_description
+entity_type: menu_link_content
+bundle: sign-up
+label: Description
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

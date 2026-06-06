@@ -1,0 +1,21 @@
+uuid: 9d4abd6b-ccf7-4660-a509-93e9ef52f239
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_carousel
+    - paragraphs.paragraphs_type.feature_card_section
+  module:
+    - options
+id: paragraph.feature_card_section.field_carousel
+field_name: field_carousel
+entity_type: paragraph
+bundle: feature_card_section
+label: Carousel
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

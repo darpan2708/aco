@@ -1,0 +1,29 @@
+uuid: ba6542f2-0fcb-4859-869e-e50059d2bec8
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.footer_3
+    - block_content.type.help_block
+    - field.storage.block_content.field_foooter_3_help_section
+id: block_content.footer_3.field_foooter_3_help_section
+field_name: field_foooter_3_help_section
+entity_type: block_content
+bundle: footer_3
+label: 'Foooter 3 Help Section'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:block_content'
+  handler_settings:
+    target_bundles:
+      help_block: help_block
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

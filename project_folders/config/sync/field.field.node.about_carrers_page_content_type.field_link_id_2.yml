@@ -1,0 +1,19 @@
+uuid: afb7abc2-d4d2-4c96-845a-878e6d10af6b
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_link_id_2
+    - node.type.about_carrers_page_content_type
+id: node.about_carrers_page_content_type.field_link_id_2
+field_name: field_link_id_2
+entity_type: node
+bundle: about_carrers_page_content_type
+label: 'Link ID 2'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

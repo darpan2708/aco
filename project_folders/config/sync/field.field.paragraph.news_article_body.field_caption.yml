@@ -1,0 +1,26 @@
+uuid: bcf8863d-3eeb-4abc-acaa-8f965163a2d5
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_caption
+    - filter.format.basic_html
+    - filter.format.full_html
+    - paragraphs.paragraphs_type.news_article_body
+  module:
+    - text
+id: paragraph.news_article_body.field_caption
+field_name: field_caption
+entity_type: paragraph
+bundle: news_article_body
+label: Caption
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats:
+    - basic_html
+    - full_html
+field_type: text_long

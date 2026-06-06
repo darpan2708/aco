@@ -1,0 +1,86 @@
+uuid: 2cf27d4d-f2f8-47a7-871d-996fb487fd5f
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.generic_structure.body
+    - field.field.node.generic_structure.field_banner
+    - field.field.node.generic_structure.field_banner_frame_color
+    - field.field.node.generic_structure.field_generic_reference
+    - field.field.node.generic_structure.field_main_tag_class
+    - field.field.node.generic_structure.field_meta_tag
+    - field.field.node.generic_structure.field_quick_links_boolean
+    - node.type.generic_structure
+  module:
+    - entity_reference_revisions
+    - metatag
+    - options
+    - text
+    - user
+id: node.generic_structure.default
+targetEntityType: node
+bundle: generic_structure
+mode: default
+content:
+  body:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 101
+    region: content
+  field_banner:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 109
+    region: content
+  field_banner_frame_color:
+    type: list_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 113
+    region: content
+  field_generic_reference:
+    type: entity_reference_revisions_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 110
+    region: content
+  field_main_tag_class:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 112
+    region: content
+  field_meta_tag:
+    type: metatag_empty_formatter
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 114
+    region: content
+  field_quick_links_boolean:
+    type: boolean
+    label: above
+    settings:
+      format: default
+      format_custom_false: ''
+      format_custom_true: ''
+    third_party_settings: {  }
+    weight: 111
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden: {  }

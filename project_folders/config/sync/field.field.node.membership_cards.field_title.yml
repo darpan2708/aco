@@ -1,0 +1,19 @@
+uuid: 12f53d8c-2c1a-42dc-9363-028b21d9daa4
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_title
+    - node.type.membership_cards
+id: node.membership_cards.field_title
+field_name: field_title
+entity_type: node
+bundle: membership_cards
+label: Title
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

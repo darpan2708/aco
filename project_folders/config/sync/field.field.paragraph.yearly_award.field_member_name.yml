@@ -1,0 +1,24 @@
+uuid: 024422b1-522c-4ccf-91aa-a6ba8497a5ba
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_member_name
+    - filter.format.plain_text
+    - paragraphs.paragraphs_type.yearly_award
+  module:
+    - text
+id: paragraph.yearly_award.field_member_name
+field_name: field_member_name
+entity_type: paragraph
+bundle: yearly_award
+label: 'Member Name'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats:
+    - plain_text
+field_type: text_long

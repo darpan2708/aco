@@ -1,0 +1,58 @@
+uuid: a6c09323-0443-4854-bee0-eb6a027b6740
+dependencies:
+  module:
+    - block
+    - text
+    - user
+entity:
+  id:
+    -
+      value: 9
+  uuid:
+    -
+      value: a6c09323-0443-4854-bee0-eb6a027b6740
+  revision_id:
+    -
+      value: 9
+  langcode:
+    -
+      value: en
+  type:
+    -
+      target_id: footer_3
+      target_type: block_content_type
+      target_uuid: 13638129-c6eb-4a4b-ac15-ece7e0407698
+  revision_created:
+    -
+      value: '2025-01-31T12:38:03+00:00'
+      format: 'Y-m-d\TH:i:sP'
+  revision_user: {  }
+  status:
+    -
+      value: true
+  info:
+    -
+      value: 'Footer 3 Block'
+  changed:
+    -
+      value: '2025-01-31T12:38:03+00:00'
+      format: 'Y-m-d\TH:i:sP'
+  reusable:
+    -
+      value: true
+  default_langcode:
+    -
+      value: true
+  revision_translation_affected:
+    -
+      value: true
+  field_foooter_3_help_section: {  }
+  field_footer_3_logo_1: {  }
+  field_footer_3_logo_2: {  }
+  field_footer_3_section_1: {  }
+  field_footer_3_section_1_link: {  }
+  field_footer_3_section_2: {  }
+  field_footer_3_section_2_link: {  }
+  field_footer_3_text_1: {  }
+  field_footer_3_text_2: {  }
+  field_help_section_text: {  }

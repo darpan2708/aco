@@ -1,0 +1,29 @@
+uuid: 9c19aa14-f57f-4b2d-91f7-5da86aaf906d
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.help_block
+    - field.storage.block_content.field_section_2_image
+    - media.type.image
+id: block_content.help_block.field_section_2_image
+field_name: field_section_2_image
+entity_type: block_content
+bundle: help_block
+label: 'Section 2 Image'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:media'
+  handler_settings:
+    target_bundles:
+      image: image
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

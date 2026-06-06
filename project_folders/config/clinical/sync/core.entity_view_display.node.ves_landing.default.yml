@@ -1,0 +1,70 @@
+uuid: eb4c3381-59be-4e56-a710-814fbf515ba5
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.ves_landing.field_accordian_section
+    - field.field.node.ves_landing.field_intro_title_description
+    - field.field.node.ves_landing.field_paragraph_banner
+    - field.field.node.ves_landing.field_service_cards
+    - field.field.node.ves_landing.field_ves_service_cards
+    - node.type.ves_landing
+  module:
+    - entity_reference_revisions
+    - user
+id: node.ves_landing.default
+targetEntityType: node
+bundle: ves_landing
+mode: default
+content:
+  field_accordian_section:
+    type: entity_reference_revisions_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 115
+    region: content
+  field_intro_title_description:
+    type: entity_reference_revisions_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 113
+    region: content
+  field_paragraph_banner:
+    type: entity_reference_revisions_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 107
+    region: content
+  field_service_cards:
+    type: entity_reference_revisions_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 114
+    region: content
+  field_ves_service_cards:
+    type: entity_reference_revisions_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 116
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden: {  }

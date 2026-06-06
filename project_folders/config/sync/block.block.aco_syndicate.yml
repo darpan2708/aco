@@ -1,0 +1,23 @@
+uuid: 8d568e44-9d61-4a34-b176-b871c80f8774
+langcode: en
+status: false
+dependencies:
+  module:
+    - node
+  theme:
+    - aco
+_core:
+  default_config_hash: 0gq3VPg-_UM69FCCWurLFIrrnIjC2HLKhwo9iQNtcUo
+id: aco_syndicate
+theme: aco
+region: topheader
+weight: 0
+provider: null
+plugin: node_syndicate_block
+settings:
+  id: node_syndicate_block
+  label: 'RSS feed'
+  label_display: '0'
+  provider: node
+  block_count: 10
+visibility: {  }

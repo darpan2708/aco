@@ -1,0 +1,10 @@
+uuid: de65a927-6f19-4720-bcec-ce5c62b8e7a3
+langcode: en
+status: true
+dependencies: {  }
+id: feature_card_items
+label: 'Feature card items'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

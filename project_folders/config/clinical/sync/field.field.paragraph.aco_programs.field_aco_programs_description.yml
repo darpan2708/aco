@@ -1,0 +1,26 @@
+uuid: 5769f29f-1b5b-45ad-88f5-8497418c1ef6
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_aco_programs_description
+    - filter.format.basic_html
+    - filter.format.full_html
+    - paragraphs.paragraphs_type.aco_programs
+  module:
+    - text
+id: paragraph.aco_programs.field_aco_programs_description
+field_name: field_aco_programs_description
+entity_type: paragraph
+bundle: aco_programs
+label: 'ACO Programs Description'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats:
+    - basic_html
+    - full_html
+field_type: text_long

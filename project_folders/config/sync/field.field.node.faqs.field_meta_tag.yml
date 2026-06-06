@@ -1,0 +1,21 @@
+uuid: 7ae8b6b0-a55c-4a72-b8af-23e48b6ba8d1
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_meta_tag
+    - node.type.faqs
+  module:
+    - metatag
+id: node.faqs.field_meta_tag
+field_name: field_meta_tag
+entity_type: node
+bundle: faqs
+label: 'Meta Tag'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: metatag

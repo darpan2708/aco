@@ -1,0 +1,26 @@
+uuid: 143361bd-7060-4289-9ec1-57eefcfdd040
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_description
+    - filter.format.basic_html
+    - filter.format.full_html
+    - paragraphs.paragraphs_type.reports_and_policies
+  module:
+    - text
+id: paragraph.reports_and_policies.field_description
+field_name: field_description
+entity_type: paragraph
+bundle: reports_and_policies
+label: Description
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats:
+    - basic_html
+    - full_html
+field_type: text_long

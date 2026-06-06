@@ -1,0 +1,135 @@
+@use '../vars' as *;
+
+.search-results-page {
+    .breadcrumbs {
+        margin: 46px 0 29px;
+    }
+}
+
+
+.search-heading {
+    .container {
+        padding-bottom: 70px;
+
+        h4 {
+            font-weight: 300;
+        }
+    }
+}
+
+.search-filters {
+    background-color: #F5F5F5;
+
+    .container {
+        padding: 60px 0;
+        max-width: 1320px;
+
+        form {
+            width: 100%;
+            gap: 30px;
+
+            input {
+                &[type=text] {
+                    border-radius: 0;
+                }
+
+                &[type=submit] {
+                    padding: 8.5px 24px 8.5px 54px;
+                    background: url(../images/icon-search-white.svg) no-repeat 24px center /18px;
+                    background-color: $color-accent-primary;
+                    text-transform: uppercase;
+                }
+            }
+        }
+
+        .form-group {
+            flex: 1;
+
+            &:last-child {
+                flex: 1.5;
+            }
+        }
+
+        .clear-filters {
+            margin-bottom: 12px;
+        }
+    }
+}
+
+.form-group {
+    position: relative;
+
+    label {
+        display: block;
+        margin-bottom: 12px;
+        color: $color-accent-primary;
+        line-height: 120%;
+    }
+
+    input {
+        &[type=search], &[type=text] {
+            width: 100%;
+            padding-left: 20px;
+        }
+    }
+}
+
+.clear-filters {
+    display: inline-block;
+    color: $color-accent-primary;
+    padding-left: 28px;
+    line-height: 120%;
+    background: url(../images/icon-refresh.svg) no-repeat left center /20px;
+}
+
+.results-list {
+    gap: 32px;
+    padding: 52px 0 32px;
+
+    .list-item {
+        padding: 12px 25px;
+        gap: 53px;
+        border-radius: 5px;
+        border: 1px solid $color-accent-primary;
+
+        .col {
+            &:first-child,
+            &:last-child {
+                // flex: 0 0 5%;
+                flex: 0.1;
+            }
+
+            &:nth-of-type(2) {
+                // flex: 0 0 20%;
+                flex: 0.3;
+            }
+
+            &:nth-of-type(3) {
+                // flex: 0 0 55%;
+                flex: 0.7;
+            }
+        }
+    }
+}
+
+.pagination {
+    padding: 26px 0;
+}
+
+.pagination-nav {
+    gap: 20px;
+
+    .pagination-prev {
+        margin-right: 3px;
+        margin-left: -60px;
+    }
+
+    .pagination-next {
+        margin-left: 3px;
+    }
+}
+
+.pagination-counter {
+    margin-top: 32px;
+}
+

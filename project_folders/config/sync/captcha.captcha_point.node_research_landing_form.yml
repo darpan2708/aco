@@ -1,0 +1,7 @@
+uuid: 4ee722aa-6b20-4859-bbe3-08860393f3f0
+langcode: en
+status: false
+dependencies: {  }
+formId: node_research_landing_form
+captchaType: default
+label: node_research_landing_form

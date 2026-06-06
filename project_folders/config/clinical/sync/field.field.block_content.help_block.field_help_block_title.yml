@@ -1,0 +1,19 @@
+uuid: 6b4a506d-365f-43b9-9295-30ff6854518a
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.help_block
+    - field.storage.block_content.field_help_block_title
+id: block_content.help_block.field_help_block_title
+field_name: field_help_block_title
+entity_type: block_content
+bundle: help_block
+label: 'Help Block Title'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

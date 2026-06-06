@@ -1,0 +1,23 @@
+uuid: e05cbbce-f033-44e6-bb61-d0b250d695ff
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.clinical_news_section.field_section_title
+    - paragraphs.paragraphs_type.clinical_news_section
+id: paragraph.clinical_news_section.default
+targetEntityType: paragraph
+bundle: clinical_news_section
+mode: default
+content:
+  field_section_title:
+    type: string_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+hidden:
+  created: true
+  status: true

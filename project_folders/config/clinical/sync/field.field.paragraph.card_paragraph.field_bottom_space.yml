@@ -1,0 +1,21 @@
+uuid: 8523f805-1a4a-484c-8a98-bd14c541239b
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_bottom_space
+    - paragraphs.paragraphs_type.card_paragraph
+id: paragraph.card_paragraph.field_bottom_space
+field_name: field_bottom_space
+entity_type: paragraph
+bundle: card_paragraph
+label: 'Bottom Space'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

@@ -1,0 +1,228 @@
+<?php
+
+/**
+ * Implements hook_theme().
+ */
+use Drupal\paragraphs\Entity\Paragraph;
+use Drupal\Core\Extension\ModuleHandlerInterface;
+use Drupal\Core\Site\Settings;
+
+function google_maps_integration_page_attachments(array &$attachments) {
+  $attachments['#attached']['library'][] = 'custom_map/google_maps';
+}
+
+function custom_map_library_info_alter(&$libraries) {
+  $maps_key = Settings::get('maps_key');
+
+  if (!$maps_key) {
+    \Drupal::logger('custom_map')->error('Google Maps API key is missing.');
+    return;
+  }
+
+  // Modify the Google Maps API URL dynamically.
+  if (isset($libraries['google_maps']['js'])) {
+    foreach ($libraries['google_maps']['js'] as $key => $value) {
+      if (strpos($key, 'MAPS_KEY') !== false) {
+        $new_key = str_replace('MAPS_KEY', $maps_key, $key);
+        $libraries['google_maps']['js'][$new_key] = $value;
+        unset($libraries['google_maps']['js'][$key]);
+      }
+    }
+  }
+}
+
+function custom_map_theme() {
+  return [
+    'custom_map_template' => [
+      'variables' => [
+        'latitude' => NULL,
+        'longitude' => NULL,
+      ],
+      'template' => 'custom-map-template',
+    ],
+    'custom_map_all_template' => [
+      'variables' => [
+        'locations' => [],
+      ],
+      'template' => 'custom-map-all-template',
+    ]
+  ];
+}
+
+/**
+ * Implements hook_preprocess_node().
+ */
+function custom_map_preprocess_node(&$variables) {
+
+  if ($variables['node']->getType() === 'clinical_tier_2' && $variables['view_mode'] === 'full') {
+    
+    if ($variables['node']->hasField('field_locations') && !$variables['node']->get('field_locations')->isEmpty()) {
+      $location_id = $variables['node']->get('field_tier_2_blocks')[0]->target_id;
+      $location = $variables['node']->get('field_locations')->entity; 
+
+      $latitude = $location->get('field_latitude')->value;
+      $longitude = $location->get('field_longitude')->value;
+      $title = $location->get('title')->value;
+
+      $variables['custom_map'] = [
+        '#theme' => 'custom_map_template',
+        '#latitude' => $latitude,
+        '#longitude' => $longitude,
+        '#title' => $title,
+        '#attached' => [
+          'library' => [
+            'custom_map/google_maps', 
+          ],
+          'drupalSettings' => [
+            'custom_map' => [
+              'api_key' => 'AIzaSyARkP1Opfmgyy1K98w80NtOYFCwt15oodI',
+              'latitude' => $latitude, 
+              'longitude' => $longitude,
+              'title' => $title
+            ],
+          ], 
+        ],
+      ];
+    }
+
+  }
+
+  if ($variables['node']->getType() === 'clinical_tier_1' && $variables['view_mode'] === 'full') {
+    foreach ($variables['node']->get('field_tier_1_blocks') as $items) {
+      if($items->entity->get('type')->entity->getOriginalId() == 'locations') {
+        foreach ($items->entity->get('field_location_items') as $value) {
+          $location = $value->entity;
+          $categorys = [];
+          $services = [];
+          foreach ($location->get('field_services_reference') as $key => $service) {
+            if ($service->entity) {
+              $services[] = $service->entity->getName();
+            }
+          }
+          foreach ($location->get('field_location_category_referenc') as $key => $category) {
+            if ($category->entity) {
+              $categorys[] = $category->entity->getName();
+            }
+          }
+          $address = $location->get('field_address')->value;
+          $email = $location->get('field_email')->value;
+          $phone = $location->get('field_phone')->value;
+          $link_title = $location->get('field_detail_page_url')->title;
+          $link_entity = $location->get('field_detail_page_url')->first();
+          if ($link_entity) {
+            if ($link_entity->getUrl() && !$link_entity->isExternal()) {
+              $url = $link_entity->getUrl()->toString();
+            } else {
+              $url = $link_entity->uri;
+            }
+            $link = $url;
+          }
+          else {
+            $link = '';
+          }
+
+          $desc = strip_tags($location->get('field_location_description')->value);
+          $locations[] = [
+            'lat' => $location->get('field_latitude')->value,
+            'lng' => $location->get('field_longitude')->value,
+            'services' => $services,
+            'categorys' => $categorys,
+            'title' => $location->getTitle(),
+            'desc' => $desc,
+            'address' => $address,
+            'email' => $email,
+            'phone' => $phone,
+            'link' => $link,
+            'link_title' => $link_title
+          ];
+        }
+      }
+    }
+
+    $variables['custom_map_all'] = [
+      '#theme' => 'custom_map_all_template',
+      '#locations' => $locations,
+      '#attached' => [
+        'library' => [
+          'custom_map/google_maps',
+        ],
+        'drupalSettings' => [
+          'custom_map_all' => [
+            'api_key' => 'AIzaSyARkP1Opfmgyy1K98w80NtOYFCwt15oodI',
+            'locations' => $locations,
+          ],
+        ],
+      ],
+    ];
+  }
+  
+  if ($variables['node']->getType() === 'clinical_homepage' && $variables['view_mode'] === 'full') {
+    if($variables['node']->hasField('field_locations_block') && !$variables['node']->get('field_locations_block')->isEmpty()) {
+      $block = $variables['node']->get('field_locations_block')->entity;
+      if($block->hasField('field_location_items') && !$block->get('field_location_items')->isEmpty() && $block->hasField('field_location_section_title') && !$block->get('field_location_section_title')->isEmpty()) {
+        foreach ($block->get('field_location_items') as $value) {
+          $location = $value->entity;
+          $categorys = [];
+          $services = [];
+          foreach ($location->get('field_services_reference') as $key => $service) {
+            if ($service->entity) {
+              $services[] = $service->entity->getName();
+            }
+          }
+          foreach ($location->get('field_location_category_referenc') as $key => $category) {
+            if ($category->entity) {
+              $categorys[] = $category->entity->getName();
+            }
+          }
+          $address = $location->get('field_address')->value;
+          $email = $location->get('field_email')->value;
+          $phone = $location->get('field_phone')->value;
+          $link_title = $location->get('field_detail_page_url')->title;
+          $link_entity = $location->get('field_detail_page_url')->first();
+          if ($link_entity) {
+            if ($link_entity->getUrl() && !$link_entity->isExternal()) {
+              $url = $link_entity->getUrl()->toString();
+            } else {
+              $url = $link_entity->uri;
+            }
+            $link = $url;
+          }
+          else {
+            $link = '';
+          }
+
+          $desc = strip_tags($location->get('field_location_description')->value);
+          $locations[] = [
+            'lat' => $location->get('field_latitude')->value,
+            'lng' => $location->get('field_longitude')->value,
+            'services' => $services,
+            'categorys' => $categorys,
+            'title' => $location->getTitle(),
+            'desc' => $desc,
+            'address' => $address,
+            'email' => $email,
+            'phone' => $phone,
+            'link' => $link,
+            'link_title' => $link_title
+          ];
+        }
+      }
+    }
+
+    $variables['custom_map_home'] = [
+      '#theme' => 'custom_map_all_template',
+      '#locations' => $locations,
+      '#attached' => [
+        'library' => [
+          'custom_map/google_maps',
+        ],
+        'drupalSettings' => [
+          'custom_map_all' => [
+            'api_key' => 'AIzaSyARkP1Opfmgyy1K98w80NtOYFCwt15oodI',
+            'locations' => $locations,
+          ],
+        ],
+      ],
+    ];
+  }
+}

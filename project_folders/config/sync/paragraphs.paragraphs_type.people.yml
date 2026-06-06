@@ -1,0 +1,10 @@
+uuid: c305aa97-484b-4c6e-b237-4c4cb800154c
+langcode: en
+status: true
+dependencies: {  }
+id: people
+label: People
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

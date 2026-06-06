@@ -1,0 +1,44 @@
+uuid: 821cef52-edae-4910-a4d7-3ac08f6cf650
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.product.field_block_image
+    - field.field.node.product.field_cta_link
+    - field.field.node.product.field_description
+    - field.field.node.product.field_event_title
+    - field.field.node.product.field_price
+    - field.field.node.product.field_product_brand
+    - field.field.node.product.field_product_frame_color
+    - field.field.node.product.field_product_frame_material
+    - field.field.node.product.field_product_size
+    - field.field.node.product.field_product_type
+    - field.field.node.product.field_vasss
+    - field.field.node.product.field_ves
+    - node.type.product
+  module:
+    - user
+id: node.product.teaser
+targetEntityType: node
+bundle: product
+mode: teaser
+content:
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  field_block_image: true
+  field_cta_link: true
+  field_description: true
+  field_event_title: true
+  field_price: true
+  field_product_brand: true
+  field_product_frame_color: true
+  field_product_frame_material: true
+  field_product_size: true
+  field_product_type: true
+  field_vasss: true
+  field_ves: true

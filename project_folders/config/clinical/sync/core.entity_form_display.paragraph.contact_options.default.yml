@@ -1,0 +1,30 @@
+uuid: fc489ff6-5987-413c-97c4-88706d630087
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.contact_options.field_contact_options
+    - field.field.paragraph.contact_options.field_contact_value
+    - paragraphs.paragraphs_type.contact_options
+id: paragraph.contact_options.default
+targetEntityType: paragraph
+bundle: contact_options
+mode: default
+content:
+  field_contact_options:
+    type: options_select
+    weight: 0
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_contact_value:
+    type: string_textfield
+    weight: 1
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+hidden:
+  created: true
+  status: true

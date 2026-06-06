@@ -1,0 +1,25 @@
+uuid: ac8d5759-910f-4b8f-98a3-43b3a3c299bc
+langcode: en
+status: false
+dependencies:
+  config:
+    - system.menu.top-header-menu
+  module:
+    - system
+  theme:
+    - aco
+id: aco_topheadermenu
+theme: aco
+region: topheader
+weight: 0
+provider: null
+plugin: 'system_menu_block:top-header-menu'
+settings:
+  id: 'system_menu_block:top-header-menu'
+  label: 'Top Header Menu'
+  label_display: visible
+  provider: system
+  level: 1
+  depth: 0
+  expand_all_items: false
+visibility: {  }

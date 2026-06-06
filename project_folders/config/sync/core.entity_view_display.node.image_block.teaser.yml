@@ -1,0 +1,28 @@
+uuid: e4ebb537-f14e-4bdb-82ff-b29482148039
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.image_block.field_block_image
+    - field.field.node.image_block.field_block_link
+    - field.field.node.image_block.field_description
+    - field.field.node.image_block.field_title
+    - node.type.image_block
+  module:
+    - user
+id: node.image_block.teaser
+targetEntityType: node
+bundle: image_block
+mode: teaser
+content:
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  field_block_image: true
+  field_block_link: true
+  field_description: true
+  field_title: true

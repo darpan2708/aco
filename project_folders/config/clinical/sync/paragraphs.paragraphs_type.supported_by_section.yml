@@ -1,0 +1,10 @@
+uuid: 49d93593-0f5b-4911-9149-61a5b41db58c
+langcode: en
+status: true
+dependencies: {  }
+id: supported_by_section
+label: 'Supported By Section'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

@@ -1,0 +1,26 @@
+uuid: c005e9d7-8412-4932-b77d-0b38f0e8a04d
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_description
+    - filter.format.basic_html
+    - filter.format.full_html
+    - node.type.courses_and_events
+  module:
+    - text
+id: node.courses_and_events.field_description
+field_name: field_description
+entity_type: node
+bundle: courses_and_events
+label: Description
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats:
+    - basic_html
+    - full_html
+field_type: text_long

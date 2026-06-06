@@ -1,0 +1,10 @@
+uuid: 01b80cbc-f4cf-4901-b56d-dce599a82d07
+langcode: en
+status: true
+dependencies: {  }
+id: pdf_links
+label: 'PDF Links'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

@@ -1,0 +1,7 @@
+uuid: 34afd8fd-fff5-4fa1-8445-19c291b63892
+langcode: en
+status: false
+dependencies: {  }
+formId: node_about_governance_page_people_pag_form
+captchaType: default
+label: node_about_governance_page_people_pag_form

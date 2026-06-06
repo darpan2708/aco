@@ -1,0 +1,26 @@
+uuid: eb557e6b-ac42-4bf9-9d6c-8bf3d1ee9ea8
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_description
+    - filter.format.basic_html
+    - filter.format.full_html
+    - paragraphs.paragraphs_type.news_article_body
+  module:
+    - text
+id: paragraph.news_article_body.field_description
+field_name: field_description
+entity_type: paragraph
+bundle: news_article_body
+label: 'News Article Description'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats:
+    - basic_html
+    - full_html
+field_type: text_long

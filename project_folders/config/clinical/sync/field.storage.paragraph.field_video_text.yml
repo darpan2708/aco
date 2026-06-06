@@ -1,0 +1,19 @@
+uuid: f3b5d1c9-fee3-402d-b62f-6a98f1557d36
+langcode: en
+status: true
+dependencies:
+  module:
+    - paragraphs
+    - text
+id: paragraph.field_video_text
+field_name: field_video_text
+entity_type: paragraph
+type: text_with_summary
+settings: {  }
+module: text
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

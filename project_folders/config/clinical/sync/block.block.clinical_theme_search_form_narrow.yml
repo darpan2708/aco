@@ -1,0 +1,23 @@
+uuid: f3ad58e0-ab4a-47c3-8f82-a4262984e858
+langcode: en
+status: false
+dependencies:
+  module:
+    - search
+  theme:
+    - clinical_theme
+_core:
+  default_config_hash: yEBET0cqDbk8dkWzaJw-8CKft0961VBflsISoSR6Lj8
+id: clinical_theme_search_form_narrow
+theme: clinical_theme
+region: header
+weight: -4
+provider: null
+plugin: search_form_block
+settings:
+  id: search_form_block
+  label: 'Search form (narrow)'
+  label_display: '0'
+  provider: search
+  page_id: ''
+visibility: {  }

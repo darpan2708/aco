@@ -1,0 +1,25 @@
+uuid: 8c3825ce-48c7-4dd7-9b70-16c93f8e4ff5
+langcode: en
+status: false
+dependencies:
+  module:
+    - system
+  theme:
+    - clinical_theme
+_core:
+  default_config_hash: n_nlgjggHVfQt2H__zvLOKB2YtjPDbQ5tHijF9LE1aM
+id: clinical_theme_site_branding
+theme: clinical_theme
+region: header
+weight: 0
+provider: null
+plugin: system_branding_block
+settings:
+  id: system_branding_block
+  label: 'Site branding'
+  label_display: '0'
+  provider: system
+  use_site_logo: true
+  use_site_name: true
+  use_site_slogan: false
+visibility: {  }

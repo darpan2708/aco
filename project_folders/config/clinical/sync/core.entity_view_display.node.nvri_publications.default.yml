@@ -1,0 +1,19 @@
+uuid: bd6091d1-7705-42fd-aa95-d07e40ace883
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.nvri_publications
+  module:
+    - user
+id: node.nvri_publications.default
+targetEntityType: node
+bundle: nvri_publications
+mode: default
+content:
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden: {  }

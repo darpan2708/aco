@@ -1,0 +1,25 @@
+uuid: d84b27a5-9e63-4008-96de-a8ced8f00898
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.members_name.field_members_name
+    - paragraphs.paragraphs_type.members_name
+  module:
+    - text
+id: paragraph.members_name.default
+targetEntityType: paragraph
+bundle: members_name
+mode: default
+content:
+  field_members_name:
+    type: text_textarea
+    weight: 2
+    region: content
+    settings:
+      rows: 5
+      placeholder: ''
+    third_party_settings: {  }
+hidden:
+  created: true
+  status: true

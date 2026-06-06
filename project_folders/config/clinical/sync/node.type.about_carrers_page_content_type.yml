@@ -1,0 +1,18 @@
+uuid: 32272090-35b5-4c97-95c5-7d7025a80645
+langcode: en
+status: true
+dependencies:
+  module:
+    - menu_ui
+third_party_settings:
+  menu_ui:
+    available_menus:
+      - main
+    parent: 'main:'
+name: 'About Careers Page Content Type'
+type: about_carrers_page_content_type
+description: null
+help: null
+new_revision: true
+preview_mode: 1
+display_submitted: true

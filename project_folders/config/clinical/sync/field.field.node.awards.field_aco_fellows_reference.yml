@@ -1,0 +1,136 @@
+uuid: de447f49-89ee-44b2-8d45-bdc6728da4fa
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_aco_fellows_reference
+    - node.type.awards
+    - paragraphs.paragraphs_type.aco_fellows
+  module:
+    - entity_reference_revisions
+id: node.awards.field_aco_fellows_reference
+field_name: field_aco_fellows_reference
+entity_type: node
+bundle: awards
+label: 'ACO Fellows Reference'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      aco_fellows: aco_fellows
+    negate: 0
+    target_bundles_drag_drop:
+      accordion:
+        weight: 24
+        enabled: false
+      accordion_reference:
+        weight: 38
+        enabled: false
+      accordion_section:
+        weight: 39
+        enabled: false
+      aco_fellows:
+        weight: 25
+        enabled: true
+      aco_programs:
+        weight: 26
+        enabled: false
+      award_recipients:
+        weight: 27
+        enabled: false
+      banner_paragraph_type:
+        weight: 28
+        enabled: false
+      block_quote_section:
+        weight: 44
+        enabled: false
+      card_items:
+        weight: 29
+        enabled: false
+      card_paragraph:
+        weight: 30
+        enabled: false
+      card_section:
+        weight: 31
+        enabled: false
+      contact_listing_card:
+        weight: 32
+        enabled: false
+      cta_section:
+        weight: 33
+        enabled: false
+      description_section:
+        weight: 50
+        enabled: false
+      get_involved:
+        weight: 34
+        enabled: false
+      hear_from_optometrists:
+        weight: 35
+        enabled: false
+      image_block:
+        weight: 53
+        enabled: false
+      image_section:
+        weight: 54
+        enabled: false
+      life_members:
+        weight: 36
+        enabled: false
+      list_paragraph_type:
+        weight: 37
+        enabled: false
+      members_name:
+        weight: 38
+        enabled: false
+      news_article_body:
+        weight: 39
+        enabled: false
+      nvri_history:
+        weight: 59
+        enabled: false
+      paragraph_section:
+        weight: 40
+        enabled: false
+      patient_stories:
+        weight: 41
+        enabled: false
+      pdf:
+        weight: 62
+        enabled: false
+      quick_links:
+        weight: 63
+        enabled: false
+      reports_and_policies:
+        weight: 64
+        enabled: false
+      researcher_section:
+        weight: 65
+        enabled: false
+      reviews_slider:
+        weight: 42
+        enabled: false
+      sign_up_section:
+        weight: 43
+        enabled: false
+      supported_by_section:
+        weight: 68
+        enabled: false
+      title_description:
+        weight: 44
+        enabled: false
+      title_links_block_paragraph:
+        weight: 45
+        enabled: false
+      video_section:
+        weight: 71
+        enabled: false
+      webform_section:
+        weight: 46
+        enabled: false
+field_type: entity_reference_revisions

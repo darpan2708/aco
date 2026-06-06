@@ -1,0 +1,36 @@
+uuid: be68fb0c-736f-41a7-bfe6-fcf51bb977d9
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.video_section.field_body_video_caption
+    - field.field.paragraph.video_section.field_video_text
+    - paragraphs.paragraphs_type.video_section
+  module:
+    - text
+id: paragraph.video_section.default
+targetEntityType: paragraph
+bundle: video_section
+mode: default
+content:
+  field_body_video_caption:
+    type: text_textarea
+    weight: 1
+    region: content
+    settings:
+      rows: 5
+      placeholder: ''
+    third_party_settings: {  }
+  field_video_text:
+    type: text_textarea_with_summary
+    weight: 2
+    region: content
+    settings:
+      rows: 9
+      summary_rows: 3
+      placeholder: ''
+      show_summary: false
+    third_party_settings: {  }
+hidden:
+  created: true
+  status: true

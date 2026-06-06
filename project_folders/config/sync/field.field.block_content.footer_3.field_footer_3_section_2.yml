@@ -1,0 +1,26 @@
+uuid: 503c76b4-d674-422b-9f35-9485c8a21a28
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.footer_3
+    - field.storage.block_content.field_footer_3_section_2
+    - filter.format.basic_html
+    - filter.format.full_html
+  module:
+    - text
+id: block_content.footer_3.field_footer_3_section_2
+field_name: field_footer_3_section_2
+entity_type: block_content
+bundle: footer_3
+label: 'Footer 3 Section 2'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats:
+    - basic_html
+    - full_html
+field_type: text_long

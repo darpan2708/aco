@@ -1,0 +1,30 @@
+uuid: 1fc8a9c9-3fdd-4259-962e-147c4b0b6781
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.researcher_section.field_researcher
+    - field.field.paragraph.researcher_section.field_title
+    - paragraphs.paragraphs_type.researcher_section
+id: paragraph.researcher_section.default
+targetEntityType: paragraph
+bundle: researcher_section
+mode: default
+content:
+  field_researcher:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_title:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden: {  }

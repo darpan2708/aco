@@ -1,0 +1,21 @@
+uuid: 0f585a75-0ee2-4a9b-9388-bdef479640b6
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_member_exclusive
+    - node.type.courses_and_events
+id: node.courses_and_events.field_member_exclusive
+field_name: field_member_exclusive
+entity_type: node
+bundle: courses_and_events
+label: 'Member Exclusive'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  on_label: 'Yes'
+  off_label: 'No'
+field_type: boolean

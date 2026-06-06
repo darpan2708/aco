@@ -1,0 +1,8 @@
+uuid: bf5e96b2-28a1-4904-809a-b7315c250e4b
+langcode: en
+status: true
+dependencies: {  }
+id: membership_block
+label: 'Membership Block'
+revision: false
+description: null

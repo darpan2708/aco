@@ -1,0 +1,57 @@
+uuid: 995a823d-1590-4fef-a9e0-11e923b09bf6
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.clinical_tier_2.field_locations
+    - field.field.node.clinical_tier_2.field_meta_tag
+    - field.field.node.clinical_tier_2.field_page_type
+    - field.field.node.clinical_tier_2.field_tier_2_blocks
+    - node.type.clinical_tier_2
+  module:
+    - entity_reference_revisions
+    - metatag
+    - options
+    - user
+id: node.clinical_tier_2.default
+targetEntityType: node
+bundle: clinical_tier_2
+mode: default
+content:
+  field_locations:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 104
+    region: content
+  field_meta_tag:
+    type: metatag_empty_formatter
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 102
+    region: content
+  field_page_type:
+    type: list_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 103
+    region: content
+  field_tier_2_blocks:
+    type: entity_reference_revisions_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 101
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden: {  }

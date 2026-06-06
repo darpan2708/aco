@@ -1,0 +1,15 @@
+<?php
+
+use Drupal\node\NodeInterface;
+
+
+function product_code_generator_entity_presave($entity) {
+  if ($entity instanceof NodeInterface && $entity->bundle() === 'product') {
+    if ($entity->get('field_event_title')->isEmpty()) {
+      $random_letters = strtoupper(substr(str_shuffle('ABCDEFGHIJKLMNOPQRSTUVWXYZ'), 0, 2));
+      $random_digits = random_int(10000, 99999); 
+      $unique_code = $random_letters . $random_digits;
+      $entity->set('field_event_title', $unique_code);
+    }
+  }
+}

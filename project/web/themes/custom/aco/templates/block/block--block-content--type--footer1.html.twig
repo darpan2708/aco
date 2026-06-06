@@ -1,0 +1,29 @@
+
+
+		<div class="footer-top flex-center-space-between">
+
+			<img src="{{ file_url(footer_1.url_footer_logo_1) }}" alt="ACO logo">
+			<div class="socials aco-socials flex-column">
+				<label>{{ footer_1.optemetry_menu_title }}</label>
+				<div class="socials-wrap flex-center">
+
+					{% for item in footer_1.optometry_menu %}
+                        <a href="{{ item.url }}">
+                            <img src="{{item.image}}" alt="{{ item.title }}">
+                        </a>
+                    {% endfor %}
+				</div>
+			</div>
+			<div class="socials aco-eye-socials flex-column">
+				<label>{{ footer_1.eyecare_menu_title }}</label>
+				<div class="socials-wrap flex-center">
+                    {% for item in footer_1.eyecare_menu %}
+                        <a href="{{ item.url }}">
+						    <img src="{{item.image}}" alt="{{ item.title }}">
+					    </a>
+                    {% endfor %}
+					
+				</div>
+			</div>
+			<img src="{{ file_url(footer_1.url_footer_logo_2) }}" alt="charity logo">
+		</div>

@@ -1,0 +1,7 @@
+uuid: 4d3c30fa-878f-4161-8b00-83b1c90da8fc
+langcode: en
+status: false
+dependencies: {  }
+formId: node_education_page_form
+captchaType: default
+label: node_education_page_form

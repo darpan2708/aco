@@ -1,0 +1,76 @@
+<section class="news-resource-block">
+	<div class="container flex-start flex-wrap">
+		<hgroup class="flex-end-space-between">
+			<h2 class="heading64">Upcoming Programs & Events</h2>
+			<a href="/courses-and-events" class="btn btn-primary">View All Events</a>
+		</hgroup>
+		{% set rows = rows[0][ "#rows" ]   %}
+		{% for row in rows %}
+			{% set related_news = row[ "#row" ]._entity %}
+			{% if loop.index == 1 %}
+
+				<a href="{{ path('entity.node.canonical', {'node': related_news.id()}) }}" class="news-big flex-column">
+
+					{% if related_news.field_banner_img|length %}
+						{% set banner_img = related_news.field_banner_img[0] %}
+						{% if banner_img %}
+							<div class="image-wrap">
+
+								<img src="{{ file_url(banner_img.entity.uri.value) }}" alt="{{ banner_img.alt }}">
+							</div>
+						{% endif %}
+					{% endif %}
+					<div class="content-wrap flex-column-start">
+						<span class="category">{{related_news.field_location.value}}</span>
+						<h3 class="heading30">{{related_news.title.value}}</h3>
+						<p class="date">{{related_news.field_published_date.value| date('F, Y')}}</p>
+
+						{% if related_news.field_description.value %}
+							{% set description = related_news.field_description.value|striptags %}
+							{{ description|slice(0, 160)|raw }}
+							{% if description|length > 160 %}...
+							{% endif %}
+						{% endif %}
+
+						<span class="more-link">View Event</span>
+					</div>
+				</a>
+				<div class="news-small-collection flex-column swiper carousel nav-left">
+					<div class="swiper-wrapper">
+					{% endif %}
+
+					{% if loop.index >= 2 %}
+						<a href="{{ path('entity.node.canonical', {'node': related_news.id()}) }}" class="news-item swiper-slide flex">
+							{% if related_news.field_banner_img|length %}
+								{% set banner_img = related_news.field_banner_img[0] %}
+								{% if banner_img %}
+									<div class="image-wrap">
+
+										<img src="{{ file_url(banner_img.entity.uri.value) }}" alt="{{ banner_img.alt }}">
+									</div>
+								{% endif %}
+							{% endif %}
+							<div class="content-wrap flex-column-justify-between">
+								<div class="group flex-column">
+									<span class="category">{{related_news.field_location.value}}</span>
+									<h3 class="heading20">{{related_news.title.value}}</h3>
+									<p class="date">{{related_news.field_published_date.value| date('F, Y')}}</p>
+								</div>
+								<span class="more-link">View Event</span>
+							</div>
+						</a>
+
+					{% endif %}
+
+			{% endfor %}
+
+		</div>
+		<div class="swiper-pagination"></div>
+		<div class="swiper-nav">
+			<div class="swiper-button-prev"></div>
+			<div class="swiper-button-next"></div>
+		</div>
+	</div>
+
+
+</div></section>

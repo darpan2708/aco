@@ -1,0 +1,21 @@
+uuid: fbfa3f0a-5558-4765-8f13-3823d759929e
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_quick_links_boolean
+    - node.type.our_people
+id: node.our_people.field_quick_links_boolean
+field_name: field_quick_links_boolean
+entity_type: node
+bundle: our_people
+label: 'Want Quick Links?'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

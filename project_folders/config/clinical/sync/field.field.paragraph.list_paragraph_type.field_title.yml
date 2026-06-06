@@ -1,0 +1,19 @@
+uuid: 03850660-8bd0-401b-8a7e-2746c53f6bc9
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_title
+    - paragraphs.paragraphs_type.list_paragraph_type
+id: paragraph.list_paragraph_type.field_title
+field_name: field_title
+entity_type: paragraph
+bundle: list_paragraph_type
+label: 'List Item'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

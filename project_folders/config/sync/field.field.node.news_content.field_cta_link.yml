@@ -1,0 +1,23 @@
+uuid: ee6d6846-cac0-48f1-ac7f-cee959cf328d
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_cta_link
+    - node.type.news_content
+  module:
+    - link
+id: node.news_content.field_cta_link
+field_name: field_cta_link
+entity_type: node
+bundle: news_content
+label: 'CTA Link'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  title: 1
+  link_type: 17
+field_type: link

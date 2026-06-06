@@ -1,0 +1,8 @@
+uuid: c6bd56b0-7677-4644-8467-64cb4831f2ab
+langcode: en
+status: true
+dependencies: {  }
+id: quick-links
+label: 'Quick Links'
+description: ''
+locked: false

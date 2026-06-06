@@ -1,0 +1,7 @@
+custom_map.display:
+  path: '/custom-map'
+  defaults:
+    _controller: '\Drupal\custom_map\Controller\CustomMapController::displayMap'
+    _title: 'Custom Map'
+  requirements:
+    _permission: 'access content'

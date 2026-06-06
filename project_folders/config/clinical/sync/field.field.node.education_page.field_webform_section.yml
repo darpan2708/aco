@@ -1,0 +1,79 @@
+uuid: 5b3475e5-98f0-477b-841c-8293c0380a30
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_webform_section
+    - node.type.education_page
+    - paragraphs.paragraphs_type.webform_section
+  module:
+    - entity_reference_revisions
+id: node.education_page.field_webform_section
+field_name: field_webform_section
+entity_type: node
+bundle: education_page
+label: 'Webform Section'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      webform_section: webform_section
+    negate: 0
+    target_bundles_drag_drop:
+      aco_programs:
+        weight: 18
+        enabled: false
+      banner_paragraph_type:
+        weight: 19
+        enabled: false
+      card_items:
+        weight: 20
+        enabled: false
+      card_paragraph:
+        weight: 21
+        enabled: false
+      card_section:
+        weight: 22
+        enabled: false
+      contact_listing_card:
+        weight: 23
+        enabled: false
+      cta_section:
+        weight: 24
+        enabled: false
+      get_involved:
+        weight: 25
+        enabled: false
+      hear_from_optometrists:
+        weight: 26
+        enabled: false
+      list_paragraph_type:
+        weight: 27
+        enabled: false
+      paragraph_section:
+        weight: 28
+        enabled: false
+      patient_stories:
+        weight: 29
+        enabled: false
+      reviews_slider:
+        weight: 30
+        enabled: false
+      sign_up_section:
+        weight: 31
+        enabled: false
+      title_description:
+        weight: 32
+        enabled: false
+      title_links_block_paragraph:
+        weight: 33
+        enabled: false
+      webform_section:
+        weight: 34
+        enabled: true
+field_type: entity_reference_revisions

@@ -1,0 +1,21 @@
+uuid: d76b1213-8e97-4c87-b6b7-1cd5245ae4f5
+langcode: en
+status: true
+dependencies:
+  module:
+    - entity_reference_revisions
+    - node
+    - paragraphs
+id: node.field_patient_testimonials
+field_name: field_patient_testimonials
+entity_type: node
+type: entity_reference_revisions
+settings:
+  target_type: paragraph
+module: entity_reference_revisions
+locked: false
+cardinality: -1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

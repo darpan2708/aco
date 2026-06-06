@@ -1,0 +1,10 @@
+uuid: 8d166a32-9e0c-4473-9f0b-e98e64ad2f44
+langcode: en
+status: true
+dependencies: {  }
+id: accordion_section
+label: 'Accordion Section'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

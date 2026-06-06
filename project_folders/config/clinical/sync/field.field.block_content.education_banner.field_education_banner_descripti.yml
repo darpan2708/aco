@@ -1,0 +1,26 @@
+uuid: 852af994-f646-4038-8be9-80cfb0be4801
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.education_banner
+    - field.storage.block_content.field_education_banner_descripti
+    - filter.format.basic_html
+    - filter.format.full_html
+  module:
+    - text
+id: block_content.education_banner.field_education_banner_descripti
+field_name: field_education_banner_descripti
+entity_type: block_content
+bundle: education_banner
+label: 'Education Banner Description'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats:
+    - basic_html
+    - full_html
+field_type: text_long

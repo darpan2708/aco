@@ -1,0 +1,10 @@
+uuid: e59cc122-9d61-43c3-a1e0-2bc0d6651f97
+langcode: en
+status: true
+dependencies: {  }
+id: banner_paragraph_type
+label: 'Banner Paragraph Type'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

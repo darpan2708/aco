@@ -1,0 +1,14 @@
+<div class="cta-block ac-primary dual-cta-block">
+	<div class="container flex flex-wrap">
+		{% for item in items %}
+
+			{% set menu = item.entity %}
+			<div class="cta-part cta-left flex-column-center text-center">
+				<h3 class="heading40">{{menu.field_menu_name.value}}</h3>
+				<p>{{menu.field_menu_description.value}}</p>
+				{# {% set menu_link = menu.link.uri|split(':')[1] %} #}
+				<a href="{{menu.link.0.url}}" class="btn btn-primary">{{menu.title.value}}</a>
+			</div>
+		{% endfor %}
+	</div>
+</div>

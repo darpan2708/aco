@@ -1,0 +1,130 @@
+uuid: c3993076-c01f-4c99-9cdb-313e16d6bdff
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_home_cta_link
+    - node.type.clinical_homepage
+    - paragraphs.paragraphs_type.title_links_block_paragraph
+  module:
+    - entity_reference_revisions
+id: node.clinical_homepage.field_home_cta_link
+field_name: field_home_cta_link
+entity_type: node
+bundle: clinical_homepage
+label: 'CTA Link'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      title_links_block_paragraph: title_links_block_paragraph
+    negate: 0
+    target_bundles_drag_drop:
+      accordion:
+        weight: 35
+        enabled: false
+      accordion_section:
+        weight: 36
+        enabled: false
+      aco_fellows:
+        weight: 37
+        enabled: false
+      aco_programs:
+        weight: 38
+        enabled: false
+      award_recipients:
+        weight: 39
+        enabled: false
+      banner_paragraph_type:
+        weight: 40
+        enabled: false
+      card_items:
+        weight: 41
+        enabled: false
+      card_paragraph:
+        weight: 42
+        enabled: false
+      card_section:
+        weight: 43
+        enabled: false
+      card_slider:
+        weight: 44
+        enabled: false
+      clinical_testimonial_slider:
+        weight: 46
+        enabled: false
+      clinical_testimonials:
+        weight: 45
+        enabled: false
+      contact_listing_card:
+        weight: 47
+        enabled: false
+      cta_section:
+        weight: 48
+        enabled: false
+      get_involved:
+        weight: 49
+        enabled: false
+      hear_from_optometrists:
+        weight: 50
+        enabled: false
+      icon_list:
+        weight: 51
+        enabled: false
+      image_block:
+        weight: 52
+        enabled: false
+      life_members:
+        weight: 53
+        enabled: false
+      list_paragraph_type:
+        weight: 54
+        enabled: false
+      members_name:
+        weight: 55
+        enabled: false
+      news_article_body:
+        weight: 56
+        enabled: false
+      nvri_history:
+        weight: 57
+        enabled: false
+      paragraph_section:
+        weight: 58
+        enabled: false
+      patient_stories:
+        weight: 59
+        enabled: false
+      pdf:
+        weight: 60
+        enabled: false
+      quick_links:
+        weight: 61
+        enabled: false
+      reports_and_policies:
+        weight: 62
+        enabled: false
+      reviews_slider:
+        weight: 63
+        enabled: false
+      sign_up_section:
+        weight: 64
+        enabled: false
+      title_description:
+        weight: 65
+        enabled: false
+      title_links_block_paragraph:
+        weight: 66
+        enabled: true
+      view_paragraph:
+        weight: 67
+        enabled: false
+      webform_section:
+        weight: 68
+        enabled: false
+field_type: entity_reference_revisions

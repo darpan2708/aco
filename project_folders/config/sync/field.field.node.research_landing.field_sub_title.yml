@@ -1,0 +1,19 @@
+uuid: 1c2ffef9-0f39-4bad-9be4-7c07c08ba392
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_sub_title
+    - node.type.research_landing
+id: node.research_landing.field_sub_title
+field_name: field_sub_title
+entity_type: node
+bundle: research_landing
+label: 'Featured Section Title'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

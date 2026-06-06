@@ -1,0 +1,19 @@
+uuid: 8ab5b96b-26a0-419f-91a7-7c0183a623fc
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_event_title
+    - node.type.product
+id: node.product.field_event_title
+field_name: field_event_title
+entity_type: node
+bundle: product
+label: 'Product Code'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

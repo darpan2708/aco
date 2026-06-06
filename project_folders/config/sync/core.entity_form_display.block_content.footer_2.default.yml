@@ -1,0 +1,87 @@
+uuid: 73b668dc-ffe3-48ac-999d-433fe0279301
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.footer_2
+    - field.field.block_content.footer_2.field_flag_1
+    - field.field.block_content.footer_2.field_flag_2
+    - field.field.block_content.footer_2.field_flag_3
+    - field.field.block_content.footer_2.field_footer_text_1
+    - field.field.block_content.footer_2.field_footer_text_2
+    - field.field.block_content.footer_2.field_quick_links
+    - field.field.block_content.footer_2.field_quick_links_2
+  module:
+    - media_library
+    - text
+id: block_content.footer_2.default
+targetEntityType: block_content
+bundle: footer_2
+mode: default
+content:
+  field_flag_1:
+    type: media_library_widget
+    weight: 29
+    region: content
+    settings:
+      media_types: {  }
+    third_party_settings: {  }
+  field_flag_2:
+    type: media_library_widget
+    weight: 30
+    region: content
+    settings:
+      media_types: {  }
+    third_party_settings: {  }
+  field_flag_3:
+    type: media_library_widget
+    weight: 31
+    region: content
+    settings:
+      media_types: {  }
+    third_party_settings: {  }
+  field_footer_text_1:
+    type: text_textfield
+    weight: 27
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_footer_text_2:
+    type: text_textfield
+    weight: 28
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_quick_links:
+    type: entity_reference_autocomplete
+    weight: 26
+    region: content
+    settings:
+      match_operator: CONTAINS
+      match_limit: 10
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_quick_links_2:
+    type: entity_reference_autocomplete
+    weight: 32
+    region: content
+    settings:
+      match_operator: CONTAINS
+      match_limit: 10
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  info:
+    type: string_textfield
+    weight: -5
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+hidden: {  }

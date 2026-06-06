@@ -1,0 +1,60 @@
+uuid: 4a2c27f2-eff8-4dd7-b0a5-dceb813cc2d0
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.image_block.field_block_image
+    - field.field.node.image_block.field_block_link
+    - field.field.node.image_block.field_description
+    - field.field.node.image_block.field_title
+    - node.type.image_block
+  module:
+    - link
+    - text
+    - user
+id: node.image_block.default
+targetEntityType: node
+bundle: image_block
+mode: default
+content:
+  field_block_image:
+    type: entity_reference_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: false
+    third_party_settings: {  }
+    weight: 103
+    region: content
+  field_block_link:
+    type: link
+    label: above
+    settings:
+      trim_length: 80
+      url_only: false
+      url_plain: false
+      rel: ''
+      target: ''
+    third_party_settings: {  }
+    weight: 104
+    region: content
+  field_description:
+    type: text_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 102
+    region: content
+  field_title:
+    type: basic_string
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 101
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden: {  }

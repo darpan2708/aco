@@ -1,0 +1,19 @@
+uuid: 474ed52c-6695-483b-9c07-f09d4cf88bdd
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_role
+    - paragraphs.paragraphs_type.people
+id: paragraph.people.field_role
+field_name: field_role
+entity_type: paragraph
+bundle: people
+label: Role
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

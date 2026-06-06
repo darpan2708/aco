@@ -1,0 +1,10 @@
+uuid: 378b2a17-cfa4-426f-92e1-7ff67f252d6b
+langcode: en
+status: true
+dependencies: {  }
+id: sign_up_section
+label: 'Sign up Section'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

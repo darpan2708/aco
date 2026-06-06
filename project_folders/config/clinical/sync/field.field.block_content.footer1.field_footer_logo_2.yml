@@ -1,0 +1,29 @@
+uuid: ce58f4c1-405b-458d-9b8a-8f1c62b822f3
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.footer1
+    - field.storage.block_content.field_footer_logo_2
+    - media.type.image
+id: block_content.footer1.field_footer_logo_2
+field_name: field_footer_logo_2
+entity_type: block_content
+bundle: footer1
+label: 'Footer Logo 2'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:media'
+  handler_settings:
+    target_bundles:
+      image: image
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

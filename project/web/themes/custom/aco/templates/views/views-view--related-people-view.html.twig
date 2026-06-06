@@ -1,0 +1,29 @@
+
+	<div class="swiper-wrapper">
+		{% set rows = rows[0][ "#rows" ]   %}
+		{% for row in rows %}
+			{% set item = row[ "#row" ]._entity %}
+			<div class="people-item swiper-slide">
+				<div class="item-wrap flex-column-start">
+					<div class="image-wrap">
+						<img src="images/people-image1.png" alt="People Image">
+					</div>
+					<div class="content-wrap flex-column-start">
+						<h4 class="heading30">{{item.field_title.value}}</h4>
+						<p>{{item.field_pronouns.value}}</p>
+						<span class="role">{{item.field_designation.value}}</span>
+						<p>{{item.field_description.value|raw}}</p>
+						<a href="#" class="btn btn-primary">Show Bio</a>
+					</div>
+				</div>
+			</div>
+
+		{% endfor %}
+
+
+	</div>
+	<div class="swiper-pagination"></div>
+	<div class="swiper-nav">
+		<div class="swiper-button-prev"></div>
+		<div class="swiper-button-next"></div>
+	</div>

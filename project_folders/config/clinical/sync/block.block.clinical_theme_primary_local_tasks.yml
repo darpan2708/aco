@@ -1,0 +1,22 @@
+uuid: 1f4a067d-fec0-4a0d-9dc7-700c44de88c8
+langcode: en
+status: false
+dependencies:
+  theme:
+    - clinical_theme
+_core:
+  default_config_hash: nGE3EoPQQaQCuqTUtZgw0-KIzmrqdKDzdNQf2JyPUt4
+id: clinical_theme_primary_local_tasks
+theme: clinical_theme
+region: header
+weight: -4
+provider: null
+plugin: local_tasks_block
+settings:
+  id: local_tasks_block
+  label: 'Primary tabs'
+  label_display: '0'
+  provider: core
+  primary: true
+  secondary: false
+visibility: {  }

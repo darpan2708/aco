@@ -1,0 +1,21 @@
+uuid: 5755c771-a19c-41e4-b835-13a43991ad1a
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_end_date
+    - node.type.research_article
+  module:
+    - datetime
+id: node.research_article.field_end_date
+field_name: field_end_date
+entity_type: node
+bundle: research_article
+label: 'Research End Date '
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: datetime

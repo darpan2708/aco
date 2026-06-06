@@ -1,0 +1,21 @@
+uuid: 87018b91-9969-4882-b152-91a60ba94cfb
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_image_placement
+    - paragraphs.paragraphs_type.paragraph_section
+  module:
+    - options
+id: paragraph.paragraph_section.field_image_placement
+field_name: field_image_placement
+entity_type: paragraph
+bundle: paragraph_section
+label: 'Image Alignment'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

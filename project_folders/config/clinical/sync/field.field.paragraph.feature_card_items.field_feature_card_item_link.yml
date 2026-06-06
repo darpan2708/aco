@@ -1,0 +1,23 @@
+uuid: 47fe7b8b-7f14-4fb5-92cf-9ec0448dff72
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_feature_card_item_link
+    - paragraphs.paragraphs_type.feature_card_items
+  module:
+    - link
+id: paragraph.feature_card_items.field_feature_card_item_link
+field_name: field_feature_card_item_link
+entity_type: paragraph
+bundle: feature_card_items
+label: 'Feature card item link'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  title: 1
+  link_type: 17
+field_type: link

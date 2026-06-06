@@ -1,0 +1,33 @@
+uuid: bbd60b0f-d320-4002-93ec-7ca6a40f8aa5
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.patient_stories
+    - field.field.block_content.patient_stories.field_patient_stories_items
+    - field.field.block_content.patient_stories.field_patient_stories_title
+  module:
+    - entity_reference_revisions
+id: block_content.patient_stories.default
+targetEntityType: block_content
+bundle: patient_stories
+mode: default
+content:
+  field_patient_stories_items:
+    type: entity_reference_revisions_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_patient_stories_title:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden: {  }

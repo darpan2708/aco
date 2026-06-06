@@ -1,0 +1,18 @@
+uuid: 08feb97d-50d7-4853-8152-8a053bfc4202
+langcode: en
+status: true
+dependencies:
+  module:
+    - paragraphs
+id: paragraph.field_want_our_people
+field_name: field_want_our_people
+entity_type: paragraph
+type: boolean
+settings: {  }
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

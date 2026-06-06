@@ -1,0 +1,34 @@
+uuid: ffd031f5-9299-4598-b1e3-957717c84908
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.research_landing.field_cta_section
+    - field.field.node.research_landing.field_institute_img
+    - field.field.node.research_landing.field_nvri_history
+    - field.field.node.research_landing.field_other_pages_reference
+    - field.field.node.research_landing.field_related_generic_contents
+    - field.field.node.research_landing.field_related_research
+    - field.field.node.research_landing.field_support_img
+    - node.type.research_landing
+  module:
+    - user
+id: node.research_landing.teaser
+targetEntityType: node
+bundle: research_landing
+mode: teaser
+content:
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  field_cta_section: true
+  field_institute_img: true
+  field_nvri_history: true
+  field_other_pages_reference: true
+  field_related_generic_contents: true
+  field_related_research: true
+  field_support_img: true

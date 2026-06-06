@@ -1,0 +1,36 @@
+uuid: d084c13f-345b-4333-9ccd-1982480efd45
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.location_reusable_component.field_image
+    - field.field.node.location_reusable_component.field_location_block
+    - image.style.medium
+    - node.type.location_reusable_component
+  module:
+    - image
+    - user
+id: node.location_reusable_component.teaser
+targetEntityType: node
+bundle: location_reusable_component
+mode: teaser
+content:
+  field_image:
+    type: image
+    label: hidden
+    settings:
+      image_link: content
+      image_style: medium
+      image_loading:
+        attribute: lazy
+    third_party_settings: {  }
+    weight: -1
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  field_location_block: true

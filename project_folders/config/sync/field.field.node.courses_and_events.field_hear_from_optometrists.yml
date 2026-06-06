@@ -1,0 +1,40 @@
+uuid: 683706dc-5ab4-4781-8733-103f7644ddb1
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_hear_from_optometrists
+    - node.type.courses_and_events
+    - paragraphs.paragraphs_type.hear_from_optometrists
+  module:
+    - entity_reference_revisions
+id: node.courses_and_events.field_hear_from_optometrists
+field_name: field_hear_from_optometrists
+entity_type: node
+bundle: courses_and_events
+label: 'Hear From Optometrists'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      hear_from_optometrists: hear_from_optometrists
+    negate: 0
+    target_bundles_drag_drop:
+      aco_programs:
+        weight: 5
+        enabled: false
+      banner_paragraph_type:
+        weight: 6
+        enabled: false
+      get_involved:
+        weight: 7
+        enabled: false
+      hear_from_optometrists:
+        weight: 8
+        enabled: true
+field_type: entity_reference_revisions

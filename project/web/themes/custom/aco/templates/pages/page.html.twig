@@ -1,0 +1,54 @@
+<body>
+
+	<header>
+
+
+		{% block topheader %}
+			{{ page.topheader}}
+		{% endblock %}
+
+
+		{% block header %}
+
+			<div class="container header-container flex-center-space-between">
+				
+					{{ page.header}}
+				
+			</div>
+		{% endblock %}
+
+
+	</header>
+	<section class='banner'>
+		{% block banner %}
+			{{ page.banner }}
+		{% endblock %}
+	</section>
+
+		<div class=" featured section">
+			{% block featured %}
+				{{ page.featured }}
+			{% endblock %}
+		</div>
+		{% block content %}
+			{{page.content}}
+		{% endblock %}
+
+	<footer class="footer bg-tertiary">
+		<div class="container flex-column">
+			{% block footer1 %}
+				{{ page.footer1 }}
+			{% endblock %}
+			{% block footer2 %}
+				<hr class="division">
+				{{ page.footer2 }}
+			{% endblock %}
+			{% block footer3 %}
+				<hr class="division">
+				{{ page.footer3 }}
+			{% endblock %}
+		</div>
+	</footer>
+
+	<script type="module" src="https://acoforms.s3.ap-southeast-2.amazonaws.com/tdn-custom-form.js"></script>
+</body>

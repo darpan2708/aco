@@ -1,0 +1,97 @@
+uuid: 31f2eda4-01a9-445e-ba6e-f42f97b8861e
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.our_people_section.field_our_people_section_descri
+    - field.field.paragraph.our_people_section.field_our_people_section_items
+    - field.field.paragraph.our_people_section.field_our_people_section_link
+    - field.field.paragraph.our_people_section.field_our_people_section_title
+    - field.field.paragraph.our_people_section.field_section_id
+    - field.field.paragraph.our_people_section.field_want_clinical_leaders
+    - field.field.paragraph.our_people_section.field_want_leadership
+    - field.field.paragraph.our_people_section.field_want_our_people
+    - paragraphs.paragraphs_type.our_people_section
+  module:
+    - entity_reference_revisions
+    - link
+id: paragraph.our_people_section.default
+targetEntityType: paragraph
+bundle: our_people_section
+mode: default
+content:
+  field_our_people_section_descri:
+    type: basic_string
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_our_people_section_items:
+    type: entity_reference_revisions_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  field_our_people_section_link:
+    type: link
+    label: above
+    settings:
+      trim_length: 80
+      url_only: false
+      url_plain: false
+      rel: ''
+      target: ''
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_our_people_section_title:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_section_id:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_want_clinical_leaders:
+    type: boolean
+    label: above
+    settings:
+      format: default
+      format_custom_false: ''
+      format_custom_true: ''
+    third_party_settings: {  }
+    weight: 5
+    region: content
+  field_want_leadership:
+    type: boolean
+    label: above
+    settings:
+      format: default
+      format_custom_false: ''
+      format_custom_true: ''
+    third_party_settings: {  }
+    weight: 6
+    region: content
+  field_want_our_people:
+    type: boolean
+    label: above
+    settings:
+      format: default
+      format_custom_false: ''
+      format_custom_true: ''
+    third_party_settings: {  }
+    weight: 4
+    region: content
+hidden: {  }

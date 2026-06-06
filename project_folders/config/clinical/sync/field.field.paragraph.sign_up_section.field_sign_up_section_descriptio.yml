@@ -1,0 +1,26 @@
+uuid: 2c4babdb-7303-4af9-bc7a-f71d6b244f1c
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_sign_up_section_descriptio
+    - filter.format.basic_html
+    - filter.format.full_html
+    - paragraphs.paragraphs_type.sign_up_section
+  module:
+    - text
+id: paragraph.sign_up_section.field_sign_up_section_descriptio
+field_name: field_sign_up_section_descriptio
+entity_type: paragraph
+bundle: sign_up_section
+label: 'Sign up Section Description'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats:
+    - basic_html
+    - full_html
+field_type: text_long

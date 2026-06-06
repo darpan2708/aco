@@ -1,0 +1,29 @@
+uuid: 03d9dcd9-1306-4cbd-8c60-d9402ad2cfd0
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_story_image
+    - media.type.image
+    - paragraphs.paragraphs_type.patient_stories
+id: paragraph.patient_stories.field_story_image
+field_name: field_story_image
+entity_type: paragraph
+bundle: patient_stories
+label: 'Story Image'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:media'
+  handler_settings:
+    target_bundles:
+      image: image
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

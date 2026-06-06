@@ -1,0 +1,70 @@
+uuid: 93ad9425-5075-43e3-a129-6fbe80ae84ab
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.careers.field_career_description
+    - field.field.node.careers.field_career_image
+    - field.field.node.careers.field_career_link
+    - field.field.node.careers.field_career_title
+    - field.field.node.careers.field_meta_tag
+    - node.type.careers
+  module:
+    - link
+    - metatag
+    - text
+    - user
+id: node.careers.default
+targetEntityType: node
+bundle: careers
+mode: default
+content:
+  field_career_description:
+    type: text_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 102
+    region: content
+  field_career_image:
+    type: entity_reference_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: false
+    third_party_settings: {  }
+    weight: 104
+    region: content
+  field_career_link:
+    type: link
+    label: above
+    settings:
+      trim_length: 80
+      url_only: false
+      url_plain: false
+      rel: ''
+      target: ''
+    third_party_settings: {  }
+    weight: 103
+    region: content
+  field_career_title:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 101
+    region: content
+  field_meta_tag:
+    type: metatag_empty_formatter
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 114
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden: {  }

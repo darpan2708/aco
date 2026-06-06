@@ -1,0 +1,106 @@
+uuid: f82b109e-8159-4e65-b667-3fe3b3d938ee
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.image_block.field_bottom_space
+    - field.field.paragraph.image_block.field_description
+    - field.field.paragraph.image_block.field_image
+    - field.field.paragraph.image_block.field_image_caption
+    - field.field.paragraph.image_block.field_item_link
+    - field.field.paragraph.image_block.field_reduce_space
+    - field.field.paragraph.image_block.field_section_id
+    - field.field.paragraph.image_block.field_title
+    - field.field.paragraph.image_block.field_top_space
+    - paragraphs.paragraphs_type.image_block
+  module:
+    - link
+    - text
+id: paragraph.image_block.default
+targetEntityType: paragraph
+bundle: image_block
+mode: default
+content:
+  field_bottom_space:
+    type: boolean
+    label: above
+    settings:
+      format: default
+      format_custom_false: ''
+      format_custom_true: ''
+    third_party_settings: {  }
+    weight: 6
+    region: content
+  field_description:
+    type: text_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_image:
+    type: entity_reference_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: true
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_image_caption:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 4
+    region: content
+  field_item_link:
+    type: link
+    label: above
+    settings:
+      trim_length: 80
+      url_only: false
+      url_plain: false
+      rel: ''
+      target: ''
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  field_reduce_space:
+    type: boolean
+    label: above
+    settings:
+      format: default
+      format_custom_false: ''
+      format_custom_true: ''
+    third_party_settings: {  }
+    weight: 7
+    region: content
+  field_section_id:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_title:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_top_space:
+    type: boolean
+    label: above
+    settings:
+      format: default
+      format_custom_false: ''
+      format_custom_true: ''
+    third_party_settings: {  }
+    weight: 5
+    region: content
+hidden: {  }

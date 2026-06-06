@@ -1,0 +1,19 @@
+uuid: 842713de-8ef0-4b8b-ae66-efea69572d3d
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.menu_link_content.field_menu_name
+    - system.menu.aco-block-menu
+id: menu_link_content.aco-block-menu.field_menu_name
+field_name: field_menu_name
+entity_type: menu_link_content
+bundle: aco-block-menu
+label: 'Menu Name'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

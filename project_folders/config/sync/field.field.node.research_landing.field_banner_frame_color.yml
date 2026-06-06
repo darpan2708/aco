@@ -1,0 +1,23 @@
+uuid: ab26680a-79bf-44de-8a88-27f64948b1b7
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_banner_frame_color
+    - node.type.research_landing
+  module:
+    - options
+id: node.research_landing.field_banner_frame_color
+field_name: field_banner_frame_color
+entity_type: node
+bundle: research_landing
+label: 'Banner Frame Color'
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: frame-green
+default_value_callback: ''
+settings: {  }
+field_type: list_string

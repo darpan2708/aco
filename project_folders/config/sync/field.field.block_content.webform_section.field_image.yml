@@ -1,0 +1,29 @@
+uuid: ff281b17-3bd7-4276-b414-e51c439ecb03
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.webform_section
+    - field.storage.block_content.field_image
+    - media.type.image
+id: block_content.webform_section.field_image
+field_name: field_image
+entity_type: block_content
+bundle: webform_section
+label: Image
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:media'
+  handler_settings:
+    target_bundles:
+      image: image
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

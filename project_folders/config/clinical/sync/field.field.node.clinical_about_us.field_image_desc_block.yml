@@ -1,0 +1,82 @@
+uuid: 18411559-e22b-40e5-b50c-a7e0f40cffbd
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_image_desc_block
+    - node.type.clinical_about_us
+    - paragraphs.paragraphs_type.image_block
+  module:
+    - entity_reference_revisions
+id: node.clinical_about_us.field_image_desc_block
+field_name: field_image_desc_block
+entity_type: node
+bundle: clinical_about_us
+label: 'Image Block'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      image_block: image_block
+    negate: 0
+    target_bundles_drag_drop:
+      aco_programs:
+        weight: 19
+        enabled: false
+      banner_paragraph_type:
+        weight: 20
+        enabled: false
+      card_items:
+        weight: 21
+        enabled: false
+      card_paragraph:
+        weight: 22
+        enabled: false
+      card_section:
+        weight: 23
+        enabled: false
+      contact_listing_card:
+        weight: 24
+        enabled: false
+      cta_section:
+        weight: 25
+        enabled: false
+      get_involved:
+        weight: 26
+        enabled: false
+      hear_from_optometrists:
+        weight: 27
+        enabled: false
+      image_block:
+        weight: 28
+        enabled: true
+      list_paragraph_type:
+        weight: 29
+        enabled: false
+      paragraph_section:
+        weight: 30
+        enabled: false
+      patient_stories:
+        weight: 31
+        enabled: false
+      reviews_slider:
+        weight: 32
+        enabled: false
+      sign_up_section:
+        weight: 33
+        enabled: false
+      title_description:
+        weight: 34
+        enabled: false
+      title_links_block_paragraph:
+        weight: 35
+        enabled: false
+      webform_section:
+        weight: 36
+        enabled: false
+field_type: entity_reference_revisions

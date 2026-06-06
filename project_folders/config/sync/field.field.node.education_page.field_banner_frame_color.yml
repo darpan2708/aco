@@ -1,0 +1,23 @@
+uuid: 79dd2e29-1c7d-457d-ab33-0351b48d211c
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_banner_frame_color
+    - node.type.education_page
+  module:
+    - options
+id: node.education_page.field_banner_frame_color
+field_name: field_banner_frame_color
+entity_type: node
+bundle: education_page
+label: 'Banner Frame Color'
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: frame-green
+default_value_callback: ''
+settings: {  }
+field_type: list_string

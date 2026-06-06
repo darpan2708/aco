@@ -1,0 +1,7 @@
+uuid: 0dd2f8ba-6471-4877-a304-bee7edea38d7
+langcode: en
+status: false
+dependencies: {  }
+formId: node_nvri_publications_form
+captchaType: default
+label: node_nvri_publications_form

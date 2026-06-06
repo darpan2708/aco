@@ -1,0 +1,22 @@
+uuid: 0c731dd9-4e28-47c8-bb44-65ee18fdf9af
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.about_us_professional
+id: node.about_us_professional.promote
+field_name: promote
+entity_type: node
+bundle: about_us_professional
+label: 'Promoted to front page'
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

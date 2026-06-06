@@ -1,0 +1,24 @@
+uuid: 7782a127-aacd-4393-9b7d-6490d49d771e
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_life_members
+    - filter.format.plain_text
+    - paragraphs.paragraphs_type.life_members
+  module:
+    - text
+id: paragraph.life_members.field_life_members
+field_name: field_life_members
+entity_type: paragraph
+bundle: life_members
+label: 'Life Members'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats:
+    - plain_text
+field_type: text_long

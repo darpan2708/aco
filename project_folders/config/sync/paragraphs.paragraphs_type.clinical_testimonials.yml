@@ -1,0 +1,10 @@
+uuid: 527183a6-c246-4e9f-9eb8-3c313f08b9f9
+langcode: en
+status: true
+dependencies: {  }
+id: clinical_testimonials
+label: 'Clinical Testimonials'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

@@ -1,0 +1,26 @@
+uuid: 70196f39-be24-48f2-bf30-3a40a9b518e8
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_video_text
+    - filter.format.plain_text
+    - paragraphs.paragraphs_type.video_section
+  module:
+    - text
+id: paragraph.video_section.field_video_text
+field_name: field_video_text
+entity_type: paragraph
+bundle: video_section
+label: 'Video Text'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  display_summary: false
+  required_summary: false
+  allowed_formats:
+    - plain_text
+field_type: text_with_summary

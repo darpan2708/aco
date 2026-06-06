@@ -1,0 +1,29 @@
+uuid: f0a18483-5e1a-4d62-855a-ac9fb1272bff
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.footer_2
+    - field.storage.block_content.field_flag_3
+    - media.type.image
+id: block_content.footer_2.field_flag_3
+field_name: field_flag_3
+entity_type: block_content
+bundle: footer_2
+label: 'Flag 3'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:media'
+  handler_settings:
+    target_bundles:
+      image: image
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

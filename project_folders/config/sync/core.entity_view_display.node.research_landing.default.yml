@@ -1,0 +1,141 @@
+uuid: ae6d3ce5-db60-4bfd-b70e-48f29b6213cd
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.research_landing.field_banner
+    - field.field.node.research_landing.field_banner_frame_color
+    - field.field.node.research_landing.field_benefits_blocks
+    - field.field.node.research_landing.field_cta_section
+    - field.field.node.research_landing.field_institute_img
+    - field.field.node.research_landing.field_meta_tag
+    - field.field.node.research_landing.field_nvri_history
+    - field.field.node.research_landing.field_other_pages_reference
+    - field.field.node.research_landing.field_reference_page
+    - field.field.node.research_landing.field_related_research
+    - field.field.node.research_landing.field_sub_title
+    - field.field.node.research_landing.field_support_img
+    - node.type.research_landing
+  module:
+    - entity_reference_revisions
+    - image
+    - metatag
+    - options
+    - user
+id: node.research_landing.default
+targetEntityType: node
+bundle: research_landing
+mode: default
+content:
+  field_banner:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 109
+    region: content
+  field_banner_frame_color:
+    type: list_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 113
+    region: content
+  field_benefits_blocks:
+    type: entity_reference_revisions_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  field_cta_section:
+    type: entity_reference_revisions_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 10
+    region: content
+  field_institute_img:
+    type: image
+    label: above
+    settings:
+      image_link: ''
+      image_style: ''
+      image_loading:
+        attribute: lazy
+    third_party_settings: {  }
+    weight: 112
+    region: content
+  field_meta_tag:
+    type: metatag_empty_formatter
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 114
+    region: content
+  field_nvri_history:
+    type: entity_reference_revisions_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 102
+    region: content
+  field_other_pages_reference:
+    type: entity_reference_revisions_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 109
+    region: content
+  field_reference_page:
+    type: entity_reference_revisions_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 114
+    region: content
+  field_related_research:
+    type: entity_reference_revisions_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 107
+    region: content
+  field_sub_title:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 12
+    region: content
+  field_support_img:
+    type: image
+    label: above
+    settings:
+      image_link: ''
+      image_style: ''
+      image_loading:
+        attribute: lazy
+    third_party_settings: {  }
+    weight: 113
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden: {  }

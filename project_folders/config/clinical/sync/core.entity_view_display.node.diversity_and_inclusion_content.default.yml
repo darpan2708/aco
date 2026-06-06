@@ -1,0 +1,93 @@
+uuid: ba615c4c-6e5b-4710-809d-a36fb5ea67d3
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.diversity_and_inclusion_content.field_accordian_2
+    - field.field.node.diversity_and_inclusion_content.field_accordian_sections
+    - field.field.node.diversity_and_inclusion_content.field_benefits_blocks
+    - field.field.node.diversity_and_inclusion_content.field_how_to_apply_accordian
+    - field.field.node.diversity_and_inclusion_content.field_image_blocks
+    - field.field.node.diversity_and_inclusion_content.field_paragraph_banner
+    - field.field.node.diversity_and_inclusion_content.field_quick_links
+    - node.type.diversity_and_inclusion_content
+  module:
+    - entity_reference_revisions
+    - user
+id: node.diversity_and_inclusion_content.default
+targetEntityType: node
+bundle: diversity_and_inclusion_content
+mode: default
+content:
+  field_accordian_2:
+    type: entity_reference_revisions_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 5
+    region: content
+  field_accordian_sections:
+    type: entity_reference_revisions_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 8
+    region: content
+  field_benefits_blocks:
+    type: entity_reference_revisions_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_how_to_apply_accordian:
+    type: entity_reference_revisions_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 4
+    region: content
+  field_image_blocks:
+    type: entity_reference_revisions_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 7
+    region: content
+  field_paragraph_banner:
+    type: entity_reference_revisions_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 6
+    region: content
+  field_quick_links:
+    type: entity_reference_revisions_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
+    region: content
+hidden:
+  field_accordian_sections: true
+  field_image_blocks: true
+  field_paragraph_banner: true

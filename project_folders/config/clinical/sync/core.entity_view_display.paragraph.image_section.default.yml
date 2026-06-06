@@ -1,0 +1,35 @@
+uuid: 3dd800ca-a33a-43cf-8d09-7e3724981e0d
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.image_section.field_body_image
+    - field.field.paragraph.image_section.field_body_image_caption
+    - paragraphs.paragraphs_type.image_section
+  module:
+    - image
+    - text
+id: paragraph.image_section.default
+targetEntityType: paragraph
+bundle: image_section
+mode: default
+content:
+  field_body_image:
+    type: image
+    label: above
+    settings:
+      image_link: ''
+      image_style: ''
+      image_loading:
+        attribute: lazy
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_body_image_caption:
+    type: text_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
+    region: content
+hidden: {  }

@@ -1,0 +1,88 @@
+uuid: 188af93c-5a87-4951-904a-b5d5f39c80aa
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_image_block1
+    - node.type.teir_1
+    - paragraphs.paragraphs_type.image_block
+  module:
+    - entity_reference_revisions
+id: node.teir_1.field_image_block1
+field_name: field_image_block1
+entity_type: node
+bundle: teir_1
+label: 'Image Block'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      image_block: image_block
+    negate: 0
+    target_bundles_drag_drop:
+      accordion_section:
+        weight: 21
+        enabled: false
+      aco_programs:
+        weight: 22
+        enabled: false
+      banner_paragraph_type:
+        weight: 23
+        enabled: false
+      card_items:
+        weight: 24
+        enabled: false
+      card_paragraph:
+        weight: 25
+        enabled: false
+      card_section:
+        weight: 26
+        enabled: false
+      clinical_testimonials:
+        weight: 27
+        enabled: false
+      contact_listing_card:
+        weight: 28
+        enabled: false
+      cta_section:
+        weight: 29
+        enabled: false
+      get_involved:
+        weight: 30
+        enabled: false
+      hear_from_optometrists:
+        weight: 31
+        enabled: false
+      image_block:
+        weight: 32
+        enabled: true
+      list_paragraph_type:
+        weight: 33
+        enabled: false
+      paragraph_section:
+        weight: 34
+        enabled: false
+      patient_stories:
+        weight: 35
+        enabled: false
+      reviews_slider:
+        weight: 36
+        enabled: false
+      sign_up_section:
+        weight: 37
+        enabled: false
+      title_description:
+        weight: 38
+        enabled: false
+      title_links_block_paragraph:
+        weight: 39
+        enabled: false
+      webform_section:
+        weight: 40
+        enabled: false
+field_type: entity_reference_revisions

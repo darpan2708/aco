@@ -1,0 +1,23 @@
+uuid: 27c34692-58a9-4523-b015-923a1ad2b0d2
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.main_menu_block
+    - field.storage.block_content.field_top_header_menu
+id: block_content.main_menu_block.field_top_header_menu
+field_name: field_top_header_menu
+entity_type: block_content
+bundle: main_menu_block
+label: 'Top Header Menu'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:menu'
+  handler_settings:
+    target_bundles: null
+    auto_create: false
+field_type: entity_reference

@@ -1,0 +1,19 @@
+uuid: 889bc737-f020-4489-9f42-589b0bc43fe9
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_title
+    - paragraphs.paragraphs_type.quick_links
+id: paragraph.quick_links.field_title
+field_name: field_title
+entity_type: paragraph
+bundle: quick_links
+label: Title
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

@@ -1,0 +1,52 @@
+uuid: 0ea095d4-963b-4a7f-ae95-2a2c13b1063f
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_about_us_cta
+    - node.type.about_us_professional
+    - paragraphs.paragraphs_type.cta_section
+  module:
+    - entity_reference_revisions
+id: node.about_us_professional.field_about_us_cta
+field_name: field_about_us_cta
+entity_type: node
+bundle: about_us_professional
+label: 'About us CTA'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      cta_section: cta_section
+    negate: 0
+    target_bundles_drag_drop:
+      about_us_our_mission:
+        weight: 9
+        enabled: false
+      aco_programs:
+        weight: 10
+        enabled: false
+      banner_paragraph_type:
+        weight: 11
+        enabled: false
+      cta_section:
+        weight: 12
+        enabled: true
+      education_paragraph_section:
+        weight: 13
+        enabled: false
+      get_involved:
+        weight: 14
+        enabled: false
+      hear_from_optometrists:
+        weight: 15
+        enabled: false
+      our_mission_items:
+        weight: 16
+        enabled: false
+field_type: entity_reference_revisions

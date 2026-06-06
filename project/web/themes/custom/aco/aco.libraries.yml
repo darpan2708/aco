@@ -1,0 +1,23 @@
+global-styling:
+
+  version: 1.3.5.x
+
+  css:
+    theme:
+      css/daterangepicker.css: {}
+      css/swiper.min.css: {}
+      css/select2.min.css: {}
+      css/main.css: {}
+      css/main.min.css: {}
+      css/main.min.css.map: {}
+  js:
+    js/main.js: {}
+    js/select2.min.js: {}
+    js/daterangepicker.js: {}
+    js/swiper.min.js: {}
+    js/moment.js: {}
+    js/scripts.js: {}
+    js/course_home_search.js: {}
+  dependencies:
+    - core/jquery
+    - core/jquery.ui

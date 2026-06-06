@@ -1,0 +1,63 @@
+uuid: abcc9ab8-7ffb-4c04-8b02-6dcc5f3b7ff4
+dependencies:
+  module:
+    - block
+    - text
+    - user
+entity:
+  id:
+    -
+      value: 8
+  uuid:
+    -
+      value: abcc9ab8-7ffb-4c04-8b02-6dcc5f3b7ff4
+  revision_id:
+    -
+      value: 8
+  langcode:
+    -
+      value: en
+  type:
+    -
+      target_id: footer_2
+      target_type: block_content_type
+      target_uuid: e54f3212-0680-4dff-a0d1-43700ac5b304
+  revision_created:
+    -
+      value: '2025-01-31T12:37:52+00:00'
+      format: 'Y-m-d\TH:i:sP'
+  revision_user: {  }
+  status:
+    -
+      value: true
+  info:
+    -
+      value: 'Footer 2 Block'
+  changed:
+    -
+      value: '2025-01-31T12:37:52+00:00'
+      format: 'Y-m-d\TH:i:sP'
+  reusable:
+    -
+      value: true
+  default_langcode:
+    -
+      value: true
+  revision_translation_affected:
+    -
+      value: true
+  field_flag_1: {  }
+  field_flag_2: {  }
+  field_flag_3: {  }
+  field_footer_text_1: {  }
+  field_footer_text_2: {  }
+  field_quick_links:
+    -
+      target_id: quick-links
+      target_type: menu
+      target_uuid: c6bd56b0-7677-4644-8467-64cb4831f2ab
+  field_quick_links_2:
+    -
+      target_id: quick-links-2
+      target_type: menu
+      target_uuid: e70e3e53-8380-4d29-9fdf-dd9a3561d45a

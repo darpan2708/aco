@@ -1,0 +1,26 @@
+uuid: 8e7de673-25e1-4106-8cba-9ec9f22a3f14
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_body_video_caption
+    - filter.format.basic_html
+    - filter.format.full_html
+    - paragraphs.paragraphs_type.video_section
+  module:
+    - text
+id: paragraph.video_section.field_body_video_caption
+field_name: field_body_video_caption
+entity_type: paragraph
+bundle: video_section
+label: 'Body Video Caption'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats:
+    - basic_html
+    - full_html
+field_type: text_long

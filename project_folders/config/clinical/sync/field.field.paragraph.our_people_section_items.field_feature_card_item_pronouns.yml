@@ -1,0 +1,19 @@
+uuid: 2759d6d1-8aee-449b-b606-3ecf1e19f540
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_feature_card_item_pronouns
+    - paragraphs.paragraphs_type.our_people_section_items
+id: paragraph.our_people_section_items.field_feature_card_item_pronouns
+field_name: field_feature_card_item_pronouns
+entity_type: paragraph
+bundle: our_people_section_items
+label: 'Feature card item Pronouns'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

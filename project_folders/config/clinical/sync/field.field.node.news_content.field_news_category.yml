@@ -1,0 +1,29 @@
+uuid: 0014f1d4-98fc-4a1b-baa2-46417c30eb17
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_news_category
+    - node.type.news_content
+    - taxonomy.vocabulary.news_category
+id: node.news_content.field_news_category
+field_name: field_news_category
+entity_type: node
+bundle: news_content
+label: 'News Category '
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      news_category: news_category
+    sort:
+      field: name
+      direction: asc
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

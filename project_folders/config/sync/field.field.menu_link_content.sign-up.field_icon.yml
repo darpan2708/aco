@@ -1,0 +1,29 @@
+uuid: a178f6a2-5f41-4125-b230-c13d4f68d018
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.menu_link_content.field_icon
+    - media.type.image
+    - system.menu.sign-up
+id: menu_link_content.sign-up.field_icon
+field_name: field_icon
+entity_type: menu_link_content
+bundle: sign-up
+label: Image
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:media'
+  handler_settings:
+    target_bundles:
+      image: image
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

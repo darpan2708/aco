@@ -1,0 +1,19 @@
+uuid: 3007a04f-4899-4253-ad6a-42d18e17cc62
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_days_and_timing
+    - paragraphs.paragraphs_type.contact_opening_hours
+id: paragraph.contact_opening_hours.field_days_and_timing
+field_name: field_days_and_timing
+entity_type: paragraph
+bundle: contact_opening_hours
+label: 'Days and Timing'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

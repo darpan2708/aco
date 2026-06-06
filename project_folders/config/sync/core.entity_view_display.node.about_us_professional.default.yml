@@ -1,0 +1,95 @@
+uuid: 5dbdddf5-12cb-41ee-b490-b203bb330e82
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.about_us_professional.field_about_us_cta
+    - field.field.node.about_us_professional.field_about_us_paragraph
+    - field.field.node.about_us_professional.field_about_us_professional_bann
+    - field.field.node.about_us_professional.field_aco_news
+    - field.field.node.about_us_professional.field_banner_frame_color
+    - field.field.node.about_us_professional.field_card_section
+    - field.field.node.about_us_professional.field_careers
+    - field.field.node.about_us_professional.field_meta_tag
+    - node.type.about_us_professional
+  module:
+    - entity_reference_revisions
+    - metatag
+    - options
+    - user
+id: node.about_us_professional.default
+targetEntityType: node
+bundle: about_us_professional
+mode: default
+content:
+  field_about_us_cta:
+    type: entity_reference_revisions_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 103
+    region: content
+  field_about_us_paragraph:
+    type: entity_reference_revisions_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 104
+    region: content
+  field_about_us_professional_bann:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 101
+    region: content
+  field_aco_news:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 106
+    region: content
+  field_banner_frame_color:
+    type: list_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 113
+    region: content
+  field_card_section:
+    type: entity_reference_revisions_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 108
+    region: content
+  field_careers:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 105
+    region: content
+  field_meta_tag:
+    type: metatag_empty_formatter
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 114
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden: {  }

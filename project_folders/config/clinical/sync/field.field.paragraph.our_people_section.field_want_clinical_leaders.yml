@@ -1,0 +1,21 @@
+uuid: 54ca7fb3-1960-475f-9995-6422276a0b18
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_want_clinical_leaders
+    - paragraphs.paragraphs_type.our_people_section
+id: paragraph.our_people_section.field_want_clinical_leaders
+field_name: field_want_clinical_leaders
+entity_type: paragraph
+bundle: our_people_section
+label: 'Want Clinical Leaders?'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

@@ -1,0 +1,60 @@
+uuid: 7d36011c-2a6f-43e8-a57d-d2cb0ef6bb3c
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.clinical_service_landing.field_about_us_cta
+    - field.field.node.clinical_service_landing.field_image_block
+    - field.field.node.clinical_service_landing.field_paragraph_banner
+    - field.field.node.clinical_service_landing.field_patient_testimonials
+    - node.type.clinical_service_landing
+  module:
+    - entity_reference_revisions
+    - user
+id: node.clinical_service_landing.default
+targetEntityType: node
+bundle: clinical_service_landing
+mode: default
+content:
+  field_about_us_cta:
+    type: entity_reference_revisions_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 103
+    region: content
+  field_image_block:
+    type: entity_reference_revisions_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 105
+    region: content
+  field_paragraph_banner:
+    type: entity_reference_revisions_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 107
+    region: content
+  field_patient_testimonials:
+    type: entity_reference_revisions_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 108
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden: {  }

@@ -1,0 +1,29 @@
+uuid: e1dfecfb-24e1-42c5-bdd7-dcb314633d71
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_organizational_roles
+    - node.type.people
+    - taxonomy.vocabulary.organizational_roles
+id: node.people.field_organizational_roles
+field_name: field_organizational_roles
+entity_type: node
+bundle: people
+label: 'Organizational Roles'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      organizational_roles: organizational_roles
+    sort:
+      field: name
+      direction: asc
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

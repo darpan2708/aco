@@ -1,0 +1,40 @@
+uuid: 45eac406-7322-4318-923d-7be147dc6840
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.clinical_homepage.field_card_section
+    - field.field.node.clinical_homepage.field_cta_section
+    - field.field.node.clinical_homepage.field_home_cta_link
+    - field.field.node.clinical_homepage.field_image_link_block
+    - field.field.node.clinical_homepage.field_locations_block
+    - field.field.node.clinical_homepage.field_meta_tag
+    - field.field.node.clinical_homepage.field_news_section
+    - field.field.node.clinical_homepage.field_paragraph_banner
+    - field.field.node.clinical_homepage.field_patient_testimonials
+    - field.field.node.clinical_homepage.field_sites_block
+    - node.type.clinical_homepage
+  module:
+    - user
+id: node.clinical_homepage.teaser
+targetEntityType: node
+bundle: clinical_homepage
+mode: teaser
+content:
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  field_card_section: true
+  field_cta_section: true
+  field_home_cta_link: true
+  field_image_link_block: true
+  field_locations_block: true
+  field_meta_tag: true
+  field_news_section: true
+  field_paragraph_banner: true
+  field_patient_testimonials: true
+  field_sites_block: true

@@ -1,0 +1,10 @@
+uuid: aa2c634e-955d-4ac8-9165-dc32aeff6831
+langcode: en
+status: true
+dependencies: {  }
+id: webform_section
+label: 'Webform Section'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

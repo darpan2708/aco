@@ -1,0 +1,29 @@
+uuid: 8d56b919-8c4c-4c84-8f59-7d23b8dd1542
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_upcoming_events
+    - node.type.education_page
+    - node.type.events
+id: node.education_page.field_upcoming_events
+field_name: field_upcoming_events
+entity_type: node
+bundle: education_page
+label: 'Upcoming Events'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      events: events
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

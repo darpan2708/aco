@@ -1,0 +1,10 @@
+uuid: 183e21b9-4cac-43d3-865e-397913c632f5
+langcode: en
+status: true
+dependencies: {  }
+id: view_paragraph
+label: 'View Paragraph'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

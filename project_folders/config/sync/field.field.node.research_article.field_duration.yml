@@ -1,0 +1,19 @@
+uuid: 35f25ada-f1f8-484a-bd0c-fd5fbd2d4d2c
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_duration
+    - node.type.research_article
+id: node.research_article.field_duration
+field_name: field_duration
+entity_type: node
+bundle: research_article
+label: Duration
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

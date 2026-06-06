@@ -1,0 +1,50 @@
+uuid: 33a5d113-2961-416f-8a84-80f5ec43fdd0
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.hear_from_optometrists.field_testimonial_designation
+    - field.field.paragraph.hear_from_optometrists.field_testimonials_description
+    - field.field.paragraph.hear_from_optometrists.field_testimonials_image
+    - field.field.paragraph.hear_from_optometrists.field_testimonials_name
+    - paragraphs.paragraphs_type.hear_from_optometrists
+  module:
+    - text
+id: paragraph.hear_from_optometrists.default
+targetEntityType: paragraph
+bundle: hear_from_optometrists
+mode: default
+content:
+  field_testimonial_designation:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  field_testimonials_description:
+    type: text_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_testimonials_image:
+    type: entity_reference_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: false
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_testimonials_name:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 1
+    region: content
+hidden: {  }

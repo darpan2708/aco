@@ -1,0 +1,184 @@
+uuid: 31b2a39f-9e03-4c4d-970d-8a6caf928d53
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.menu_link_content.field_embedded_form_reference
+    - paragraphs.paragraphs_type.embedded_form
+    - system.menu.sign-up
+  module:
+    - entity_reference_revisions
+id: menu_link_content.sign-up.field_embedded_form_reference
+field_name: field_embedded_form_reference
+entity_type: menu_link_content
+bundle: sign-up
+label: 'Embedded Form Reference'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      embedded_form: embedded_form
+    negate: 0
+    target_bundles_drag_drop:
+      accordion:
+        weight: 53
+        enabled: false
+      accordion_reference:
+        weight: 54
+        enabled: false
+      accordion_section:
+        weight: 55
+        enabled: false
+      aco_fellows:
+        weight: 56
+        enabled: false
+      aco_programs:
+        weight: 57
+        enabled: false
+      award_recipients:
+        weight: 58
+        enabled: false
+      banner_paragraph_type:
+        weight: 59
+        enabled: false
+      block_quote_section:
+        weight: 60
+        enabled: false
+      card_items:
+        weight: 61
+        enabled: false
+      card_paragraph:
+        weight: 62
+        enabled: false
+      card_section:
+        weight: 63
+        enabled: false
+      card_slider:
+        weight: 64
+        enabled: false
+      clinical_testimonial_slider:
+        weight: 66
+        enabled: false
+      clinical_testimonials:
+        weight: 65
+        enabled: false
+      contact_listing_card:
+        weight: 67
+        enabled: false
+      content_block_pargraph:
+        weight: 68
+        enabled: false
+      cta_section:
+        weight: 69
+        enabled: false
+      description_section:
+        weight: 70
+        enabled: false
+      embedded_form:
+        weight: 71
+        enabled: true
+      file_upload:
+        weight: 72
+        enabled: false
+      get_involved:
+        weight: 73
+        enabled: false
+      hear_from_optometrists:
+        weight: 74
+        enabled: false
+      icon_list:
+        weight: 75
+        enabled: false
+      image_block:
+        weight: 76
+        enabled: false
+      image_section:
+        weight: 77
+        enabled: false
+      life_members:
+        weight: 78
+        enabled: false
+      link_paragraph:
+        weight: 79
+        enabled: false
+      list_paragraph_type:
+        weight: 80
+        enabled: false
+      location:
+        weight: 81
+        enabled: false
+      members_name:
+        weight: 82
+        enabled: false
+      news_article_body:
+        weight: 83
+        enabled: false
+      nvri_history:
+        weight: 84
+        enabled: false
+      paragraph_section:
+        weight: 85
+        enabled: false
+      paragraph_section_reference:
+        weight: 86
+        enabled: false
+      patient_stories:
+        weight: 87
+        enabled: false
+      pdf:
+        weight: 88
+        enabled: false
+      pdf_links:
+        weight: 89
+        enabled: false
+      people:
+        weight: 90
+        enabled: false
+      people_reference:
+        weight: 91
+        enabled: false
+      quick_links:
+        weight: 92
+        enabled: false
+      reports_and_policies:
+        weight: 93
+        enabled: false
+      researcher_section:
+        weight: 94
+        enabled: false
+      reviews_slider:
+        weight: 95
+        enabled: false
+      sign_up_section:
+        weight: 96
+        enabled: false
+      supported_by_section:
+        weight: 97
+        enabled: false
+      title_description:
+        weight: 98
+        enabled: false
+      title_links_block_paragraph:
+        weight: 99
+        enabled: false
+      video_section:
+        weight: 100
+        enabled: false
+      view_paragraph:
+        weight: 101
+        enabled: false
+      webform_paragraph:
+        weight: 102
+        enabled: false
+      webform_section:
+        weight: 103
+        enabled: false
+      yearly_award:
+        weight: 104
+        enabled: false
+field_type: entity_reference_revisions

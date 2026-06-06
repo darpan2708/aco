@@ -1,0 +1,8 @@
+uuid: 886f2d80-7333-4663-8e00-9dcea68736a4
+langcode: en
+status: true
+dependencies: {  }
+id: how_to_join_block
+label: 'How to join block'
+revision: false
+description: null

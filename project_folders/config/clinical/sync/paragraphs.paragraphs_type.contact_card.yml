@@ -1,0 +1,10 @@
+uuid: 2a326d09-b432-4fb1-b9ef-9c9f2dd8144d
+langcode: en
+status: true
+dependencies: {  }
+id: contact_card
+label: 'Contact Card'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

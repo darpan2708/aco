@@ -1,0 +1,25 @@
+uuid: 05003cdc-553b-40a8-8d2d-8d502f785d48
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.aco_fellows.field_aco_fellows
+    - paragraphs.paragraphs_type.aco_fellows
+  module:
+    - text
+id: paragraph.aco_fellows.default
+targetEntityType: paragraph
+bundle: aco_fellows
+mode: default
+content:
+  field_aco_fellows:
+    type: text_textarea
+    weight: 0
+    region: content
+    settings:
+      rows: 5
+      placeholder: ''
+    third_party_settings: {  }
+hidden:
+  created: true
+  status: true

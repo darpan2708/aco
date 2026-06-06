@@ -1,0 +1,96 @@
+@use "../vars" as *;
+
+
+footer {
+    color: #EAECF4;
+
+    &.bg-tertiary {
+        color: #EAECF4;
+    }
+
+    .container {
+        padding: 48px 0;
+        gap: 40px;
+    }
+
+    .help-block {
+        margin-top: 40px;
+        .container {
+            padding: 0;
+            gap: 0;
+        }
+
+        .help-card {
+            &.help-card-left {
+                padding-left: 15px;
+    
+            }
+            &.help-card-right {
+                padding-right: 15px;
+            }
+        }
+    }
+
+    .help-card {
+        &.help-card-left {
+            background-color: $color-background-secondary;
+        }
+    }
+
+    hr {
+        background-color: $color-white;
+        height: 1.5px;
+    }
+}
+
+.socials {
+    gap: 12px;
+    
+    label {
+        width: 100%;
+        color: #fff;
+    }
+
+    .socials-wrap {
+        gap: 16px;
+    }
+}
+
+.links-block {
+    label {
+        font-size: 20px;
+        line-height: 125%;
+        margin-bottom: 20px;
+        color: #fff;
+    }
+}
+
+.links-wrap {
+    gap: 8%;
+}
+
+.links-column {
+    list-style: none;
+    padding: 0;
+    gap: 12px;
+    flex: 0.5;
+    margin: 0;
+
+    a {
+        color: #EAECF4;
+    }
+}
+
+.ack-column {
+    gap: 23px;
+    flex: 1;
+
+    .images {
+        gap: 13px;
+    }
+
+    p {
+        font-size: 14px;
+        line-height: 25px;
+    }
+}

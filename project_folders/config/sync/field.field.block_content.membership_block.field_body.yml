@@ -1,0 +1,26 @@
+uuid: b2fc3b6a-1d25-44f0-a45e-54b48b0a9f3b
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.membership_block
+    - field.storage.block_content.field_body
+    - filter.format.basic_html
+    - filter.format.full_html
+  module:
+    - text
+id: block_content.membership_block.field_body
+field_name: field_body
+entity_type: block_content
+bundle: membership_block
+label: Body
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats:
+    - basic_html
+    - full_html
+field_type: text_long

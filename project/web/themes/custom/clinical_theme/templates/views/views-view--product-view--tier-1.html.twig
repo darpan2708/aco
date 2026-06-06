@@ -1,0 +1,131 @@
+<section class="feature-products-block">
+	<div class="container flex-column">
+		<h4 class="heading32">Featured Glasses</h4>
+		<div class="cat-toggle-btns flex-start">
+			{{ exposed }}
+		</div>
+		{% set rows = rows[0]["#rows"] %}
+		{% set total_products = rows|length %}
+		{% set products_per_block = 4 %}
+		{% set total_blocks = (total_products / products_per_block)|round(0, 'ceil') %}
+
+	<form class="flex-center-center" id="{{ exposed['#id'] }}" action="{{ exposed['#action'] }}" method="{{ exposed['#method'] }}">
+
+			<div id="loader" style="display:none;">
+			<div class="spinner"></div>
+			</div>
+			
+			<div class="product-cards-carousel swiper carousel nav-right">
+				<div class="swiper-wrapper">
+					{% for block_index in 0..(total_blocks - 1) %}
+						{% set current_block = rows[block_index * products_per_block:(block_index + 1) * products_per_block] %}	
+						<div
+							class="product-card-item swiper-slide flex" data-product-id="{{ first_product.id }}">
+							<!-- Big Product Card -->
+							{% set first_product = current_block[0]["#row"]._entity %}			
+							{% set bigproduct_image_urls = [] %}
+
+							{% for bigproduct_image_item in first_product.field_block_image %}
+								{% set bigproduct_images_entity = bigproduct_image_item.entity %}
+								{% set bigproduct_medias_image_entity = bigproduct_images_entity.field_media_image.entity %}
+								{% set bigproduct_image_urls = bigproduct_image_urls|merge([file_url(bigproduct_medias_image_entity.uri.value)]) %}
+							{% endfor %}
+							
+							<div class="product-card-big">
+								{% set first_product_image_entity = first_product.field_block_image.entity %}
+								{% set first_product_media_entity = first_product_image_entity.field_media_image.entity %}
+								<img src="{{ file_url(first_product_media_entity.uri.value) }}" alt="">
+								<div class="content-wrap flex-column">
+									<label class="heading20">{{ first_product.title.value }}</label>
+									<p>{{ first_product.field_event_title.value }}</p>
+									<!-- Hidden fields -->
+									<input type="hidden" class="product-images-big" value="{{ bigproduct_image_urls|json_encode }}">
+									<input type="hidden" class="product-description" value="{{ first_product.field_description.value|raw }}">
+									<input type="hidden" class="product-brand" value="{{ first_product.field_product_brand.value }}">
+									<input type="hidden" class="product-size" value="{{ first_product.field_product_size.value }}">
+									<input type="hidden" class="product-material" value="{{ first_product.field_product_frame_material.value }}">
+									<input type="hidden" class="product-color" value="{{ first_product.field_product_frame_color.value }}">
+									<input type="hidden" class="product-ves" value="{{ first_product.field_ves.value }}">
+									<input type="hidden" class="product-vasss" value="{{ first_product.field_vasss.value }}">
+									<input type="hidden" class="product-id" value="{{ first_product.id }}">
+									<input type="hidden" class="link-title" value="{{ first_product.field_cta_link.title }}">
+									<input type="hidden" class="link-url" value="{{ first_product.field_cta_link.0.url }}">
+								</div>
+								<div class="product-hover"></div>
+							</div>
+
+							<!-- Small Product Cards -->
+							<div class="product-collection flex-column">
+								{% for product in current_block[1:] %}
+									{% set small_product = product["#row"]._entity %}
+										{% set smallproduct_image_urls = [] %}
+
+								{% for smallproduct_image_item in small_product.field_block_image %}
+									{% set images_entity = smallproduct_image_item.entity %}
+									{% set smallproduct_medias_image_entity = images_entity.field_media_image.entity %}
+									{% set smallproduct_image_urls = smallproduct_image_urls|merge([file_url(smallproduct_medias_image_entity.uri.value)]) %}
+								{% endfor %}
+									<div class="product-card-small" data-product-id="{{ small_product.id }}">
+										{% set small_product_image_entity = small_product.field_block_image.entity %}
+										{% set small_product_media_entity = small_product_image_entity.field_media_image.entity %}
+										<img src="{{ file_url(small_product_media_entity.uri.value) }}" alt="">
+										<div class="content-wrap flex-column">
+											<label class="heading20">{{ small_product.title.value }}</label>
+											<p>{{ small_product.field_event_title.value }}</p>
+											<!-- Hidden fields -->
+											<input type="hidden" class="product-images-small" value="{{ smallproduct_image_urls|json_encode }}">
+											<input type="hidden" class="product-description" value="{{ small_product.field_description.value|raw }}">
+											<input type="hidden" class="product-brand" value="{{ small_product.field_product_brand.value }}">
+											<input type="hidden" class="product-size" value="{{ small_product.field_product_size.value }}">
+											<input type="hidden" class="product-material" value="{{ small_product.field_product_frame_material.value }}">
+											<input type="hidden" class="product-color" value="{{ small_product.field_product_frame_color.value }}">
+											<input type="hidden" class="product-ves" value="{{ small_product.field_ves.value }}">
+											<input type="hidden" class="product-vasss" value="{{ small_product.field_vasss.value }}">
+											<input type="hidden" class="product-id" value="{{ small_product.id }}">
+											<input type="hidden" class="link-title" value="{{ small_product.field_cta_link.title }}">
+											<input type="hidden" class="link-url" value="{{ small_product.field_cta_link.0.url }}">
+										</div>
+										<div class="product-hover"></div>
+									</div>
+								{% endfor %}
+							</div>
+						</div>
+					{% endfor %}
+				</div>
+				<div class="swiper-nav">
+				<div class="swiper-pagination"></div>
+					<div class="swiper-button-prev"></div>
+					<div class="swiper-button-next"></div>
+				</div>
+			</div>
+		</div>
+		<!-- Product Dialog -->
+		<div class="product-dialog">
+			<div class="container">
+				<a href="#" class="close">Close</a>
+				<div class="product-details-container flex">
+					<div class="showcase-wrap flex">
+						<div class="showcase-image-big">
+							<img id="product-showcase-big" src="" alt="">
+						</div>
+						<div class="showcase-thumbs flex-column">
+						</div>
+					</div>
+					<div class="showcase-content flex-column-start">
+						<h3 id="product-name" class="heading32"></h3>
+						<span id="product-code"></span>
+						<p id="product-description"></p>
+						<p id="product-brand"></p>
+						<p id="product-size"></p>
+						<p id="product-material"></p>
+						<p id="product-color"></p>
+						<p id="product-ves"></p>
+						<p id="product-vasss"></p>
+						<p id="product-id"></p>
+						<a id="cta-link" href=""></a>
+					</div>
+				</div>
+			</div>
+		</div>
+	</form>
+</section>

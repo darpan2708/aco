@@ -1,0 +1,19 @@
+uuid: e0d55c2c-af2d-4af9-9695-9f7ee589de3d
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_product_brand
+    - node.type.product
+id: node.product.field_product_brand
+field_name: field_product_brand
+entity_type: node
+bundle: product
+label: 'Product Brand'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

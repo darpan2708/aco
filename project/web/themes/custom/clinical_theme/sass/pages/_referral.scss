@@ -1,0 +1,239 @@
+@use '../vars' as *;
+
+
+.request-form {
+    .container {
+        padding: 60px 0;
+        gap: 29px;
+    }
+
+    .quick-contact-form {
+        padding: 0;
+
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 24px;
+
+            .form-group {
+                gap: 0;
+            }
+        }
+    }
+
+    .data-wrap {
+        gap: 24px;
+    }
+
+    .text-block-content {
+        max-width: 600px;
+    }
+}
+
+.referral-form-block {
+    .container {
+        padding: 30px 0;
+        gap: 24px;
+
+        h3 {
+            + .btn {
+                margin-top: -8px;
+            }
+        }
+    }
+
+    .webform-ajax-form-wrapper {
+        width: 100%;
+    }
+
+    .group {
+        width: 100%;
+
+        > label {
+            color: #253255;
+            font-size: 20px;
+            font-style: normal;
+            font-weight: 500;
+            line-height: 120%; /* 24px */
+        }
+    }
+
+    .group-wrap {
+        gap: 24px;
+        flex-wrap: wrap;
+
+        [class*=part] {
+            gap: 24px;
+        }
+    }
+
+    .custom-group-wrap {
+        gap: 24px;
+    }
+
+    .js-form-type-textarea, .js-form-type-textarea + .form-item {
+
+        textarea {
+            height: 36px;
+        }
+
+        label, span {
+            margin-bottom: 16px ;
+            &.error {
+                margin-top: 16px;
+            }
+        }
+    }
+
+    legend, label {
+        margin-bottom: 0;
+    }
+
+    .radios--wrapper, [id*=edit-container-10] {
+        legend {
+            margin-bottom: 16px;
+            color: #253255;
+            font-size: 20px;
+            font-style: normal;
+            font-weight: 500;
+            line-height: 120%; /* 24px */
+        }
+    }
+
+    [id*=edit-container-09], [id*=edit-container-13] {
+        flex-wrap: wrap;
+        gap: 40px;
+    }
+
+    [id*=edit-container-16],
+    [id*=edit-container-18] {
+        gap: 16px;
+    }
+
+    form {
+        .form-actions {
+            display: flex;
+            gap: 20px;
+            margin-top: 24px;
+        }
+
+        .form-item-language {
+            
+            > label {
+                margin-bottom: 16px;;
+            }
+        }
+    }
+
+    [class*=web-form-wizard-stage] {
+        display: flex;
+        flex-direction: column;
+        gap: 24px;
+    }
+
+    [id*=edit-container-20] {
+        .radios--wrapper.js-form-item {
+            flex: unset !important;
+            width: 100%;
+        }
+    }
+}
+
+.steppers {
+    gap: 16px;
+
+    .btn {
+        pointer-events: none;
+
+        &:not(.active) {
+            border: 1px solid #000;
+        }
+    }
+}
+
+.steps-wrap {
+    position: relative;
+    margin-bottom: 24px;
+    overflow: hidden;
+
+    .step {
+        position: absolute;
+        background-color: $color-white;
+        gap: 40px;
+        top: 0;
+        left: 0;
+        width: 100%;
+        transition: all 0.3 ease-in-out;
+
+        &:not(.step-1) {
+            left: 100%;
+        }
+    }
+}
+
+// .step-3, .step-2 {
+//     display: none;
+// }
+
+.referral-upload-block {
+    .container {
+        padding: 30px 0;
+        gap: 16px;
+    }
+
+    .webform-ajax-form-wrapper {
+        width: 100%;
+
+        [id*=ajax-wrapper] {
+            width: unset;
+
+            [id*=edit-referral-file] {
+                position: absolute;
+            }
+        }
+    }
+
+    .btns-block {
+        position: relative;
+        gap: 16px;
+
+        #form-upload {
+            position: absolute;
+            width: 0;
+            height: 0;
+        }
+    }
+}
+
+.documents-block {
+    .container {
+        gap: 20px;
+        padding: 30px 0;
+    }
+}
+
+.documents-carousel {
+    padding-right: 3px;
+    padding-left: 3px;
+}
+
+.document-card {
+    border-radius: 15px;
+    background: $color-white;
+    box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
+    padding: 13px 23px;
+    gap: 16px;
+    text-decoration: none;
+    color: $color-background-secondary;
+
+    .icon-wrap {
+        background-color: #EAECF4;
+        padding: 17px;
+        border-radius: 50%;
+    }
+
+    .doc-icon {
+        width: 40px;
+        height: 40px;
+    }
+}

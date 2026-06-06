@@ -1,0 +1,20 @@
+uuid: 79d8a559-73f8-4cb1-b2f6-8f7ac3174654
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+    - taxonomy
+id: node.field_organizational_roles_taxon
+field_name: field_organizational_roles_taxon
+entity_type: node
+type: entity_reference
+settings:
+  target_type: taxonomy_term
+module: core
+locked: false
+cardinality: -1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

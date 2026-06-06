@@ -1,0 +1,35 @@
+@use '../vars' as *;
+
+
+.overview-block {
+    .container {
+        min-height: 700px;
+
+        > img {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: right;
+        }
+    }
+
+    .floating-content {
+        position: relative;
+        padding: 200px 185px 100px 110px;
+        width: 61%;
+        min-width: 868px;
+        max-width: 970px;
+        min-height: 679px;
+        // max-width: 401px;
+        background-color: #fff;
+        // margin-left: 153px;
+        background: url(../images/overview-bg.png) no-repeat left bottom /contain;
+
+        .content-wrap {
+            gap: 16px;
+        }
+    }
+}

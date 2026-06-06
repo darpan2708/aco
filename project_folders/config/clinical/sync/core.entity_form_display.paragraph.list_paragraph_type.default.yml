@@ -1,0 +1,33 @@
+uuid: ecd48a6a-de1c-464b-a6d5-a1d10e888bf8
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.list_paragraph_type.field_image
+    - field.field.paragraph.list_paragraph_type.field_title
+    - paragraphs.paragraphs_type.list_paragraph_type
+  module:
+    - media_library
+id: paragraph.list_paragraph_type.default
+targetEntityType: paragraph
+bundle: list_paragraph_type
+mode: default
+content:
+  field_image:
+    type: media_library_widget
+    weight: 2
+    region: content
+    settings:
+      media_types: {  }
+    third_party_settings: {  }
+  field_title:
+    type: string_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+hidden:
+  created: true
+  status: true

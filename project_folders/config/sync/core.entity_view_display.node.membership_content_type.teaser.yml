@@ -1,0 +1,40 @@
+uuid: 406689c4-9c6c-4c7a-9cfa-ddc251ff23c1
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.membership_content_type.field_banner_block
+    - field.field.node.membership_content_type.field_banner_frame_color
+    - field.field.node.membership_content_type.field_benefits_blocks
+    - field.field.node.membership_content_type.field_bottom_block
+    - field.field.node.membership_content_type.field_description
+    - field.field.node.membership_content_type.field_how_to_join_block
+    - field.field.node.membership_content_type.field_membership_content
+    - field.field.node.membership_content_type.field_meta_tag
+    - field.field.node.membership_content_type.field_title
+    - field.field.node.membership_content_type.field_webform_reference
+    - node.type.membership_content_type
+  module:
+    - user
+id: node.membership_content_type.teaser
+targetEntityType: node
+bundle: membership_content_type
+mode: teaser
+content:
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  field_banner_block: true
+  field_banner_frame_color: true
+  field_benefits_blocks: true
+  field_bottom_block: true
+  field_description: true
+  field_how_to_join_block: true
+  field_membership_content: true
+  field_meta_tag: true
+  field_title: true
+  field_webform_reference: true

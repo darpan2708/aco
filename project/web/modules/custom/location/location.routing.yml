@@ -1,0 +1,7 @@
+location.page:
+  path: '/locations'
+  defaults:
+    _controller: '\Drupal\location\Controller\LocationController::listLocations'
+    _title: 'Locations'
+  requirements:
+    _permission: 'access content'

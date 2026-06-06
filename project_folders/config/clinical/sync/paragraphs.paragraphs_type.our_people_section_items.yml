@@ -1,0 +1,10 @@
+uuid: fa59f5d8-18ef-4a33-9c50-98415b78d925
+langcode: en
+status: true
+dependencies: {  }
+id: our_people_section_items
+label: 'Our People Section items'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

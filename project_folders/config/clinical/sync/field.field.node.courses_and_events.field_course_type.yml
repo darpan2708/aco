@@ -1,0 +1,29 @@
+uuid: 155d0616-a08e-4453-ad67-f7d3f3acd43a
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_course_type
+    - node.type.courses_and_events
+    - taxonomy.vocabulary.course_type
+id: node.courses_and_events.field_course_type
+field_name: field_course_type
+entity_type: node
+bundle: courses_and_events
+label: 'Course Type'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      course_type: course_type
+    sort:
+      field: name
+      direction: asc
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

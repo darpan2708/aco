@@ -1,0 +1,20 @@
+uuid: b9a448a9-f11c-4baf-8f55-a431a4e7a08e
+langcode: en
+status: true
+dependencies:
+  module:
+    - media
+    - paragraphs
+id: paragraph.field_get_involved_image
+field_name: field_get_involved_image
+entity_type: paragraph
+type: entity_reference
+settings:
+  target_type: media
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

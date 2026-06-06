@@ -1,0 +1,148 @@
+uuid: 8675b5af-f15e-4ced-ba57-6dfb2b8c4a9a
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_body_reference
+    - node.type.news_content
+    - paragraphs.paragraphs_type.accordion_reference
+    - paragraphs.paragraphs_type.block_quote_section
+    - paragraphs.paragraphs_type.description_section
+    - paragraphs.paragraphs_type.image_section
+    - paragraphs.paragraphs_type.researcher_section
+    - paragraphs.paragraphs_type.supported_by_section
+    - paragraphs.paragraphs_type.video_section
+  module:
+    - entity_reference_revisions
+id: node.news_content.field_body_reference
+field_name: field_body_reference
+entity_type: node
+bundle: news_content
+label: 'Body Reference'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      accordion_reference: accordion_reference
+      block_quote_section: block_quote_section
+      description_section: description_section
+      image_section: image_section
+      researcher_section: researcher_section
+      supported_by_section: supported_by_section
+      video_section: video_section
+    negate: 0
+    target_bundles_drag_drop:
+      accordion:
+        weight: 20
+        enabled: false
+      accordion_reference:
+        weight: 38
+        enabled: true
+      accordion_section:
+        weight: 39
+        enabled: false
+      aco_fellows:
+        weight: 40
+        enabled: false
+      aco_programs:
+        weight: 21
+        enabled: false
+      award_recipients:
+        weight: 42
+        enabled: false
+      banner_paragraph_type:
+        weight: 22
+        enabled: false
+      block_quote_section:
+        weight: 44
+        enabled: true
+      card_items:
+        weight: 23
+        enabled: false
+      card_paragraph:
+        weight: 24
+        enabled: false
+      card_section:
+        weight: 25
+        enabled: false
+      contact_listing_card:
+        weight: 26
+        enabled: false
+      cta_section:
+        weight: 27
+        enabled: false
+      description_section:
+        weight: 50
+        enabled: true
+      get_involved:
+        weight: 28
+        enabled: false
+      hear_from_optometrists:
+        weight: 29
+        enabled: false
+      image_block:
+        weight: 53
+        enabled: false
+      image_section:
+        weight: 54
+        enabled: true
+      life_members:
+        weight: 55
+        enabled: false
+      list_paragraph_type:
+        weight: 30
+        enabled: false
+      members_name:
+        weight: 57
+        enabled: false
+      news_article_body:
+        weight: 31
+        enabled: false
+      nvri_history:
+        weight: 59
+        enabled: false
+      paragraph_section:
+        weight: 32
+        enabled: false
+      patient_stories:
+        weight: 33
+        enabled: false
+      pdf:
+        weight: 62
+        enabled: false
+      quick_links:
+        weight: 63
+        enabled: false
+      reports_and_policies:
+        weight: 64
+        enabled: false
+      researcher_section:
+        weight: 65
+        enabled: true
+      reviews_slider:
+        weight: 34
+        enabled: false
+      sign_up_section:
+        weight: 35
+        enabled: false
+      supported_by_section:
+        weight: 68
+        enabled: true
+      title_description:
+        weight: 36
+        enabled: false
+      title_links_block_paragraph:
+        weight: 37
+        enabled: false
+      video_section:
+        weight: 71
+        enabled: true
+      webform_section:
+        weight: 38
+        enabled: false
+field_type: entity_reference_revisions

@@ -1,0 +1,18 @@
+uuid: 8f522fea-99ab-4937-9787-cb4b3b8325a8
+langcode: en
+status: true
+dependencies:
+  module:
+    - menu_ui
+third_party_settings:
+  menu_ui:
+    available_menus:
+      - main
+    parent: 'main:'
+name: 'Clinical About Us'
+type: clinical_about_us
+description: null
+help: null
+new_revision: true
+preview_mode: 1
+display_submitted: true

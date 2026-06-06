@@ -1,0 +1,86 @@
+uuid: 450d260f-a7b6-4883-a5ca-b216b80f4744
+dependencies:
+  module:
+    - block
+    - text
+    - user
+entity:
+  id:
+    -
+      value: 8
+  uuid:
+    -
+      value: 450d260f-a7b6-4883-a5ca-b216b80f4744
+  revision_id:
+    -
+      value: 8
+  langcode:
+    -
+      value: en
+  type:
+    -
+      target_id: footer_2
+      target_type: block_content_type
+      target_uuid: e54f3212-0680-4dff-a0d1-43700ac5b304
+  revision_created:
+    -
+      value: '2024-12-23T09:28:47+00:00'
+      format: 'Y-m-d\TH:i:sP'
+  revision_user: {  }
+  status:
+    -
+      value: true
+  info:
+    -
+      value: 'Footer 2'
+  changed:
+    -
+      value: '2025-01-13T13:08:50+00:00'
+      format: 'Y-m-d\TH:i:sP'
+  reusable:
+    -
+      value: true
+  default_langcode:
+    -
+      value: true
+  revision_translation_affected:
+    -
+      value: true
+  field_flag_1:
+    -
+      target_id: 66
+      target_type: media
+      target_uuid: 8fb27cad-714b-4f9c-9ab5-af3f78284602
+      url: /media/66/edit
+  field_flag_2:
+    -
+      target_id: 67
+      target_type: media
+      target_uuid: a78a0974-f790-415e-a10a-0fb7171ab0f7
+      url: /media/67/edit
+  field_flag_3:
+    -
+      target_id: 68
+      target_type: media
+      target_uuid: 36404de2-e8fa-4f63-a832-dec4de90db91
+      url: /media/68/edit
+  field_footer_text_1:
+    -
+      value: 'We acknowledge the Traditional Custodians of the lands on which we work, and recognise the enduring connection to Country. We pay our respect to all First Nations people and cultures; and to Elders past and present.'
+      format: basic_html
+      processed: 'We acknowledge the Traditional Custodians of the lands on which we work, and recognise the enduring connection to Country. We pay our respect to all First Nations people and cultures; and to Elders past and present.'
+  field_footer_text_2:
+    -
+      value: 'We are committed to creating a safe and welcoming environment that embraces all backgrounds, cultures, sexualities, gender identities and abilities.'
+      format: basic_html
+      processed: 'We are committed to creating a safe and welcoming environment that embraces all backgrounds, cultures, sexualities, gender identities and abilities.'
+  field_quick_links:
+    -
+      target_id: quick-links
+      target_type: menu
+      target_uuid: c6bd56b0-7677-4644-8467-64cb4831f2ab
+  field_quick_links_2:
+    -
+      target_id: quick-links-2
+      target_type: menu
+      target_uuid: e70e3e53-8380-4d29-9fdf-dd9a3561d45a

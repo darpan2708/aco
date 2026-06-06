@@ -1,0 +1,101 @@
+@use '../vars' as *;
+
+.appointment-form-block {
+    .form-container {
+        margin-top: 8px;
+        width: 100%;
+        gap: 128px;
+    
+        [class*=part] {
+            flex: 1;
+            gap: 24px;
+        }
+
+        .radio-group {
+            gap: 20px;
+        }
+
+        h5 {
+            // margin-bottom: 16px;
+        }
+
+        textarea {
+            height: 105px;
+        }
+
+        .btn {
+            margin-top: 8px;
+        }
+
+        .part-right {
+            .form-group, legend {
+                > label:not(.error), > span:not(.select2) {
+                    display: block;
+                    color: #253255;
+                    font-family: Avenir;
+                    font-size: 20px;
+                    font-style: normal;
+                    font-weight: 500;
+                    line-height: 120%; /* 24px */
+                    // margin-bottom: 16px;
+                }
+            }
+
+            .radios--wrapper {
+                legend {
+                    margin-bottom: 16px;
+                }
+            }
+        }
+
+        .js-form-type-radio {
+            position: unset;
+
+            .error {
+                position: absolute;
+            }
+        }
+
+        .js-form-type-textarea {
+            div {
+                textarea {
+                    + .error {
+                        margin-top: 16px;
+                    }
+                }
+            }
+        }
+    }
+
+    &:not(.referral-form-block) {
+
+        label, span {
+            &.error {
+                // margin-top: 16px;
+                order: 4;
+            }
+        }
+
+        form {
+            .form-group {
+                display: flex;
+                flex-direction: column;
+
+                label {
+                    margin-bottom: 0;
+                }
+            }
+
+            .form-item-language {
+                > label {
+                    margin-bottom: 16px;
+                }
+            }
+
+            .js-form-type-radio {
+                display: flex;
+                flex-direction: column;
+            }
+        }
+    }
+}

@@ -1,0 +1,77 @@
+uuid: b528a02d-2014-46e7-acba-05e58087bb37
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.education_banner
+    - field.field.block_content.education_banner.field_education_banner_descripti
+    - field.field.block_content.education_banner.field_education_banner_image
+    - field.field.block_content.education_banner.field_education_banner_link_1
+    - field.field.block_content.education_banner.field_education_banner_link_2
+    - field.field.block_content.education_banner.field_education_banner_sub_title
+    - field.field.block_content.education_banner.field_education_banner_title
+  module:
+    - link
+    - media_library
+    - text
+id: block_content.education_banner.default
+targetEntityType: block_content
+bundle: education_banner
+mode: default
+content:
+  field_education_banner_descripti:
+    type: text_textarea
+    weight: 28
+    region: content
+    settings:
+      rows: 5
+      placeholder: ''
+    third_party_settings: {  }
+  field_education_banner_image:
+    type: media_library_widget
+    weight: 29
+    region: content
+    settings:
+      media_types: {  }
+    third_party_settings: {  }
+  field_education_banner_link_1:
+    type: link_default
+    weight: 30
+    region: content
+    settings:
+      placeholder_url: ''
+      placeholder_title: ''
+    third_party_settings: {  }
+  field_education_banner_link_2:
+    type: link_default
+    weight: 31
+    region: content
+    settings:
+      placeholder_url: ''
+      placeholder_title: ''
+    third_party_settings: {  }
+  field_education_banner_sub_title:
+    type: string_textfield
+    weight: 27
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_education_banner_title:
+    type: string_textfield
+    weight: 26
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  info:
+    type: string_textfield
+    weight: -5
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+hidden: {  }

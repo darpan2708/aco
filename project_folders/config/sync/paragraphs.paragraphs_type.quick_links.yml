@@ -1,0 +1,10 @@
+uuid: 5807fe84-ce57-4763-92c7-fe1c40ebd90f
+langcode: en
+status: true
+dependencies: {  }
+id: quick_links
+label: 'Quick Links'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

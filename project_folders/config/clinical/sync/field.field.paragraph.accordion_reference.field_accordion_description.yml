@@ -1,0 +1,26 @@
+uuid: e5a33ed1-2622-44d1-8821-48c33627a27c
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_accordion_description
+    - filter.format.basic_html
+    - filter.format.full_html
+    - paragraphs.paragraphs_type.accordion_reference
+  module:
+    - text
+id: paragraph.accordion_reference.field_accordion_description
+field_name: field_accordion_description
+entity_type: paragraph
+bundle: accordion_reference
+label: Description
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats:
+    - basic_html
+    - full_html
+field_type: text_long

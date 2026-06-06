@@ -1,0 +1,33 @@
+uuid: f32e749e-a846-486f-bb37-24e95f9218d4
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.award_recipients.field_title
+    - field.field.paragraph.award_recipients.field_yearly_award
+    - paragraphs.paragraphs_type.award_recipients
+  module:
+    - entity_reference_revisions
+id: paragraph.award_recipients.default
+targetEntityType: paragraph
+bundle: award_recipients
+mode: default
+content:
+  field_title:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_yearly_award:
+    type: entity_reference_revisions_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 2
+    region: content
+hidden: {  }

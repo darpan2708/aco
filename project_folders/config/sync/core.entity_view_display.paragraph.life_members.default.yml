@@ -1,0 +1,22 @@
+uuid: 92e4ae01-b138-49db-b4cd-4dd4fc760c59
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.life_members.field_life_members
+    - paragraphs.paragraphs_type.life_members
+  module:
+    - text
+id: paragraph.life_members.default
+targetEntityType: paragraph
+bundle: life_members
+mode: default
+content:
+  field_life_members:
+    type: text_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden: {  }

@@ -1,0 +1,29 @@
+uuid: 59a38b10-d9a3-4cd5-b393-fca464a9a59b
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_researcher_name
+    - paragraphs.paragraphs_type.news_article_body
+    - taxonomy.vocabulary.researcher
+id: paragraph.news_article_body.field_researcher_name
+field_name: field_researcher_name
+entity_type: paragraph
+bundle: news_article_body
+label: 'Researcher Name'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      researcher: researcher
+    sort:
+      field: name
+      direction: asc
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

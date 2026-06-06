@@ -1,0 +1,222 @@
+uuid: e28a6ed8-f0b9-4f78-8d69-75b706037c9f
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.courses_and_events.field_author_name
+    - field.field.node.courses_and_events.field_banner_img
+    - field.field.node.courses_and_events.field_body_reference
+    - field.field.node.courses_and_events.field_course_type
+    - field.field.node.courses_and_events.field_cpd
+    - field.field.node.courses_and_events.field_cpd_type
+    - field.field.node.courses_and_events.field_cta_section
+    - field.field.node.courses_and_events.field_delivery_method
+    - field.field.node.courses_and_events.field_description
+    - field.field.node.courses_and_events.field_duration
+    - field.field.node.courses_and_events.field_embedded_form_reference
+    - field.field.node.courses_and_events.field_features_description
+    - field.field.node.courses_and_events.field_hear_from_optometrists
+    - field.field.node.courses_and_events.field_location
+    - field.field.node.courses_and_events.field_member_exclusive
+    - field.field.node.courses_and_events.field_meta_tag
+    - field.field.node.courses_and_events.field_published_date
+    - field.field.node.courses_and_events.field_related_courses
+    - field.field.node.courses_and_events.field_sub_title
+    - field.field.node.courses_and_events.field_testimonial_title
+    - field.field.node.courses_and_events.field_webform_reference
+    - node.type.courses_and_events
+  module:
+    - datetime
+    - entity_reference_revisions
+    - image
+    - metatag
+    - text
+    - user
+id: node.courses_and_events.default
+targetEntityType: node
+bundle: courses_and_events
+mode: default
+content:
+  field_author_name:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 4
+    region: content
+  field_banner_img:
+    type: image
+    label: above
+    settings:
+      image_link: ''
+      image_style: ''
+      image_loading:
+        attribute: lazy
+    third_party_settings: {  }
+    weight: 17
+    region: content
+  field_body_reference:
+    type: entity_reference_revisions_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_course_type:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 4
+    region: content
+  field_cpd:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 15
+    region: content
+  field_cpd_type:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 6
+    region: content
+  field_cta_section:
+    type: entity_reference_revisions_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 10
+    region: content
+  field_delivery_method:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 5
+    region: content
+  field_description:
+    type: text_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 102
+    region: content
+  field_duration:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 12
+    region: content
+  field_embedded_form_reference:
+    type: entity_reference_revisions_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 112
+    region: content
+  field_features_description:
+    type: text_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 9
+    region: content
+  field_hear_from_optometrists:
+    type: entity_reference_revisions_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 107
+    region: content
+  field_location:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 13
+    region: content
+  field_member_exclusive:
+    type: boolean
+    label: above
+    settings:
+      format: default
+      format_custom_false: ''
+      format_custom_true: ''
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_meta_tag:
+    type: metatag_empty_formatter
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 114
+    region: content
+  field_published_date:
+    type: datetime_default
+    label: above
+    settings:
+      timezone_override: ''
+      format_type: medium
+    third_party_settings: {  }
+    weight: 5
+    region: content
+  field_related_courses:
+    type: entity_reference_revisions_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 14
+    region: content
+  field_sub_title:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 12
+    region: content
+  field_testimonial_title:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 111
+    region: content
+  field_webform_reference:
+    type: entity_reference_revisions_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 16
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
+    region: content
+hidden: {  }

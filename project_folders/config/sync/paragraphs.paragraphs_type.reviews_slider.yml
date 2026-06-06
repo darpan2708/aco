@@ -1,0 +1,10 @@
+uuid: 392b2949-8f80-42ee-8504-c2b6c9adbc69
+langcode: en
+status: true
+dependencies: {  }
+id: reviews_slider
+label: 'Reviews Slider'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

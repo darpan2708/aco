@@ -1,0 +1,6 @@
+custom_library:
+  version: 1.x
+  js:
+    js/location.js: {}
+  dependencies:
+    - core/jquery

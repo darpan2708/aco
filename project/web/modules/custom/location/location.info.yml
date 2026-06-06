@@ -1,0 +1,14 @@
+name: 'Location'
+type: module
+description: 'Custom module to fetch and display location content.'
+core_version_requirement: ^10
+package: Custom
+custom_library:
+  version: 1.x
+  js:
+    js/location.js: {}
+  dependencies:
+    - core/jquery
+
+dependencies:
+  - drupal:node

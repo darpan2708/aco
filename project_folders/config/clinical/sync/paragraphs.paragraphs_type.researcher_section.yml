@@ -1,0 +1,10 @@
+uuid: c6116235-057a-4b4f-8fc5-a40069b138d4
+langcode: en
+status: true
+dependencies: {  }
+id: researcher_section
+label: 'Researcher Section'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

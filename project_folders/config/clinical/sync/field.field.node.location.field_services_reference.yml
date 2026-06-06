@@ -1,0 +1,29 @@
+uuid: d2234337-dd6c-4d5e-b1b9-1ec0c78313fd
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_services_reference
+    - node.type.location
+    - taxonomy.vocabulary.services
+id: node.location.field_services_reference
+field_name: field_services_reference
+entity_type: node
+bundle: location
+label: 'Services Reference'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      services: services
+    sort:
+      field: name
+      direction: asc
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

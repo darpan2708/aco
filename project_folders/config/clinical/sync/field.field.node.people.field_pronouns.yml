@@ -1,0 +1,19 @@
+uuid: 8fe44927-4bca-4752-95f5-4785667c8516
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_pronouns
+    - node.type.people
+id: node.people.field_pronouns
+field_name: field_pronouns
+entity_type: node
+bundle: people
+label: Pronouns
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

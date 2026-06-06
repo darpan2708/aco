@@ -1,0 +1,21 @@
+uuid: aafafe64-2ac4-4874-ac9f-1bc267cd4a52
+langcode: en
+status: true
+dependencies:
+  module:
+    - block_content
+    - entity_reference_revisions
+    - node
+id: node.field_banner_block
+field_name: field_banner_block
+entity_type: node
+type: entity_reference_revisions
+settings:
+  target_type: block_content
+module: entity_reference_revisions
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

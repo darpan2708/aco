@@ -1,0 +1,31 @@
+uuid: 073f1391-f2b6-416b-8dd1-b14d63ccf26d
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.banner_block
+    - field.storage.node.field_banner_block
+    - node.type.membership_content_type
+  module:
+    - entity_reference_revisions
+id: node.membership_content_type.field_banner_block
+field_name: field_banner_block
+entity_type: node
+bundle: membership_content_type
+label: 'Banner Block'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:block_content'
+  handler_settings:
+    target_bundles:
+      banner_block: banner_block
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference_revisions

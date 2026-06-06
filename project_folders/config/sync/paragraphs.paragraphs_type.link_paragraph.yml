@@ -1,0 +1,10 @@
+uuid: d3a01b9f-bad9-4c41-afab-6633ea2274b5
+langcode: en
+status: true
+dependencies: {  }
+id: link_paragraph
+label: 'Link Paragraph'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

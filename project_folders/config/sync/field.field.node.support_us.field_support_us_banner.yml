@@ -1,0 +1,29 @@
+uuid: ae079c0f-9e4e-4fe5-abd6-4f8573b757ad
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.banner
+    - field.storage.node.field_support_us_banner
+    - node.type.support_us
+id: node.support_us.field_support_us_banner
+field_name: field_support_us_banner
+entity_type: node
+bundle: support_us
+label: 'Support Us Banner'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:block_content'
+  handler_settings:
+    target_bundles:
+      banner: banner
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

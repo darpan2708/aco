@@ -1,0 +1,772 @@
+<?php
+use Drupal\Core\Menu\MenuTreeParameters;
+use Drupal\menu_link_content\Entity\MenuLinkContent;
+use Drupal\media\Entity\Media;
+use Drupal\Core\Url;
+use Drupal\paragraphs\Entity\Paragraph;
+use Drupal\block\Entity\Block;
+use Drupal\block_content\Entity\BlockContent;
+use Drupal\webform\Entity\Webform;
+use Drupal\node\Entity\Node;
+use Drupal\taxonomy\Entity\Term;
+use Drupal\views\Views;
+use GuzzleHttp\Client;
+use GuzzleHttp\Exception\RequestException;
+
+function clinical_theme_theme_suggestions_views_view_alter(array &$suggestions, array $variables) {
+
+$view_name = $variables['view']->id();
+$suggestions[] = 'views_view__' . $view_name;
+if (!empty($variables['view']->current_display)) {
+    $display_id = $variables['view']->current_display;
+    $suggestions[] = 'views_view__' . $view_name . '__' . $display_id;
+}
+}
+
+
+function clinical_theme_preprocess_block(&$variables)
+{
+    if (
+        isset($variables['elements']['content']) &&
+        isset($variables['elements']['content']['#block_content'])
+    ) {
+        $content = $variables['elements']["content"]["#block_content"];
+        if (empty($content)) {
+            $variables['#access'] = FALSE;
+        }
+        if (!empty($content)) {
+            
+            /* Footer 1 Section */
+            
+            if ($variables['elements']['#id'] == 'clinical_theme_footer1block') {
+                $optemetry_menu_id = $content->get("field_australian_college_of_opto")->getValue()[0]["target_id"];
+                $optemetry_menu = \Drupal::entityTypeManager()->getStorage('menu')->load($optemetry_menu_id);
+                $optemetry_menu_title = $optemetry_menu->label();
+                
+                $menu_array = [];
+                if ($optemetry_menu) {
+                    
+                    $menu_items = \Drupal::entityTypeManager()
+                    ->getStorage('menu_link_content')
+                    ->loadByProperties(['menu_name' => $optemetry_menu->id()]);
+                    
+                    foreach ($menu_items as $key => $item) {
+                        $menu_title = $item->getTitle();
+                        $menu_url = $item->getUrlObject()->toString();
+                        $menu_array[$key]["title"] = $menu_title;
+                        $menu_array[$key]["url"] = $menu_url;
+                        if ($item->hasField('field_icon') && !$item->get('field_icon')->isEmpty()) {
+                            $media_id = $item->get('field_icon')->entity->id();
+                            $menu_array[$key]["image"] = menu_icon_by_id($media_id);
+                        }
+                    }
+                }
+                
+                $eyecare_menu_id = $content->get("field_aco_eye_health_menu")->getValue()[0]["target_id"];
+                
+                $logo_1_id = $content->get("field_footer_logo_1")->getValue()[0]["target_id"];
+                $logo_2_id = $content->get("field_footer_logo_2")->getValue()[0]["target_id"];
+                
+                $eyecare_menu = \Drupal::entityTypeManager()->getStorage('menu')->load($eyecare_menu_id);
+
+                $eyecare_menu_title = $eyecare_menu->label();
+
+                $eyecare_menu_array = [];
+
+                if ($eyecare_menu) {
+
+                    $eye_care_menu_items = \Drupal::entityTypeManager()
+                        ->getStorage('menu_link_content')
+                        ->loadByProperties(['menu_name' => $eyecare_menu->id()]);
+
+
+                    foreach ($eye_care_menu_items as $key => $item) {
+                        $menu_title = $item->getTitle(); // Get the title of the menu item
+                        $menu_url = $item->getUrlObject()->toString(); // Get the URL of the menu item
+                        $eyecare_menu_array[$key]["title"] = $menu_title;
+                        $eyecare_menu_array[$key]["url"] = $menu_url;
+                        if ($item->hasField('field_icon') && !$item->get('field_icon')->isEmpty()) {
+                            $media_id = $item->get('field_icon')->entity->id();
+                            $eyecare_menu_array[$key]["image"] = menu_icon_by_id($media_id);
+                        }
+                    }
+                }
+
+
+                $optometry_menu = aco_get_menu_array($optemetry_menu_id);
+                $eyecare_menu = aco_get_menu_array($eyecare_menu_id);
+
+                $url_footer_logo_1 = image_by_id($logo_1_id);
+                $url_footer_logo_2 = image_by_id($logo_2_id);
+
+
+                $variables['footer_1'] = [
+                    'optemetry_menu_title' => $optemetry_menu_title,
+                    'optometry_menu' => $menu_array,
+                    'eyecare_menu_title' => $eyecare_menu_title,
+                    'eyecare_menu' => $eyecare_menu_array,
+                    'url_footer_logo_1' => $url_footer_logo_1,
+                    'url_footer_logo_2' => $url_footer_logo_2
+                ];
+            }
+
+            /* Footer 1 Section */
+
+            /* Footer 2 Section */
+
+            if ($variables['elements']['#id'] == 'clinical_theme_footer2block') {
+                $quick_links_id = $content->get("field_quick_links")->getValue()[0]["target_id"];
+                $quick_links_2_id = $content->get("field_quick_links_2")->getValue()[0]["target_id"];
+                $footer2_text1 = $content->get("field_footer_text_1")->getValue()[0]["value"];
+                $footer2_text2 = $content->get("field_footer_text_2")->getValue()[0]["value"];
+                $footer2_flag1_id = $content->get("field_flag_1")->getValue()[0]["target_id"];
+                $footer2_flag2_id = $content->get("field_flag_2")->getValue()[0]["target_id"];
+                $footer2_flag3_id = $content->get("field_flag_3")->getValue()[0]["target_id"];
+
+                $footer_flag_1 = Media::load($footer2_flag1_id);
+                $footer_flag_2 = Media::load($footer2_flag2_id);
+                $footer_flag_3 = Media::load($footer2_flag3_id);
+
+                if ($footer_flag_1) {
+                    $file = $footer_flag_1->get('field_media_image')->entity;
+                    if ($file) {
+                        $url_footer2_flag_1 = $file->get('uri')->getValue()[0]['value'];
+                    }
+                } else {
+                    echo "Media not found";
+                }
+
+                if ($footer_flag_2) {
+                    $file = $footer_flag_2->get('field_media_image')->entity;
+                    if ($file) {
+                        $url_footer2_flag_2 = $file->get('uri')->getValue()[0]['value'];
+                    }
+                } else {
+                    echo "Media not found";
+                }
+
+                if ($footer_flag_3) {
+                    $file = $footer_flag_3->get('field_media_image')->entity;
+                    if ($file) {
+                        $url_footer2_flag_3 = $file->get('uri')->getValue()[0]['value'];
+                    }
+                } else {
+                    echo "Media not found";
+                }
+
+                $quick_links_menu = aco_get_menu_array($quick_links_id);
+                $quick_links_menu_2 = aco_get_menu_array($quick_links_2_id);
+
+                $variables['footer_2'] = [
+                    'quick_links_menu' => $quick_links_menu,
+                    'quick_links_menu_2' => $quick_links_menu_2,
+                    'footer2_text1' => $footer2_text1,
+                    'footer2_text2' => $footer2_text2,
+                    'footer2_flag_1' => $url_footer2_flag_1,
+                    'footer2_flag_2' => $url_footer2_flag_2,
+                    'footer2_flag_3' => $url_footer2_flag_3
+                ];
+            }
+
+            /* Footer 2 Section */
+
+            /* Footer 3 Section */
+
+
+            if ($variables['elements']['#id'] == 'clinical_theme_footer3block') {
+                $footer_3_text_1 = $content->hasField('field_footer_3_text_1') && !empty($content->get('field_footer_3_text_1')->getValue())
+                    ? $content->get('field_footer_3_text_1')->getValue()[0]["value"]
+                    : '';
+                $footer_3_text_2 = $content->hasField('field_footer_3_text_2') && !empty($content->get('field_footer_3_text_2')->getValue())
+                    ? $content->get('field_footer_3_text_2')->getValue()[0]["value"]
+                    : '';
+
+                $help_section_id = $content->hasField('field_foooter_3_help_section') && !empty($content->get('field_foooter_3_help_section')->getValue())
+                    ? $content->get('field_foooter_3_help_section')->getValue()[0]["target_id"]
+                    : null;
+                $help_section = $help_section_id ? BlockContent::load($help_section_id) : null;
+
+                if ($help_section) {
+                    $help_section_title = $help_section->hasField('field_help_block_title') && !empty($help_section->get("field_help_block_title")->value)
+                        ? $help_section->get("field_help_block_title")->value
+                        : '';
+
+                    $help_section_1_img = $help_section->hasField('field_section_1_image') && !empty($help_section->get('field_section_1_image')->getValue())
+                        ? image_by_id($help_section->get('field_section_1_image')->getValue()[0]["target_id"])
+                        : '';
+                    $help_section_1_desc = $help_section->hasField('field_section_1_description') && !empty($help_section->get("field_section_1_description")->value)
+                        ? $help_section->get("field_section_1_description")->value
+                        : '';
+                    $help_section_1_link = $help_section->hasField('field_section_1_link') && !empty($help_section->get("field_section_1_link")->getValue())
+                        ? $help_section->get("field_section_1_link")->getValue()[0]['uri']
+                        : '';
+                    $help_section_1_link_text = $help_section->hasField('field_section_1_link') && !empty($help_section->get("field_section_1_link")->getValue())
+                        ? $help_section->get("field_section_1_link")->getValue()[0]['title']
+                        : '';
+
+                    $help_section_2_img = $help_section->hasField('field_section_2_image') && !empty($help_section->get('field_section_2_image')->getValue())
+                        ? image_by_id($help_section->get('field_section_2_image')->getValue()[0]["target_id"])
+                        : '';
+                    $help_section_2_desc = $help_section->hasField('field_section_2_description') && !empty($help_section->get("field_section_2_description")->value)
+                        ? $help_section->get("field_section_2_description")->value
+                        : '';
+                    $help_section_2_link = $help_section->hasField('field_section_2_link') && !empty($help_section->get("field_section_2_link")->getValue())
+                        ? $help_section->get("field_section_2_link")->getValue()[0]['uri']
+                        : '';
+                    $help_section_2_link_text = $help_section->hasField('field_section_2_link') && !empty($help_section->get("field_section_2_link")->getValue())
+                        ? $help_section->get("field_section_2_link")->getValue()[0]['title']
+                        : '';
+                } else {
+                    // Defaults if help section is missing
+                    $help_section_title = '';
+                    $help_section_1_img = '';
+                    $help_section_1_desc = '';
+                    $help_section_1_link = '';
+                    $help_section_1_link_text = '';
+                    $help_section_2_img = '';
+                    $help_section_2_desc = '';
+                    $help_section_2_link = '';
+                    $help_section_2_link_text = '';
+                }
+
+                $variables['footer_3'] = [
+                    'footer_3_text_1' => $footer_3_text_1,
+                    'footer_3_text_2' => $footer_3_text_2,
+                    'help_section_text' => $help_section_title,
+                    'footer_3_logo_1' => $help_section_1_img,
+                    'footer_3_section_1' => $help_section_1_desc,
+                    'footer_3_section_1_link' => $help_section_1_link,
+                    'footer_3_section_1_link_title' => $help_section_1_link_text,
+                    'footer_3_logo_2' => $help_section_2_img,
+                    'footer_3_section_2' => $help_section_2_desc,
+                    'footer_3_section_2_link' => $help_section_2_link,
+                    'footer_3_section_2_link_title' => $help_section_2_link_text
+                ];
+            }
+
+
+            /* Footer 3 Section */
+        }
+    }
+}
+
+
+function clinical_theme_preprocess_node(&$variables)
+{   
+    $domain = $_SERVER['HTTP_HOST'];
+    $host = str_contains($domain, 'aco.org.au') ? "https://profession.aco.org.au" : "https://aco.newpathstudio.com.au";
+    $node = \Drupal::routeMatch()->getParameter('node');
+
+    $faq_nodes = \Drupal::entityTypeManager()->getStorage('node')
+    ->loadByProperties(['type' => 'faqs']);
+    foreach ($faq_nodes as $faq_node) {
+        if ($category = $faq_node->get('field_faq_category')->entity) {
+            // dd($category);
+            $category_name = $category->getName();
+            $faq_by_category[$category_name][] = [
+                'answer' => $faq_node->get('field_description')->value, // Field for the answer
+                'question' => $faq_node->label(), // Node title as the question
+            ];
+        }
+    }
+
+
+
+    $variables['faq_by_category'] = $faq_by_category;
+   
+    $maps_key = getenv('MAPS_KEY');
+    $variables['maps_key'] = $maps_key;
+
+    $vocabulary = 'services';
+    $terms = \Drupal::entityTypeManager()->getStorage('taxonomy_term')->loadTree($vocabulary) ?? null;
+    $services = [];
+    foreach ($terms as $term) {
+        $services[] = $term->name;
+    }
+    
+    $variables['services'] = $services;
+
+    $vocabulary = 'location_category';
+    $terms = \Drupal::entityTypeManager()->getStorage('taxonomy_term')->loadTree($vocabulary) ?? null;
+    $location_category = [];
+
+    foreach ($terms as $term) {
+        $location_category[] = $term->name;
+    }
+    
+    $variables['location_category'] = $location_category;
+
+
+
+    if ($variables['node']->getType() === "clinical_tier_1") {
+
+
+        $client = new Client([
+            'verify' => false,
+        ]);
+
+        $url = $host . '/jsonapi/node/our_people/da32490a-76dd-4554-997c-e0e7c1ad413a?include=field_people_reference.field_people_reference';
+        
+        try {
+            // Request for main data
+             $response = $client->request('GET', $url, [
+                'headers' => [
+                    'Accept' => 'application/json',
+                ],
+            ]);
+
+            $data = json_decode($response->getBody(), true);
+
+            // Separate people references and nested references
+            $people_references = [];
+            $nested_references = [];
+
+            foreach ($data['included'] as $item) {
+                if ($item['type'] === 'paragraph--people_reference') {
+                    $people_references[$item['id']] = $item;
+                } elseif ($item['type'] === 'paragraph--people') {
+                    $nested_references[$item['id']] = $item;
+                }
+            }
+
+            // Enhance with image and taxonomy data
+            foreach ($people_references as &$parent) {
+                if (!empty($parent['relationships']['field_people_reference']['data'])) {
+                    $parent['children'] = [];
+
+                    foreach ($parent['relationships']['field_people_reference']['data'] as $childRef) {
+                        $childId = $childRef['id'];
+                        if (isset($nested_references[$childId])) {
+                            $childData = $nested_references[$childId];
+
+                            // Fetch image data
+                            if (!empty($childData['relationships']['field_body_image']['data'])) {
+                                $imageApiUrl = $childData['relationships']['field_body_image']['links']['related']['href'];
+                                $imageResponse = $client->request('GET', $imageApiUrl);
+                                $imageData = json_decode($imageResponse->getBody(), true);
+
+                                $childData['image_url'] = !empty($imageData['data']['attributes']['uri']['url'])
+                                    ? $host . $imageData['data']['attributes']['uri']['url']
+                                    : null;
+                            }
+
+                            // Fetch taxonomy terms
+                            if (!empty($childData['relationships']['field_educational_qualification']['data'])) {
+                                $taxonomyApiUrl = $childData['relationships']['field_educational_qualification']['links']['related']['href'];
+                                $taxonomyResponse = $client->request('GET', $taxonomyApiUrl);
+                                $taxonomyData = json_decode($taxonomyResponse->getBody(), true);
+
+                                $childData['educational_qualifications'] = array_map(
+                                    fn($term) => $term['attributes']['name'],
+                                    $taxonomyData['data']
+                                );
+                            }
+
+                            // Append the child data to the parent
+                            $parent['children'][] = $childData;
+                        }
+                    }
+                }
+            }
+
+            // Store the data in variables so that Twig can access it
+            $variables['people_references'] = $people_references;
+        } catch (GuzzleHttp\Exception\ConnectException $e) {
+            dd([$e->getMessage()]);
+            \Drupal::logger('custom_module')->error('Error fetching data: @message', ['@message' => $e->getMessage()]);
+            $variables['people_references'] = NULL;
+        }
+
+
+
+    }
+
+    if($variables['node']->getType() === "clinical_tier_1" || $variables['node']->getType() === "clinical_homepage") {
+
+        $client = new Client([
+            'verify' => false,
+        ]);
+
+        $url = $host . '/jsonapi/node/news_content';
+
+        try {
+            $response = $client->request('GET', $url, [
+                'headers' => [
+                    'Accept' => 'application/json',
+                ],
+            ]);
+
+            $data = json_decode($response->getBody(), true);
+
+            $all_news_items = [];
+            
+            foreach($data['data'] as $key => $item) {
+                
+                $news_image = null;
+                $news_category = null;
+                
+                if (!empty($item['relationships']['field_banner_img']['links'])) {
+                    $imageApiUrl = $item['relationships']['field_banner_img']['links']['related']['href'];
+                    $imageResponse = $client->request('GET', $imageApiUrl);
+                    $imageData = json_decode($imageResponse->getBody(), true);
+                    $news_image = $host . $imageData['data']['attributes']['uri']['url'];
+                }
+
+                if (!empty($item['relationships']['field_news_category']['links'])) {
+                    $taxonomyApiUrl = $item['relationships']['field_news_category']['links']['related']['href'];
+                    $taxonomyResponse = $client->request('GET', $taxonomyApiUrl);
+                    $taxonomyData = json_decode($taxonomyResponse->getBody(), true);
+                    $news_category = $taxonomyData['data']['attributes']['name'];
+                }
+
+                $news_item = [];
+                
+                $news_item['title'] = $item['attributes']['title'] ?? null;
+                $news_item['banner_img'] = $news_image ?? null;
+                $news_item['category'] = $news_category ?? null;
+                $news_item['description'] = $item['attributes']['field_description']['value'] ?? null;
+                $news_item['published_date'] = $item['attributes']['field_published_date'] ?? null;
+                $news_item['link'] = $host . $item['attributes']['path']['alias'] ?? null;
+                
+                $all_news_items[] = $news_item;
+            }
+            usort($all_news_items, function($a, $b) {
+                return strtotime($b['published_date']) - strtotime($a['published_date']);
+            });
+            
+            $variables['news'] = $all_news_items;
+
+        } catch (GuzzleHttp\Exception\ConnectException $e) {
+            dd([$e->getMessage()]);
+            \Drupal::logger('custom_module')->error('Error fetching data: @message', ['@message' => $e->getMessage()]);
+            $variables['news'] = NULL;
+        }
+    }
+
+}
+
+function clinical_theme_by_id($img_id)
+{
+    $img_media = Media::load($img_id);
+    if ($img_media) {
+        $file = $img_media->get('field_media_image')->entity;
+        if ($file) {
+            $img_url = $file->get('uri')->getValue()[0]['value'];
+            return $img_url;
+        }
+    } else {
+        $img_url = "Media not found";
+        return $img_url;
+    }
+}
+function clinical_theme_get_menu_array($menu_id)
+{
+    $menu_tree_params = new MenuTreeParameters();
+    $menu_tree_params->onlyEnabledLinks();
+    $tree = \Drupal::menuTree()->load($menu_id, $menu_tree_params);
+    $menu_array = [];
+    if (!$tree) {
+        return $menu_array;
+    }
+    $menu_tree = \Drupal::service('menu.link_tree');
+    $manipulators = array(
+        array('callable' => 'menu.default_tree_manipulators:generateIndexAndSort'),
+    );
+    $tree = $menu_tree->transform($tree, $manipulators);
+
+    foreach ($tree as $item) {
+        $menu_array[] = clinical_theme_build_menu_item($item);
+    }
+    return $menu_array;
+}
+
+function clinical_theme_build_menu_item($item)
+{
+    $title = $item->link->getTitle();
+
+    $url_obj = $item->link->getUrlObject();
+    $menu_item = [
+        'title' => $title,
+        'url' => $url_obj->toString(),
+    ];
+    if ($item->subtree) {
+        $submenu = [];
+        foreach ($item->subtree as $sub_item) {
+            $submenu[] = clinical_theme_build_menu_item($sub_item);
+        }
+        $menu_item['submenu'] = $submenu;
+    }
+    return $menu_item;
+}
+
+function menu_icon_by_id($icon_id)
+{
+    $media = Media::load($icon_id);
+    if ($media && $media->bundle() == 'image') {
+        $image_field = $media->get('field_media_image')->entity;
+        $image_url = '';
+        if ($image_field) {
+            $image_url = \Drupal::service('file_url_generator')->generateAbsoluteString($image_field->getFileUri());
+        }
+        return $image_url;
+    }
+}
+
+function aco_get_menu_array($menu_id)
+{
+    $menu_tree_params = new MenuTreeParameters();
+    $menu_tree_params->onlyEnabledLinks();
+    $tree = \Drupal::menuTree()->load($menu_id, $menu_tree_params);
+    $menu_array = [];
+    if (!$tree) {
+        return $menu_array;
+    }
+    $menu_tree = \Drupal::service('menu.link_tree');
+    $manipulators = array(
+        array('callable' => 'menu.default_tree_manipulators:generateIndexAndSort'),
+    );
+    $tree = $menu_tree->transform($tree, $manipulators);
+
+    foreach ($tree as $item) {
+        $menu_array[] = aco_build_menu_item($item);
+    }
+    return $menu_array;
+}
+
+function aco_build_menu_item($item)
+{
+    $title = $item->link->getTitle();
+
+    $url_obj = $item->link->getUrlObject();
+    $menu_item = [
+        'title' => $title,
+        'url' => $url_obj->toString(),
+    ];
+    if ($item->subtree) {
+        $submenu = [];
+        foreach ($item->subtree as $sub_item) {
+            $submenu[] = aco_build_menu_item($sub_item);
+        }
+        $menu_item['submenu'] = $submenu;
+    }
+    return $menu_item;
+}
+
+function image_by_id($img_id)
+{
+    $img_media = Media::load($img_id);
+    if ($img_media) {
+        $file = $img_media->get('field_media_image')->entity;
+        if ($file) {
+            $img_url = $file->get('uri')->getValue()[0]['value'];
+            return $img_url;
+        }
+    } else {
+        $img_url = "Media not found";
+        return $img_url;
+    }
+}
+
+function clinical_theme_preprocess_region(&$variables)
+{
+
+    \Drupal::cache('render')->invalidateAll();
+
+    if (isset($variables['elements']['#region']) && $variables['elements']['#region'] == 'header') {
+        if (!empty($variables['elements'])) {
+            $block_data = reset($variables['elements']);
+            
+            if (isset($block_data['content']) && !empty($block_data['content'])) {
+                
+                if (isset($block_data['content']['#block_content'])) {
+                    $header_block_content = $block_data['content']['#block_content'];
+                    
+                    // dd($variables['elements']);
+                    if (
+                        $header_block_content->hasField('field_top_header_menu') &&
+                        !empty($header_block_content->get('field_top_header_menu')->entity)
+                    ) {
+                        $topheader_menu_reference = $header_block_content->get('field_top_header_menu')->entity;
+                        $topheader_menu_id = $topheader_menu_reference->id();
+                        $topheader_menu = clinical_theme_get_menu_array($topheader_menu_id);
+                        $variables['topheader_menu'] = $topheader_menu;
+                    }
+                   
+
+                    if (
+                        $header_block_content->hasField('field_menu') &&
+                        !empty($header_block_content->get('field_menu')->entity)
+                    ) {
+                        $menu_reference = $header_block_content->get('field_menu')->entity;
+                        $menu_id = $menu_reference->id();
+                        $main_menu = clinical_theme_get_menu_array($menu_id);
+                        $variables['main_menu'] = $main_menu;
+                    }
+                    
+
+
+                    if (
+                        $header_block_content->hasField('field_referenced_block') &&
+                        !empty($header_block_content->get('field_referenced_block')->entity)
+                    ) {
+                        $selection_reference_entity = $header_block_content->get('field_referenced_block')->entity;
+                        $reference_id = $selection_reference_entity->id();
+                        $selection_reference_block = \Drupal\block_content\Entity\BlockContent::load($reference_id);
+                        echo "<pre>";
+                        // dd($selection_reference_block);
+                        echo "</pre>";
+
+                        if ($selection_reference_block) {
+
+                            $field_footer_3_logo_1_id = $selection_reference_block->get("field_section_1_image")->getValue();
+                            $field_footer_3_logo_2_id = $selection_reference_block->get("field_section_2_image")->getValue();
+
+                            if (!empty($field_footer_3_logo_1_id) && !empty($field_footer_3_logo_2_id)) {
+                                $logo_1 = image_by_id($field_footer_3_logo_1_id[0]["target_id"]);
+                                $logo_2 = image_by_id($field_footer_3_logo_2_id[0]["target_id"]);
+                            }
+
+
+                            $section1_text = $selection_reference_block->get("field_section_1_description")->getValue();
+                            $section2_text = $selection_reference_block->get("field_section_2_description")->getValue();
+                            $section1_uri = $selection_reference_block->get("field_section_1_link")->getValue();
+                            $section2_uri = $selection_reference_block->get("field_section_2_link")->getValue();
+
+
+
+
+
+
+                            $section2_title = $selection_reference_block->get("field_section_2_link")->getValue();
+                            $section1_title = $selection_reference_block->get("field_section_1_link")->getValue();
+
+                            $help_text = $selection_reference_block->get("field_help_block_title")->getValue();
+
+                            $selection_data = [
+                                "section1_text" => $section1_text[0]["value"],
+                                "section2_text" => $section2_text[0]["value"],
+                                "section1_uri" => $section1_uri[0]["uri"],
+                                "section1_title" => $section1_title[0]["title"],
+                                "section2_uri" => $section2_uri[0]["uri"],
+                                "section2_title" => $section2_title[0]["title"],
+                                "help_text" => $help_text[0]["value"],
+                                "logo_1" => $logo_1,
+                                "logo_2" => $logo_2,
+
+                            ];
+
+                           
+
+                            $variables["selection_data"] = !empty($selection_data) ? $selection_data : null;
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+function clinical_theme_form_alter(&$form, &$form_state, $form_id)
+{
+
+    if (strpos($form_id, 'webform_submission_') === 0 && strpos($form_id, '_add_form') !== false) {
+        preg_match('/webform_submission_([a-zA-Z0-9_]+)(_node_[0-9]+)?_add_form/', $form_id, $matches);
+        $webform_id = $matches[1] ?? ''; 
+
+        if (strpos($webform_id, 'referral_form') === 0) {
+            $form['elements']['stage_1']['container_06']['container_04']['gender_other_additional_information']['#attributes']['style'] = 'display: none;';
+            $form['elements']['stage_1']['container_06']['container_04']['pronouns_other_additional_information']['#attributes']['style'] = 'display: none;';
+            $form['elements']['stage_1']['container_06']['referral_other_information']['#attributes']['style'] = 'display: none;';
+        } 
+        
+        if (strpos($webform_id, 'online_appointment_form') === 0) {
+            $form['#attributes']['class'][] = 'flex-column-start';
+            $form['#attributes']['id'][] = 'online-appointmen-form';
+            
+            $form['elements']['container_05']['container_01']['container_07']['additional_information']['#attributes']['style'] = 'display: none;';
+            if (isset($form['elements']['container_05']['container_01']['container_07']['additional_information']['#title_display']) && $form['elements']['container_05']['container_01']['container_07']['additional_information']['#title_display'] != 'invisible') {
+                $form['elements']['container_05']['container_01']['container_07']['additional_information']['#title_display'] = 'invisible';
+            }
+
+            $form['elements']['container_05']['container_01']['container_07']['gender_additional_information']['#attributes']['style'] = 'display: none;';
+            if (isset($form['elements']['container_05']['container_01']['container_07']['gender_additional_information']['#title_display']) && $form['elements']['container_05']['container_01']['container_07']['gender_additional_information']['#title_display'] != 'invisible') {
+                $form['elements']['container_05']['container_01']['container_07']['gender_additional_information']['#title_display'] = 'invisible';
+            }
+        }
+
+        if (strpos($webform_id, 'get_in_touch_ves') === 0) {
+            $form['#attributes']['class'][] = 'flex-column-start';
+            $form['#attributes']['id'][] = 'get-in-touch-ves';
+
+            if (isset($form['elements']['name'])) {
+                $form['elements']['name']['#title'] = t('Your full name');
+                $form['elements']['name']['#title_display'] = 'before';
+                $form['elements']['name']['#wrapper_attributes']['class'][] = 'form-group';
+            }
+
+            if (isset($form['elements']['email'])) {
+                $form['elements']['email']['#title'] = t('Your email');
+                $form['elements']['email']['#title_display'] = 'before';
+                $form['elements']['email']['#wrapper_attributes']['class'][] = 'form-group';
+            }
+
+            if (isset($form['elements']['message'])) {
+                $form['elements']['message']['#title'] = t('Message');
+                $form['elements']['message']['#title_display'] = 'before';
+                $form['elements']['message']['#wrapper_attributes']['class'][] = 'form-group';
+            }
+        }
+
+        if (strpos($webform_id, 'get_in_touch_clinical') === 0) {
+            $form['#attributes']['class'][] = 'flex-column-start';
+            $form['#attributes']['id'][] = 'get-in-touch-ves';
+        }
+
+        if (strpos($webform_id, 'get_in_touch_to_partner_with_us') === 0) {
+            $form['#attributes']['class'][] = 'flex-column-start';
+            $form['#attributes']['id'][] = 'get-in-touch-ves';
+
+            if (isset($form['elements']['first_name'])) {
+                $form['elements']['first_name']['#title'] = t('First name');
+                $form['elements']['first_name']['#title_display'] = 'before';
+                $form['elements']['first_name']['#wrapper_attributes']['class'][] = 'form-group flex-column';
+            }
+
+            if (isset($form['elements']['email'])) {
+                $form['elements']['email']['#title'] = t('Email');
+                $form['elements']['email']['#title_display'] = 'before';
+                $form['elements']['email']['#wrapper_attributes']['class'][] = 'form-group flex-column';
+            }
+
+            if (isset($form['elements']['your_organisation'])) {
+                $form['elements']['your_organisation']['#title'] = t('Your organisation');
+                $form['elements']['your_organisation']['#title_display'] = 'before';
+                $form['elements']['your_organisation']['#wrapper_attributes']['class'][] = 'form-group flex-column';
+            }
+
+            if (isset($form['elements']['message'])) {
+                $form['elements']['message']['#title'] = t('Message');
+                $form['elements']['message']['#title_display'] = 'before';
+                $form['elements']['message']['#wrapper_attributes']['class'][] = 'form-group flex-column';
+            }
+        }
+
+    }
+}
+
+function clinical_theme_preprocess_page(&$variables) {
+
+    $config = \Drupal::configFactory()->getEditable('smtp.settings');
+    
+    $config->set('smtp_on', TRUE)->save();
+    $config->set('smtp_host', \Drupal\Core\Site\Settings::get('smtp_host'))->save();
+    $config->set('smtp_port', \Drupal\Core\Site\Settings::get('smtp_port'))->save();
+    $config->set('smtp_from', \Drupal\Core\Site\Settings::get('smtp_from_mail'))->save();
+    $config->set('smtp_fromname', \Drupal\Core\Site\Settings::get('smtp_from_name'))->save();
+    $config->set('smtp_autotls', TRUE)->save();
+    $config->set('smtp_allowhtml', TRUE)->save();
+    
+    \Drupal::configFactory()->getEditable('system.site')->set('mail', \Drupal\Core\Site\Settings::get('site_mail'))->save();
+}
+
+?>

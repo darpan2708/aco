@@ -1,0 +1,19 @@
+uuid: 3dc0aca8-1520-42a4-a9a6-a5b005ebade9
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_title
+    - paragraphs.paragraphs_type.people_reference
+id: paragraph.people_reference.field_title
+field_name: field_title
+entity_type: paragraph
+bundle: people_reference
+label: Title
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

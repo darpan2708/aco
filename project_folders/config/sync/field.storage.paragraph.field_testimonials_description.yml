@@ -1,0 +1,19 @@
+uuid: 2a6e90db-e2a6-40fd-9850-0f946e68dcc0
+langcode: en
+status: true
+dependencies:
+  module:
+    - paragraphs
+    - text
+id: paragraph.field_testimonials_description
+field_name: field_testimonials_description
+entity_type: paragraph
+type: text_long
+settings: {  }
+module: text
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

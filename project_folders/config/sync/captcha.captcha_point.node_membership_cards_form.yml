@@ -1,0 +1,7 @@
+uuid: 1b94da45-20f2-448b-a4d2-6d35835751f6
+langcode: en
+status: false
+dependencies: {  }
+formId: node_membership_cards_form
+captchaType: default
+label: node_membership_cards_form

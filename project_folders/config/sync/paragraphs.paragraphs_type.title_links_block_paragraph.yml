@@ -1,0 +1,10 @@
+uuid: b3930080-acd3-46df-a672-f42078d374db
+langcode: en
+status: true
+dependencies: {  }
+id: title_links_block_paragraph
+label: 'Title-Links Block Paragraph'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

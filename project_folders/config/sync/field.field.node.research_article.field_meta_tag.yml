@@ -1,0 +1,21 @@
+uuid: ff1c0a37-b04f-4c2f-8331-d5bca0d66666
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_meta_tag
+    - node.type.research_article
+  module:
+    - metatag
+id: node.research_article.field_meta_tag
+field_name: field_meta_tag
+entity_type: node
+bundle: research_article
+label: 'Meta Tag'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: metatag

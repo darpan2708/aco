@@ -1,0 +1,23 @@
+uuid: 7313427b-e535-40e2-851d-16e35749ae8d
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_banner_frame_color
+    - node.type.about_carrers_page_content_type
+  module:
+    - options
+id: node.about_carrers_page_content_type.field_banner_frame_color
+field_name: field_banner_frame_color
+entity_type: node
+bundle: about_carrers_page_content_type
+label: 'Banner Frame Color'
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: frame-green
+default_value_callback: ''
+settings: {  }
+field_type: list_string

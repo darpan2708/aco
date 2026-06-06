@@ -1,0 +1,19 @@
+uuid: 629da822-6386-4a28-aeab-b98684acc306
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_testimonial_designation
+    - paragraphs.paragraphs_type.hear_from_optometrists
+id: paragraph.hear_from_optometrists.field_testimonial_designation
+field_name: field_testimonial_designation
+entity_type: paragraph
+bundle: hear_from_optometrists
+label: 'Testimonial Designation'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

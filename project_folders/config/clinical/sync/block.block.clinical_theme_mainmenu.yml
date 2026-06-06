@@ -1,0 +1,25 @@
+uuid: aacd9754-4762-4bbf-aa4d-3ccd9000b2b9
+langcode: en
+status: false
+dependencies:
+  config:
+    - system.menu.main-menu
+  module:
+    - system
+  theme:
+    - clinical_theme
+id: clinical_theme_mainmenu
+theme: clinical_theme
+region: header
+weight: -5
+provider: null
+plugin: 'system_menu_block:main-menu'
+settings:
+  id: 'system_menu_block:main-menu'
+  label: 'Main Menu'
+  label_display: visible
+  provider: system
+  level: 1
+  depth: 0
+  expand_all_items: false
+visibility: {  }

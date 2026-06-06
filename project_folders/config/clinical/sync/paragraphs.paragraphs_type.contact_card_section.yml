@@ -1,0 +1,10 @@
+uuid: 02757f31-aa33-4b03-adfe-face567910bd
+langcode: en
+status: true
+dependencies: {  }
+id: contact_card_section
+label: 'Contact Card Section'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

@@ -1,0 +1,20 @@
+uuid: 5e1e46b0-2771-4e0a-9f92-308dbe3aa126
+langcode: en
+status: false
+dependencies:
+  theme:
+    - aco
+_core:
+  default_config_hash: Q9_2whdOj1YIomfvsIfopROW4FT_X5pY0DjdOiOaQ5U
+id: aco_primary_admin_actions
+theme: aco
+region: topheader
+weight: -5
+provider: null
+plugin: local_actions_block
+settings:
+  id: local_actions_block
+  label: 'Primary admin actions'
+  label_display: '0'
+  provider: core
+visibility: {  }

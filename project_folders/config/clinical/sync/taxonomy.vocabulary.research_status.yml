@@ -1,0 +1,9 @@
+uuid: 2ff93507-0622-412b-aca0-c925f99f2de3
+langcode: en
+status: true
+dependencies: {  }
+name: 'Research Status'
+vid: research_status
+description: null
+weight: 0
+new_revision: false

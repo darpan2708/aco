@@ -1,0 +1,21 @@
+uuid: 6453cccb-5eec-462e-9e3e-da07312b3e15
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_meta_tag
+    - node.type.testimonials
+  module:
+    - metatag
+id: node.testimonials.field_meta_tag
+field_name: field_meta_tag
+entity_type: node
+bundle: testimonials
+label: 'Meta Tag'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: metatag

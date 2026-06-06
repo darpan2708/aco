@@ -1,0 +1,60 @@
+uuid: 5cddf169-14d7-4f2b-8a21-a3be895103dc
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.research_article.field_author_name
+    - field.field.node.research_article.field_banner_img
+    - field.field.node.research_article.field_body_reference
+    - field.field.node.research_article.field_cta_section
+    - field.field.node.research_article.field_description
+    - field.field.node.research_article.field_document_img
+    - field.field.node.research_article.field_duration
+    - field.field.node.research_article.field_end_date
+    - field.field.node.research_article.field_institute_img
+    - field.field.node.research_article.field_is_nvri_publication
+    - field.field.node.research_article.field_meta_tag
+    - field.field.node.research_article.field_nvri_research_year
+    - field.field.node.research_article.field_nvri_researcher
+    - field.field.node.research_article.field_participation_reference
+    - field.field.node.research_article.field_published_date
+    - field.field.node.research_article.field_related_research
+    - field.field.node.research_article.field_research
+    - field.field.node.research_article.field_research_link
+    - field.field.node.research_article.field_research_status
+    - field.field.node.research_article.field_sub_title
+    - node.type.research_article
+  module:
+    - user
+id: node.research_article.teaser
+targetEntityType: node
+bundle: research_article
+mode: teaser
+content:
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  field_author_name: true
+  field_banner_img: true
+  field_body_reference: true
+  field_cta_section: true
+  field_description: true
+  field_document_img: true
+  field_duration: true
+  field_end_date: true
+  field_institute_img: true
+  field_is_nvri_publication: true
+  field_meta_tag: true
+  field_nvri_research_year: true
+  field_nvri_researcher: true
+  field_participation_reference: true
+  field_published_date: true
+  field_related_research: true
+  field_research: true
+  field_research_link: true
+  field_research_status: true
+  field_sub_title: true

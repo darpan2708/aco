@@ -1,0 +1,10 @@
+uuid: 1f66ea12-5d29-4fc6-9e25-3ebac82540d6
+langcode: en
+status: true
+dependencies: {  }
+id: webform_paragraph
+label: "\tWebform Paragraph"
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

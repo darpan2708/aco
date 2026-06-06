@@ -1,0 +1,26 @@
+uuid: 1e63d01e-25dc-4814-ad4a-c671b899bc8d
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_career_description
+    - filter.format.basic_html
+    - filter.format.full_html
+    - node.type.careers
+  module:
+    - text
+id: node.careers.field_career_description
+field_name: field_career_description
+entity_type: node
+bundle: careers
+label: 'Career Description'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats:
+    - basic_html
+    - full_html
+field_type: text_long

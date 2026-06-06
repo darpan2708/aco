@@ -1,0 +1,19 @@
+uuid: e80f6adb-55a3-4420-be38-8a142529221e
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_email
+    - paragraphs.paragraphs_type.contact_listing_card
+id: paragraph.contact_listing_card.field_email
+field_name: field_email
+entity_type: paragraph
+bundle: contact_listing_card
+label: 'Contact Email'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

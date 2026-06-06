@@ -1,0 +1,25 @@
+uuid: d3c8c4a4-a276-4eac-ad57-667319c7d5cb
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:footer_2:450d260f-a7b6-4883-a5ca-b216b80f4744'
+  module:
+    - block_content
+  theme:
+    - aco
+id: aco_footer2
+theme: aco
+region: footer2
+weight: 0
+provider: null
+plugin: 'block_content:450d260f-a7b6-4883-a5ca-b216b80f4744'
+settings:
+  id: 'block_content:450d260f-a7b6-4883-a5ca-b216b80f4744'
+  label: 'Footer 2'
+  label_display: visible
+  provider: block_content
+  status: true
+  info: ''
+  view_mode: full
+visibility: {  }

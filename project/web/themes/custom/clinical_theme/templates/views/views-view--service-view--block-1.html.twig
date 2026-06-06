@@ -1,0 +1,43 @@
+<section class="feature-cards-block no-carousel">
+	<div class="container flex-column">
+		<h4 class="heading32 text-center">Headline for feature cards</h4>
+		<div class="feature-cards-carousel swiper carousel nav-center">
+			<div class="swiper-wrapper">
+				{% set rows = rows[0][ "#rows" ]   %}
+				{% for row in rows %}
+					{% set total_items = rows|length %}
+
+
+					{% set item = row[ "#row" ]._entity %}
+
+
+					{% for paragraphs_entity in item.field_tier_2_blocks %}
+						{% set paragraphs = paragraphs_entity.entity %}
+						{% if paragraphs.bundle() == "banner_paragraph_type" %}
+							<div class="feature-card-item swiper-slide flex-column">
+								<div class="image-wrap">
+									{% set image_entity = paragraphs.field_image.entity %}
+									{% set media_entity = image_entity.field_media_image.entity %}
+									<img src="{{file_url(media_entity.uri.value)}}" alt="">
+								</div>
+								<div class="content-wrap flex-column-start">
+									<h6 class="heading24">{{paragraphs.field_title.value}}</h6>
+									<p>{{paragraphs.field_description.value|raw}}</p>
+									<a href="{{ path('entity.node.canonical', {'node': item.id()}) }}" class="btn btn-primary">view more</a>
+								</div>
+							</div>
+						{% endif %}
+
+					{% endfor %}
+
+				{% endfor %}
+
+			</div>
+			<div class="swiper-nav">
+			<div class="swiper-pagination"></div>
+				<div class="swiper-button-prev"></div>
+				<div class="swiper-button-next"></div>
+			</div>
+		</div>
+	</div>
+</section>

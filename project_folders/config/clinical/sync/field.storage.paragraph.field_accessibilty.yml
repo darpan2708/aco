@@ -1,0 +1,19 @@
+uuid: cf3b2578-243a-406f-998d-b33ccd10a768
+langcode: en
+status: true
+dependencies:
+  module:
+    - paragraphs
+    - text
+id: paragraph.field_accessibilty
+field_name: field_accessibilty
+entity_type: paragraph
+type: text_long
+settings: {  }
+module: text
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

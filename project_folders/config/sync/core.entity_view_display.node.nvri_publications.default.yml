@@ -1,0 +1,28 @@
+uuid: bd6091d1-7705-42fd-aa95-d07e40ace883
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.nvri_publications.field_meta_tag
+    - node.type.nvri_publications
+  module:
+    - metatag
+    - user
+id: node.nvri_publications.default
+targetEntityType: node
+bundle: nvri_publications
+mode: default
+content:
+  field_meta_tag:
+    type: metatag_empty_formatter
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 114
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden: {  }

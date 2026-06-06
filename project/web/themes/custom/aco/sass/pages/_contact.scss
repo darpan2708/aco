@@ -1,0 +1,74 @@
+@use '../vars' as *;
+
+
+
+.contact-block {
+    .container {
+        padding: 34px 0;
+    }
+}
+
+.contact-modes {
+    margin-top: 48px;
+    gap: 10px 24px;
+
+    h4 {
+        width: 100%;
+        font-size: 30px;
+    }
+
+    .contact-mode {
+        gap: 12px;
+        padding: 20px 30px;
+        width: calc(50% - 12px);
+
+        h5 {
+            color: $color-accent-primary;
+        }
+
+        * {
+            color: $color-text;
+        }
+
+        .email {
+            word-break: break-word;
+            font-size: 13px;
+        }
+    }
+}
+
+.contact-details {
+    gap: 16px;
+    width: 55%;
+    max-width: 624px;
+    padding-right: 64px;
+
+    + .contact-form-block {
+        border-left: 1px solid #000;
+    }
+}
+
+.contact-form-block {
+    width: 45%;
+    max-width: 600px;
+    padding: 40px 0 20px 64px;
+}
+
+.phone, .email {
+    display: block;
+    padding-left: 37px;
+    color: $color-text
+}
+
+.phone {
+    background: url(../images/icon-phone.svg) no-repeat left top /24px;
+}
+
+.email {
+    background: url(../images/icon-envelope.svg) no-repeat left top /24px;
+}
+
+.submission-success-group {
+    display: none;
+    gap: 30px;
+}

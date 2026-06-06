@@ -1,0 +1,26 @@
+uuid: 74cbdc11-8159-43a7-a9ae-38981f8c93d9
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.footer_2
+    - field.storage.block_content.field_quick_links
+    - system.menu.quick-links
+id: block_content.footer_2.field_quick_links
+field_name: field_quick_links
+entity_type: block_content
+bundle: footer_2
+label: 'Quick Links'
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    target_uuid: c6bd56b0-7677-4644-8467-64cb4831f2ab
+default_value_callback: ''
+settings:
+  handler: 'default:menu'
+  handler_settings:
+    target_bundles: null
+    auto_create: false
+field_type: entity_reference

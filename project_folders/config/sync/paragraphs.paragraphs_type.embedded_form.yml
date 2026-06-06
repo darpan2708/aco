@@ -1,0 +1,10 @@
+uuid: bf944c9d-884d-4db2-a364-45b96434b46e
+langcode: en
+status: true
+dependencies: {  }
+id: embedded_form
+label: 'Embedded Form'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

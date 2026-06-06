@@ -1,0 +1,45 @@
+uuid: 64e3b0b6-2cd3-4d9a-8383-c16bd58c6875
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.description_section.field_body_description
+    - field.field.paragraph.description_section.field_body_subtitle
+    - field.field.paragraph.description_section.field_body_title
+    - paragraphs.paragraphs_type.description_section
+  module:
+    - text
+id: paragraph.description_section.default
+targetEntityType: paragraph
+bundle: description_section
+mode: default
+content:
+  field_body_description:
+    type: text_textarea_with_summary
+    weight: 2
+    region: content
+    settings:
+      rows: 9
+      summary_rows: 3
+      placeholder: ''
+      show_summary: false
+    third_party_settings: {  }
+  field_body_subtitle:
+    type: string_textfield
+    weight: 1
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_body_title:
+    type: string_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+hidden:
+  created: true
+  status: true

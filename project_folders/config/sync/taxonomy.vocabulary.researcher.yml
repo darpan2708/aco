@@ -1,0 +1,9 @@
+uuid: 4ce556af-9ef1-47bd-bde0-c3206ab22003
+langcode: en
+status: true
+dependencies: {  }
+name: Researcher
+vid: researcher
+description: null
+weight: 0
+new_revision: false

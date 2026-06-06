@@ -1,0 +1,33 @@
+uuid: fe945d14-8d2a-44de-afd5-8466d0759c5d
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.pdf_links.field_pdf
+    - field.field.paragraph.pdf_links.field_title
+    - paragraphs.paragraphs_type.pdf_links
+  module:
+    - media_library
+id: paragraph.pdf_links.default
+targetEntityType: paragraph
+bundle: pdf_links
+mode: default
+content:
+  field_pdf:
+    type: media_library_widget
+    weight: 2
+    region: content
+    settings:
+      media_types: {  }
+    third_party_settings: {  }
+  field_title:
+    type: string_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+hidden:
+  created: true
+  status: true

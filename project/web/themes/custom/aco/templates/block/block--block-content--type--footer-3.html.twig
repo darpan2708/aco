@@ -1,0 +1,20 @@
+
+<div class="text-center">
+	<p>{{ footer_3.footer_3_text_1 }}</p>
+	<p>{{ footer_3.footer_3_text_2 }}</p>
+</div>
+<div class="help-block flex-column flex-center bg-secondary">
+	<h3 class="heading30">{{ footer_3.help_section_text }}</h3>
+	<div class="container flex-center">
+		<div class="help-card help-card-left text-center flex-column-center">
+			<img src="{{ file_url(footer_3.footer_3_logo_1) }}" alt="ACO EYE">
+			{{ footer_3.footer_3_section_1| raw }}
+			<a href="{{ footer_3.footer_3_section_1_link|replace({'internal:': ''}) }}" class="btn btn-primary">{{ footer_3.footer_3_section_1_link_title }}</a>
+		</div>
+		<div class="help-card help-card-right text-center flex-column-center">
+			<img src="{{ file_url(footer_3.footer_3_logo_2) }}" alt="ACO Logo">
+			{{ footer_3.footer_3_section_2| raw }}
+			<span>You are here!</span>
+		</div>
+	</div>
+</div>

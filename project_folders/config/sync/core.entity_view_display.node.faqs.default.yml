@@ -1,0 +1,46 @@
+uuid: cabf7480-50de-4258-a975-12f55dda048c
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.faqs.field_description
+    - field.field.node.faqs.field_faq_category
+    - field.field.node.faqs.field_meta_tag
+    - node.type.faqs
+  module:
+    - metatag
+    - text
+    - user
+id: node.faqs.default
+targetEntityType: node
+bundle: faqs
+mode: default
+content:
+  field_description:
+    type: text_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 102
+    region: content
+  field_faq_category:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 103
+    region: content
+  field_meta_tag:
+    type: metatag_empty_formatter
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 114
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden: {  }

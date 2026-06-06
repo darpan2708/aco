@@ -1,0 +1,24 @@
+uuid: 4a4bca6e-7ede-4824-ac33-38999121a543
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.contact_card_section.field_contact_card_items
+    - paragraphs.paragraphs_type.contact_card_section
+  module:
+    - entity_reference_revisions
+id: paragraph.contact_card_section.default
+targetEntityType: paragraph
+bundle: contact_card_section
+mode: default
+content:
+  field_contact_card_items:
+    type: entity_reference_revisions_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden: {  }

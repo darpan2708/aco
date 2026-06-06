@@ -1,0 +1,21 @@
+uuid: 6c0ebca8-97b6-4d09-855a-a5ed2015b845
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_banner_fan_color
+    - paragraphs.paragraphs_type.banner_paragraph_type
+  module:
+    - options
+id: paragraph.banner_paragraph_type.field_banner_fan_color
+field_name: field_banner_fan_color
+entity_type: paragraph
+bundle: banner_paragraph_type
+label: 'Banner Fan Color'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

@@ -1,0 +1,40 @@
+uuid: 9d95e620-643c-4298-9fcb-00081622eff7
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.location.field_address
+    - field.field.node.location.field_detail_page_url
+    - field.field.node.location.field_email
+    - field.field.node.location.field_latitude
+    - field.field.node.location.field_location_category_referenc
+    - field.field.node.location.field_location_description
+    - field.field.node.location.field_longitude
+    - field.field.node.location.field_phone
+    - field.field.node.location.field_section_title
+    - field.field.node.location.field_services_reference
+    - node.type.location
+  module:
+    - user
+id: node.location.teaser
+targetEntityType: node
+bundle: location
+mode: teaser
+content:
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  field_address: true
+  field_detail_page_url: true
+  field_email: true
+  field_latitude: true
+  field_location_category_referenc: true
+  field_location_description: true
+  field_longitude: true
+  field_phone: true
+  field_section_title: true
+  field_services_reference: true

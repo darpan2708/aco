@@ -1,0 +1,49 @@
+uuid: ee82380a-365c-4204-bf8b-4482a2f94735
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_quick_links
+    - node.type.diversity_and_inclusion_content
+    - paragraphs.paragraphs_type.title_links_block_paragraph
+  module:
+    - entity_reference_revisions
+id: node.diversity_and_inclusion_content.field_quick_links
+field_name: field_quick_links
+entity_type: node
+bundle: diversity_and_inclusion_content
+label: 'Quick Links'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      title_links_block_paragraph: title_links_block_paragraph
+    negate: 0
+    target_bundles_drag_drop:
+      banner_paragraph_type:
+        weight: 8
+        enabled: false
+      card_paragraph:
+        weight: 9
+        enabled: false
+      contact_listing_card:
+        weight: 10
+        enabled: false
+      list_paragraph_type:
+        weight: 11
+        enabled: false
+      reviews_slider:
+        weight: 12
+        enabled: false
+      title_description:
+        weight: 13
+        enabled: false
+      title_links_block_paragraph:
+        weight: 14
+        enabled: true
+field_type: entity_reference_revisions

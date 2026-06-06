@@ -1,0 +1,42 @@
+uuid: ea9054c3-89f3-42ed-830c-8e19f5dcee56
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.tier_2.field_accordian
+    - field.field.node.tier_2.field_benefits_list
+    - field.field.node.tier_2.field_cta_blocks
+    - field.field.node.tier_2.field_headline_with_text_and_ima
+    - field.field.node.tier_2.field_icon_list_title_descriptio
+    - field.field.node.tier_2.field_image_link_blocks
+    - field.field.node.tier_2.field_intro_title_description
+    - field.field.node.tier_2.field_optional_card_section
+    - field.field.node.tier_2.field_paragraph_banner
+    - field.field.node.tier_2.field_patient_testimonials
+    - field.field.node.tier_2.field_quick_links
+    - node.type.tier_2
+  module:
+    - user
+id: node.tier_2.teaser
+targetEntityType: node
+bundle: tier_2
+mode: teaser
+content:
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  field_accordian: true
+  field_benefits_list: true
+  field_cta_blocks: true
+  field_headline_with_text_and_ima: true
+  field_icon_list_title_descriptio: true
+  field_image_link_blocks: true
+  field_intro_title_description: true
+  field_optional_card_section: true
+  field_paragraph_banner: true
+  field_patient_testimonials: true
+  field_quick_links: true

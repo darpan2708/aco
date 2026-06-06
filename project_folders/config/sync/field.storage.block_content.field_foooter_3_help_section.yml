@@ -1,0 +1,19 @@
+uuid: 2d67e839-0025-433c-8808-8d76c5d608bf
+langcode: en
+status: true
+dependencies:
+  module:
+    - block_content
+id: block_content.field_foooter_3_help_section
+field_name: field_foooter_3_help_section
+entity_type: block_content
+type: entity_reference
+settings:
+  target_type: block_content
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

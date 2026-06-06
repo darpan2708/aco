@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ head_title }}</title>
+    {{ head }}
+    {{ styles }}
+    {{ scripts }}
+  </head>
+  <body>
+    <header>
+		{% block header %}
+
+			<div class="container header-container flex-center-space-between">
+
+
+				
+					{{ page.header}}
+				
+			</div>
+		{% endblock %}
+      {{ page.navigation }}  {# Renders the navbar defined in the region #}
+    </header>
+
+    <main>
+      {{ page.content }}
+    </main>
+
+    <footer class="footer bg-tertiary">
+      <div class="container flex-column">
+        {% block footer1 %}
+          {{ page.footer1 }}
+        {% endblock %}
+        {% block footer2 %}
+          <hr class="division">
+          {{ page.footer2 }}
+        {% endblock %}
+        {% block footer3 %}
+          <hr class="division">
+          {{ page.footer3 }}
+        {% endblock %}
+      </div>
+	  </footer>
+  </body>
+</html>

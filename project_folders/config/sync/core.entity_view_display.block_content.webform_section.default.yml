@@ -1,0 +1,44 @@
+uuid: 9fc2e5a9-fe3d-462a-adf5-03d4202c9edd
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.webform_section
+    - field.field.block_content.webform_section.field_description
+    - field.field.block_content.webform_section.field_title
+    - field.field.block_content.webform_section.field_webform_img
+  module:
+    - image
+    - text
+id: block_content.webform_section.default
+targetEntityType: block_content
+bundle: webform_section
+mode: default
+content:
+  field_description:
+    type: text_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_title:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_webform_img:
+    type: image
+    label: above
+    settings:
+      image_link: ''
+      image_style: ''
+      image_loading:
+        attribute: lazy
+    third_party_settings: {  }
+    weight: 2
+    region: content
+hidden: {  }

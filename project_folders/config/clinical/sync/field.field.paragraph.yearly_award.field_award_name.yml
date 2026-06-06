@@ -1,0 +1,24 @@
+uuid: b1c78596-efba-427f-8c46-98984e6b97f8
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_award_name
+    - filter.format.plain_text
+    - paragraphs.paragraphs_type.yearly_award
+  module:
+    - text
+id: paragraph.yearly_award.field_award_name
+field_name: field_award_name
+entity_type: paragraph
+bundle: yearly_award
+label: 'Award Name'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats:
+    - plain_text
+field_type: text_long

@@ -1,0 +1,44 @@
+uuid: 8c5af08c-85cd-4536-8750-828eb2eadf98
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.how_to_join_block
+    - field.field.block_content.how_to_join_block.field_link
+    - field.field.block_content.how_to_join_block.field_sub_title
+    - field.field.block_content.how_to_join_block.field_title
+  module:
+    - link
+id: block_content.how_to_join_block.default
+targetEntityType: block_content
+bundle: how_to_join_block
+mode: default
+content:
+  field_link:
+    type: link
+    label: above
+    settings:
+      trim_length: 80
+      url_only: false
+      url_plain: false
+      rel: ''
+      target: ''
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_sub_title:
+    type: basic_string
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_title:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden: {  }

@@ -1,0 +1,22 @@
+uuid: aec16b9a-6401-49cc-b10c-f1ad16918567
+langcode: en
+status: false
+dependencies:
+  module:
+    - system
+  theme:
+    - aco
+_core:
+  default_config_hash: eYL19CLDyinGTWYQfBD1DswWzglEotE_kHnHx3AxTXM
+id: aco_powered
+theme: aco
+region: topheader
+weight: 0
+provider: null
+plugin: system_powered_by_block
+settings:
+  id: system_powered_by_block
+  label: 'Powered by Drupal'
+  label_display: '0'
+  provider: system
+visibility: {  }

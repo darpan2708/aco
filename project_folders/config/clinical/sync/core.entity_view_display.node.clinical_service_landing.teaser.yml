@@ -1,0 +1,28 @@
+uuid: 228cbdeb-c630-4431-8125-647bf04e1537
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.clinical_service_landing.field_about_us_cta
+    - field.field.node.clinical_service_landing.field_image_block
+    - field.field.node.clinical_service_landing.field_paragraph_banner
+    - field.field.node.clinical_service_landing.field_patient_testimonials
+    - node.type.clinical_service_landing
+  module:
+    - user
+id: node.clinical_service_landing.teaser
+targetEntityType: node
+bundle: clinical_service_landing
+mode: teaser
+content:
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  field_about_us_cta: true
+  field_image_block: true
+  field_paragraph_banner: true
+  field_patient_testimonials: true

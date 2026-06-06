@@ -1,0 +1,22 @@
+uuid: 5b4aa7dc-d214-41d6-a7d4-d0efa1dda4ab
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.news_landing_page_content
+id: node.news_landing_page_content.promote
+field_name: promote
+entity_type: node
+bundle: news_landing_page_content
+label: 'Promoted to front page'
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

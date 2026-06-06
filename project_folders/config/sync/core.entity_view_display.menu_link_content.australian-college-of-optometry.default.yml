@@ -1,0 +1,27 @@
+uuid: 0da97283-756c-48e7-9785-99e94da59ebf
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.menu_link_content.australian-college-of-optometry.field_icon
+    - system.menu.australian-college-of-optometry
+id: menu_link_content.australian-college-of-optometry.default
+targetEntityType: menu_link_content
+bundle: australian-college-of-optometry
+mode: default
+content:
+  children:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_icon:
+    type: entity_reference_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: false
+    third_party_settings: {  }
+    weight: 2
+    region: content
+hidden: {  }

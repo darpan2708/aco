@@ -1,0 +1,10 @@
+uuid: edd72bca-db39-4c54-a018-f5b40391ffcc
+langcode: en
+status: true
+dependencies: {  }
+id: location
+label: Location
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

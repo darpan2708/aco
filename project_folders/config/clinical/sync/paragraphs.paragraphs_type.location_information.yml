@@ -1,0 +1,10 @@
+uuid: f5052bff-5584-4990-8de2-689f1deb4af7
+langcode: en
+status: true
+dependencies: {  }
+id: location_information
+label: 'Location Information'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

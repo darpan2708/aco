@@ -1,0 +1,25 @@
+uuid: 7ce3fcb1-d14a-4382-a26a-ebe783e01f21
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:main_menu_block:7511e746-661e-4cc8-bf0a-c34dcd9e2a09'
+  module:
+    - block_content
+  theme:
+    - clinical_theme
+id: clinical_theme_mainheaderblock
+theme: clinical_theme
+region: header
+weight: 0
+provider: null
+plugin: 'block_content:7511e746-661e-4cc8-bf0a-c34dcd9e2a09'
+settings:
+  id: 'block_content:7511e746-661e-4cc8-bf0a-c34dcd9e2a09'
+  label: 'Main Header Block'
+  label_display: visible
+  provider: block_content
+  status: true
+  info: ''
+  view_mode: full
+visibility: {  }

@@ -1,0 +1,55 @@
+uuid: dee265fa-00fa-4523-a32f-145978d720c3
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.patient_stories.field_story_description
+    - field.field.paragraph.patient_stories.field_story_image
+    - field.field.paragraph.patient_stories.field_story_link
+    - field.field.paragraph.patient_stories.field_story_title
+    - paragraphs.paragraphs_type.patient_stories
+  module:
+    - link
+    - text
+id: paragraph.patient_stories.default
+targetEntityType: paragraph
+bundle: patient_stories
+mode: default
+content:
+  field_story_description:
+    type: text_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_story_image:
+    type: entity_reference_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: false
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_story_link:
+    type: link
+    label: above
+    settings:
+      trim_length: 80
+      url_only: false
+      url_plain: false
+      rel: ''
+      target: ''
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  field_story_title:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden: {  }

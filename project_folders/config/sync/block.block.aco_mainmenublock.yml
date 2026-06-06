@@ -1,0 +1,21 @@
+uuid: ca7c6207-4502-44ec-af20-ad75b991396a
+langcode: en
+status: false
+dependencies:
+  theme:
+    - aco
+id: aco_mainmenublock
+theme: aco
+region: header
+weight: -6
+provider: null
+plugin: 'block_content:b8b8d3dd-cccd-487e-997f-2f35a76821ee'
+settings:
+  id: 'block_content:b8b8d3dd-cccd-487e-997f-2f35a76821ee'
+  label: 'Main Menu Block'
+  label_display: visible
+  provider: block_content
+  status: true
+  info: ''
+  view_mode: full
+visibility: {  }

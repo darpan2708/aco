@@ -1,0 +1,29 @@
+uuid: 21485e9c-184f-4afd-a6fd-937b28460c48
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.footer_3
+    - field.storage.block_content.field_footer_3_logo_1
+    - media.type.image
+id: block_content.footer_3.field_footer_3_logo_1
+field_name: field_footer_3_logo_1
+entity_type: block_content
+bundle: footer_3
+label: 'Footer 3 Logo 1'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:media'
+  handler_settings:
+    target_bundles:
+      image: image
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

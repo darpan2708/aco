@@ -1,0 +1,29 @@
+uuid: c2e716d2-1580-42d7-9589-3556101b6f69
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_location_block
+    - node.type.location_new
+    - node.type.location_reusable_component
+id: node.location_reusable_component.field_location_block
+field_name: field_location_block
+entity_type: node
+bundle: location_reusable_component
+label: 'Location Block'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      location_new: location_new
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

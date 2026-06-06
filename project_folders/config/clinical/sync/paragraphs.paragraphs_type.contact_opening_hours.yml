@@ -1,0 +1,10 @@
+uuid: 605393fe-af41-4e7e-a807-e3087fc28a1a
+langcode: en
+status: true
+dependencies: {  }
+id: contact_opening_hours
+label: 'Contact Opening Hours'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

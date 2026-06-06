@@ -1,0 +1,29 @@
+uuid: f159f39c-739d-43d3-95f8-ebda1883e1f3
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.banner
+    - field.storage.node.field_banner
+    - node.type.education_page
+id: node.education_page.field_banner
+field_name: field_banner
+entity_type: node
+bundle: education_page
+label: 'Education Banner'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:block_content'
+  handler_settings:
+    target_bundles:
+      banner: banner
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

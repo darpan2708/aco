@@ -1,0 +1,26 @@
+uuid: 16066c41-2780-44d9-aff8-1dd6fbd97757
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_card_item_description
+    - filter.format.basic_html
+    - filter.format.full_html
+    - paragraphs.paragraphs_type.image_heading_block
+  module:
+    - text
+id: paragraph.image_heading_block.field_card_item_description
+field_name: field_card_item_description
+entity_type: paragraph
+bundle: image_heading_block
+label: 'Card Item Description'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats:
+    - basic_html
+    - full_html
+field_type: text_long

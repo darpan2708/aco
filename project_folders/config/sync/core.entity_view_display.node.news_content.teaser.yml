@@ -1,0 +1,48 @@
+uuid: 3a34bc10-4735-4819-b845-14903cecd5ac
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.news_content.field_author_name
+    - field.field.node.news_content.field_banner_img
+    - field.field.node.news_content.field_block_image
+    - field.field.node.news_content.field_body_reference
+    - field.field.node.news_content.field_cta_link
+    - field.field.node.news_content.field_cta_text
+    - field.field.node.news_content.field_description
+    - field.field.node.news_content.field_meta_tag
+    - field.field.node.news_content.field_news_category
+    - field.field.node.news_content.field_news_link
+    - field.field.node.news_content.field_published_date
+    - field.field.node.news_content.field_related_news
+    - field.field.node.news_content.field_related_tags
+    - field.field.node.news_content.field_sub_title
+    - node.type.news_content
+  module:
+    - user
+id: node.news_content.teaser
+targetEntityType: node
+bundle: news_content
+mode: teaser
+content:
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  field_author_name: true
+  field_banner_img: true
+  field_block_image: true
+  field_body_reference: true
+  field_cta_link: true
+  field_cta_text: true
+  field_description: true
+  field_meta_tag: true
+  field_news_category: true
+  field_news_link: true
+  field_published_date: true
+  field_related_news: true
+  field_related_tags: true
+  field_sub_title: true

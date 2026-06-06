@@ -1,0 +1,7 @@
+uuid: b4b001a4-cda5-483f-9cc7-d7f57249b1c4
+langcode: en
+status: false
+dependencies: {  }
+formId: node_courses_and_events_form
+captchaType: default
+label: node_courses_and_events_form

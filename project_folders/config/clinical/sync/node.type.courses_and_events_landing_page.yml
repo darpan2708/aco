@@ -1,0 +1,17 @@
+uuid: d22f29ca-82cf-43e6-a5cf-f91644146331
+langcode: en
+status: true
+dependencies:
+  module:
+    - menu_ui
+third_party_settings:
+  menu_ui:
+    available_menus: {  }
+    parent: ''
+name: 'Courses and Events Landing Page'
+type: courses_and_events_landing_page
+description: null
+help: null
+new_revision: true
+preview_mode: 1
+display_submitted: true

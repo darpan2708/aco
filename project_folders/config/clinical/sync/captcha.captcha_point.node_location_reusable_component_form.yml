@@ -1,0 +1,7 @@
+uuid: b23f1d1d-5db6-4cc5-832c-9322826e68e8
+langcode: en
+status: false
+dependencies: {  }
+formId: node_location_reusable_component_form
+captchaType: default
+label: node_location_reusable_component_form

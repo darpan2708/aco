@@ -1,0 +1,69 @@
+uuid: e356d69d-e2f9-4d9d-9fee-1d3f04d961c3
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.getting_here_block.field_accessibilty
+    - field.field.paragraph.getting_here_block.field_getting_here_description
+    - field.field.paragraph.getting_here_block.field_getting_here_link
+    - field.field.paragraph.getting_here_block.field_getting_here_title
+    - field.field.paragraph.getting_here_block.field_parking
+    - field.field.paragraph.getting_here_block.field_public_transport
+    - paragraphs.paragraphs_type.getting_here_block
+  module:
+    - link
+    - text
+id: paragraph.getting_here_block.default
+targetEntityType: paragraph
+bundle: getting_here_block
+mode: default
+content:
+  field_accessibilty:
+    type: text_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 4
+    region: content
+  field_getting_here_description:
+    type: text_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_getting_here_link:
+    type: link
+    label: above
+    settings:
+      trim_length: 80
+      url_only: false
+      url_plain: false
+      rel: ''
+      target: ''
+    third_party_settings: {  }
+    weight: 5
+    region: content
+  field_getting_here_title:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_parking:
+    type: text_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  field_public_transport:
+    type: text_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 2
+    region: content
+hidden: {  }

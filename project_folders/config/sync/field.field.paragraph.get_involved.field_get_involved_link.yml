@@ -1,0 +1,23 @@
+uuid: cd5a6ec9-20a9-4eb0-b550-96243fbb7c6a
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_get_involved_link
+    - paragraphs.paragraphs_type.get_involved
+  module:
+    - link
+id: paragraph.get_involved.field_get_involved_link
+field_name: field_get_involved_link
+entity_type: paragraph
+bundle: get_involved
+label: 'Get Involved Link'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  title: 1
+  link_type: 17
+field_type: link

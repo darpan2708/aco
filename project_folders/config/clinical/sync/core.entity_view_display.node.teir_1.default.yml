@@ -1,0 +1,100 @@
+uuid: 77e369f8-7587-42c5-8066-380d688140f1
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.teir_1.field_accordian_section
+    - field.field.node.teir_1.field_cta_blocks
+    - field.field.node.teir_1.field_image_block1
+    - field.field.node.teir_1.field_image_link_block
+    - field.field.node.teir_1.field_optional_card_section
+    - field.field.node.teir_1.field_paragraph_banner
+    - field.field.node.teir_1.field_patient_testimonials
+    - field.field.node.teir_1.field_slider_content
+    - node.type.teir_1
+  module:
+    - entity_reference_revisions
+    - user
+id: node.teir_1.default
+targetEntityType: node
+bundle: teir_1
+mode: default
+content:
+  field_accordian_section:
+    type: entity_reference_revisions_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 115
+    region: content
+  field_cta_blocks:
+    type: entity_reference_revisions_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 111
+    region: content
+  field_image_block1:
+    type: entity_reference_revisions_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 109
+    region: content
+  field_image_link_block:
+    type: entity_reference_revisions_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 110
+    region: content
+  field_optional_card_section:
+    type: entity_reference_revisions_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 114
+    region: content
+  field_paragraph_banner:
+    type: entity_reference_revisions_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 107
+    region: content
+  field_patient_testimonials:
+    type: entity_reference_revisions_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 108
+    region: content
+  field_slider_content:
+    type: entity_reference_revisions_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 116
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden: {  }

@@ -1,0 +1,10 @@
+uuid: 4d488cba-7da8-4f34-9794-aa11a1cd0ee4
+langcode: en
+status: true
+dependencies: {  }
+id: life_members
+label: 'Life Members'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

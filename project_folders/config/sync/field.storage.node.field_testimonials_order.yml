@@ -1,0 +1,20 @@
+uuid: 8432290d-8a08-4a47-802b-267fde0543b9
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+id: node.field_testimonials_order
+field_name: field_testimonials_order
+entity_type: node
+type: integer
+settings:
+  unsigned: false
+  size: normal
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

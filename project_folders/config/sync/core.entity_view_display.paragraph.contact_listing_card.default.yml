@@ -1,0 +1,67 @@
+uuid: f24f8e78-075d-465f-8259-0e9f02cfe805
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.contact_listing_card.field_contact
+    - field.field.paragraph.contact_listing_card.field_contact_email
+    - field.field.paragraph.contact_listing_card.field_contact_number
+    - field.field.paragraph.contact_listing_card.field_email
+    - field.field.paragraph.contact_listing_card.field_title
+    - paragraphs.paragraphs_type.contact_listing_card
+  module:
+    - link
+id: paragraph.contact_listing_card.default
+targetEntityType: paragraph
+bundle: contact_listing_card
+mode: default
+content:
+  field_contact:
+    type: link
+    label: above
+    settings:
+      trim_length: 80
+      url_only: false
+      url_plain: false
+      rel: ''
+      target: ''
+    third_party_settings: {  }
+    weight: 4
+    region: content
+  field_contact_email:
+    type: link
+    label: above
+    settings:
+      trim_length: 80
+      url_only: false
+      url_plain: false
+      rel: ''
+      target: ''
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  field_contact_number:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_email:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_title:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden: {  }

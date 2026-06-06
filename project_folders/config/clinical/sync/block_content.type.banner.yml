@@ -1,0 +1,8 @@
+uuid: 8fff13a4-4343-4385-80d4-79ee05b26500
+langcode: en
+status: true
+dependencies: {  }
+id: banner
+label: Banner
+revision: false
+description: null

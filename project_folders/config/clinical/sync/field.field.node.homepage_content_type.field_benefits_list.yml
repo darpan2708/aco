@@ -1,0 +1,49 @@
+uuid: aa8aa7cc-3ebb-42da-a2a7-26d4e343687a
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_benefits_list
+    - node.type.homepage_content_type
+    - paragraphs.paragraphs_type.list_paragraph_type
+  module:
+    - entity_reference_revisions
+id: node.homepage_content_type.field_benefits_list
+field_name: field_benefits_list
+entity_type: node
+bundle: homepage_content_type
+label: 'Logo List'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      list_paragraph_type: list_paragraph_type
+    negate: 0
+    target_bundles_drag_drop:
+      banner_paragraph_type:
+        weight: 8
+        enabled: false
+      card_paragraph:
+        weight: 9
+        enabled: false
+      contact_listing_card:
+        weight: 10
+        enabled: false
+      list_paragraph_type:
+        weight: 11
+        enabled: true
+      reviews_slider:
+        weight: 12
+        enabled: false
+      title_description:
+        weight: 13
+        enabled: false
+      title_links_block_paragraph:
+        weight: 14
+        enabled: false
+field_type: entity_reference_revisions

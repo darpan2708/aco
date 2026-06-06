@@ -1,0 +1,112 @@
+uuid: 13de2933-3f65-4cc2-968e-a2c5c266cd75
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.education_page.field_aco_programs
+    - field.field.node.education_page.field_banner
+    - field.field.node.education_page.field_cta_link
+    - field.field.node.education_page.field_education_paragraph
+    - field.field.node.education_page.field_get_involved
+    - field.field.node.education_page.field_hear_from_optometrists
+    - field.field.node.education_page.field_related_courses
+    - field.field.node.education_page.field_upcoming_events
+    - field.field.node.education_page.field_webform_section
+    - node.type.education_page
+  module:
+    - entity_reference_revisions
+    - link
+    - user
+id: node.education_page.default
+targetEntityType: node
+bundle: education_page
+mode: default
+content:
+  field_aco_programs:
+    type: entity_reference_revisions_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 103
+    region: content
+  field_banner:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 109
+    region: content
+  field_cta_link:
+    type: link
+    label: above
+    settings:
+      trim_length: 80
+      url_only: false
+      url_plain: false
+      rel: ''
+      target: ''
+    third_party_settings: {  }
+    weight: 7
+    region: content
+  field_education_paragraph:
+    type: entity_reference_revisions_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 108
+    region: content
+  field_get_involved:
+    type: entity_reference_revisions_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 106
+    region: content
+  field_hear_from_optometrists:
+    type: entity_reference_revisions_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 107
+    region: content
+  field_related_courses:
+    type: entity_reference_revisions_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 14
+    region: content
+  field_upcoming_events:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 104
+    region: content
+  field_webform_section:
+    type: entity_reference_revisions_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 110
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden: {  }

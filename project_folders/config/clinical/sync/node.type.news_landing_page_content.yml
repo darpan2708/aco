@@ -1,0 +1,18 @@
+uuid: f9a2ea9b-6262-48c6-bb42-5b4d91521efc
+langcode: en
+status: true
+dependencies:
+  module:
+    - menu_ui
+third_party_settings:
+  menu_ui:
+    available_menus:
+      - main
+    parent: 'main:'
+name: 'News Landing Page Content'
+type: news_landing_page_content
+description: null
+help: null
+new_revision: true
+preview_mode: 1
+display_submitted: true

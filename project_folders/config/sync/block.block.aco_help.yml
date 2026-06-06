@@ -1,0 +1,22 @@
+uuid: 55257196-5d95-4624-94c1-af31f3cd76b8
+langcode: en
+status: false
+dependencies:
+  module:
+    - help
+  theme:
+    - aco
+_core:
+  default_config_hash: VfPFqqxfkomud5CO8DUijw85QIl9GIxh_nIxLOYESxg
+id: aco_help
+theme: aco
+region: topheader
+weight: 0
+provider: null
+plugin: help_block
+settings:
+  id: help_block
+  label: Help
+  label_display: '0'
+  provider: help
+visibility: {  }

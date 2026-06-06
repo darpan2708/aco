@@ -1,0 +1,25 @@
+uuid: cc96b38c-e128-48f8-a12e-a6bf26f240ea
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.link_paragraph.field_link_reference
+    - paragraphs.paragraphs_type.link_paragraph
+  module:
+    - link
+id: paragraph.link_paragraph.default
+targetEntityType: paragraph
+bundle: link_paragraph
+mode: default
+content:
+  field_link_reference:
+    type: link_default
+    weight: 0
+    region: content
+    settings:
+      placeholder_url: ''
+      placeholder_title: ''
+    third_party_settings: {  }
+hidden:
+  created: true
+  status: true

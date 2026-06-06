@@ -1,0 +1,23 @@
+uuid: 5a96f255-caca-422a-8696-a67c8752a3e6
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.main_menu_block
+    - field.storage.block_content.field_menu
+id: block_content.main_menu_block.field_menu
+field_name: field_menu
+entity_type: block_content
+bundle: main_menu_block
+label: Menu
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:menu'
+  handler_settings:
+    target_bundles: null
+    auto_create: false
+field_type: entity_reference

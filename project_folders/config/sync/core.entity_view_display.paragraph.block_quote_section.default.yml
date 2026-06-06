@@ -1,0 +1,22 @@
+uuid: 49c3489e-b34d-44ff-bd2b-99beae19083c
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.block_quote_section.field_description
+    - paragraphs.paragraphs_type.block_quote_section
+  module:
+    - text
+id: paragraph.block_quote_section.default
+targetEntityType: paragraph
+bundle: block_quote_section
+mode: default
+content:
+  field_description:
+    type: text_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
+    region: content
+hidden: {  }

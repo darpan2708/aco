@@ -1,0 +1,10 @@
+uuid: e8ec98cc-ac4e-42c3-93c9-cc729f2598d4
+langcode: en
+status: true
+dependencies: {  }
+id: description_section
+label: 'Description Section'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

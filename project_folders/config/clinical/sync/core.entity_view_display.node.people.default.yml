@@ -1,0 +1,35 @@
+uuid: 36ca20e0-df66-4bfb-8b4a-9ce042cf46dd
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.people.field_block_image
+    - field.field.node.people.field_description
+    - field.field.node.people.field_designation
+    - field.field.node.people.field_educational_qualification
+    - field.field.node.people.field_organizational_roles
+    - field.field.node.people.field_organizational_roles_taxon
+    - field.field.node.people.field_pronouns
+    - field.field.node.people.field_title
+    - node.type.people
+  module:
+    - user
+id: node.people.default
+targetEntityType: node
+bundle: people
+mode: default
+content:
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  field_block_image: true
+  field_description: true
+  field_designation: true
+  field_educational_qualification: true
+  field_organizational_roles: true
+  field_organizational_roles_taxon: true
+  field_pronouns: true
+  field_title: true

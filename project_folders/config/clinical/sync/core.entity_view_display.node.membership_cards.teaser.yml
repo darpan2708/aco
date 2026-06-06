@@ -1,0 +1,26 @@
+uuid: cffd532c-c384-4daf-a2e5-91fb0ce86661
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.membership_cards.field_benefits_blocks
+    - field.field.node.membership_cards.field_description
+    - field.field.node.membership_cards.field_title
+    - node.type.membership_cards
+  module:
+    - user
+id: node.membership_cards.teaser
+targetEntityType: node
+bundle: membership_cards
+mode: teaser
+content:
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  field_benefits_blocks: true
+  field_description: true
+  field_title: true

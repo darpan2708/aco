@@ -1,0 +1,23 @@
+uuid: 917572f5-6b94-41f5-bc60-c8588a0c56fb
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_career_link
+    - node.type.careers
+  module:
+    - link
+id: node.careers.field_career_link
+field_name: field_career_link
+entity_type: node
+bundle: careers
+label: 'Career Link'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  title: 1
+  link_type: 17
+field_type: link

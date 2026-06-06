@@ -1,0 +1,18 @@
+uuid: 2afa68bb-1e88-4f7c-930a-1a987abd3524
+langcode: en
+status: true
+dependencies:
+  module:
+    - menu_ui
+third_party_settings:
+  menu_ui:
+    available_menus:
+      - main
+    parent: 'main:'
+name: 'Clinical Tier 1'
+type: clinical_tier_1
+description: null
+help: null
+new_revision: true
+preview_mode: 1
+display_submitted: true

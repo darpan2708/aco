@@ -1,0 +1,27 @@
+uuid: d74688ca-e007-43f3-adc3-30ad5150e2f5
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+    - options
+id: node.field_product_type
+field_name: field_product_type
+entity_type: node
+type: list_string
+settings:
+  allowed_values:
+    -
+      value: adults_s
+      label: "Adults's"
+    -
+      value: children_s
+      label: "Children's"
+  allowed_values_function: ''
+module: options
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

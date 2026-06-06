@@ -1,0 +1,17 @@
+uuid: 7562b087-ca83-44c4-81d6-b94db91d27cb
+langcode: en
+status: true
+dependencies:
+  module:
+    - menu_ui
+third_party_settings:
+  menu_ui:
+    available_menus: {  }
+    parent: ''
+name: 'Research Article'
+type: research_article
+description: null
+help: null
+new_revision: true
+preview_mode: 1
+display_submitted: true

@@ -1,0 +1,22 @@
+uuid: eba5d81f-790a-48cd-8e0c-9c1ff20fd377
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.research_landing
+id: node.research_landing.promote
+field_name: promote
+entity_type: node
+bundle: research_landing
+label: 'Promoted to front page'
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

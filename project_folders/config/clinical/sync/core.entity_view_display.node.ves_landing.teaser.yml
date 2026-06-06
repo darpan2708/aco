@@ -1,0 +1,30 @@
+uuid: a7aca7c0-eb02-453e-81d2-0d7751df6218
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.ves_landing.field_accordian_section
+    - field.field.node.ves_landing.field_intro_title_description
+    - field.field.node.ves_landing.field_paragraph_banner
+    - field.field.node.ves_landing.field_service_cards
+    - field.field.node.ves_landing.field_ves_service_cards
+    - node.type.ves_landing
+  module:
+    - user
+id: node.ves_landing.teaser
+targetEntityType: node
+bundle: ves_landing
+mode: teaser
+content:
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  field_accordian_section: true
+  field_intro_title_description: true
+  field_paragraph_banner: true
+  field_service_cards: true
+  field_ves_service_cards: true

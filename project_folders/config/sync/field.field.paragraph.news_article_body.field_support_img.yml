@@ -1,0 +1,38 @@
+uuid: 46319d9d-7575-423f-8a74-d519f6971439
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_support_img
+    - paragraphs.paragraphs_type.news_article_body
+  module:
+    - image
+id: paragraph.news_article_body.field_support_img
+field_name: field_support_img
+entity_type: paragraph
+bundle: news_article_body
+label: 'Support Img'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:file'
+  handler_settings: {  }
+  file_directory: '[date:custom:Y]-[date:custom:m]'
+  file_extensions: 'png gif jpg jpeg webp'
+  max_filesize: ''
+  max_resolution: ''
+  min_resolution: ''
+  alt_field: true
+  alt_field_required: true
+  title_field: false
+  title_field_required: false
+  default_image:
+    uuid: ''
+    alt: ''
+    title: ''
+    width: null
+    height: null
+field_type: image

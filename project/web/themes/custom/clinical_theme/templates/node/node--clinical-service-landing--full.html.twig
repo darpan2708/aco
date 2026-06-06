@@ -1,0 +1,212 @@
+<pre>
+	{{ dump(node) }}
+</pre>
+
+{% set image_link_blocks_data = [] %}
+{% set top_cta = null %}
+{% set bottom_cta = null %}
+
+
+{% for key, item in node.field_image_block %}
+    {% set image_link_entity = item.entity %}
+    {% set media_entity = image_link_entity.field_image.entity.field_media_image.entity %}
+
+
+    {% set image_link_blocks_data = image_link_blocks_data|merge([{
+        title: image_link_entity.field_title.value,
+        description: image_link_entity.field_description.value,
+        link_title: image_link_entity.field_link.title,
+        link_uri: image_link_entity.field_link.uri,
+        image_url: media_entity.uri.value
+    }]) %}
+{% endfor %}
+
+
+{% if node.field_about_us_cta|length > 0 %}
+    {% set top_cta = node.field_about_us_cta.0.entity %}
+    {% set bottom_cta = node.field_about_us_cta|last.entity %}
+
+    {% set top_cta = {
+        title: top_cta.field_cta_title.value,
+        link: top_cta.field_cta_link.uri,
+        link_title: top_cta.field_cta_link.title,
+        description: top_cta.field_cta_description.value
+    } %}
+
+    {% set bottom_cta = {
+        title: bottom_cta.field_cta_title.value,
+        link: bottom_cta.field_cta_link.uri,
+        link_title: bottom_cta.field_cta_link.title,
+        description: bottom_cta.field_cta_description.value
+    } %}
+{% endif %}
+
+
+<main class="services-page">
+	<section class="hero-block">
+		<div class="container flex-center-space-between">
+			<div class="fan-image"></div>
+			<div class="hero-text flex-column">
+				{% set banner = node.field_paragraph_banner.entity %}
+				{# <span class="pre-heading">Optional Pre heading</span> #}
+				<h1 class="heading64">{{banner.field_title.value}}</h1>
+				<span class="sub-heading">{{banner.field_sub_title.value}}</span>
+				<p>{{banner.field_description.value|raw}}</p>
+			</div>
+			<div class="image-wrap">
+				{% set banner_image_entity = banner.field_image.entity %}
+				{% set banner_media_entity = banner_image_entity.field_media_image.entity %}
+				<img src="{{file_url(banner_media_entity.uri.value)}}" alt="Hero Image">
+			</div>
+		</div>
+	</section>
+
+	{{ drupal_view('service_view', 'block_1') }}
+
+	{# <section class="feature-cards-block">
+		<div class="container flex-column">
+			<h4 class="heading32">Our Services</h4>
+			<div class="feature-cards-carousel service-cards-carousel swiper carousel nav-right">
+				<div class="swiper-wrapper">
+					<div class="feature-card-item swiper-slide flex-column">
+						<div class="image-wrap">
+							<img src="images/feature-card-thumb.png" alt="">
+						</div>
+						<div class="content-wrap flex-column-start">
+							<h6 class="heading24">Service</h6>
+							<p>Morem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vulputate libero et velit interdum, ac aliquet odio mattis. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos.</p>
+							<a href="#" class="btn btn-primary">view more</a>
+						</div>
+					</div>
+					<!-- feature-item -->
+					<div class="feature-card-item swiper-slide flex-column">
+						<div class="image-wrap">
+							<img src="images/feature-card-thumb.png" alt="">
+						</div>
+						<div class="content-wrap flex-column-start">
+							<h6 class="heading24">Service</h6>
+							<p>Morem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vulputate libero et velit interdum, ac aliquet odio mattis. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos.</p>
+							<a href="#" class="btn btn-primary">view more</a>
+						</div>
+					</div>
+					<!-- feature-item -->
+					<div class="feature-card-item swiper-slide flex-column">
+						<div class="image-wrap">
+							<img src="images/feature-card-thumb.png" alt="">
+						</div>
+						<div class="content-wrap flex-column-start">
+							<h6 class="heading24">Service</h6>
+							<p>Morem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vulputate libero et velit interdum, ac aliquet odio mattis. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos.</p>
+							<a href="#" class="btn btn-primary">view more</a>
+						</div>
+					</div>
+					<!-- feature-item -->
+					<div class="feature-card-item swiper-slide flex-column">
+						<div class="image-wrap">
+							<img src="images/feature-card-thumb.png" alt="">
+						</div>
+						<div class="content-wrap flex-column-start">
+							<h6 class="heading24">Service</h6>
+							<p>Morem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vulputate libero et velit interdum, ac aliquet odio mattis. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos.</p>
+							<a href="#" class="btn btn-primary">view more</a>
+						</div>
+					</div>
+					<!-- feature-item -->
+					<div class="feature-card-item swiper-slide flex-column">
+						<div class="image-wrap">
+							<img src="images/feature-card-thumb.png" alt="">
+						</div>
+						<div class="content-wrap flex-column-start">
+							<h6 class="heading24">Service</h6>
+							<p>Morem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vulputate libero et velit interdum, ac aliquet odio mattis. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos.</p>
+							<a href="#" class="btn btn-primary">view more</a>
+						</div>
+					</div>
+					<!-- feature-item -->
+				</div>
+				<div class="swiper-nav">
+				<div class="swiper-pagination"></div>
+					<div class="swiper-button-prev"></div>
+					<div class="swiper-button-next"></div>
+				</div>
+			</div>
+		</div>
+	</section> #}
+
+
+	<section class="cta-block bg-secondary">
+		<div class="container flex-column-center text-center">
+			<h3 class="heading32">{{top_cta.title}}</h3>
+			<p>{{top_cta.description|raw}}</p>
+			{% set top_cta_link = top_cta.link|split(':')[1] %}
+			<a href="{{top_cta_link}}" class="btn btn-primary">{{top_cta.link_title}}</a>
+		</div>
+	</section>
+
+ {% for section_block in image_link_blocks_data %}
+	<section class="image-text-block reverse">
+		<div class="container flex-center">
+		{% if loop.index == 2 %}
+			<div class="image-wrap">
+				<img src="{{file_url(section_block.image_url)}}" alt="general image">
+			</div>
+		{% endif %}
+			<div class="text-block-content flex-column-start">
+				<h4 class="heading42">{{section_block.title}}</h4>
+				<p>{{section_block.description|raw}}</p>
+				<a href="{{section_block.link_uri}}" class="btn btn-primary">{{section_block.link_title}}</a>
+			</div>
+			{% if loop.index == 1 or loop.index == 3 %}
+			<div class="image-wrap">
+				<img src="{{file_url(section_block.image_url)}}" alt="general image">
+			</div>
+			{% endif %}
+		</div>
+	</section>
+ {% endfor %}
+
+
+
+
+	<section class="cta-block bg-secondary">
+		<div class="container flex-column-center text-center">
+			<h3 class="heading32">{{bottom_cta.title}}</h3>
+			<p>{{bottom_cta.description|raw}}</p>
+			{% set bottom_cta_link = bottom_cta.link|split(':')[1] %}
+			<a href="{{bottom_cta_link}}" class="btn btn-primary">{{bottom_cta.link_title}}</a>
+		</div>
+	</section>
+
+
+	<section class="testimonials-slider-block">
+		<div class="container flex-column-start">
+			<div class="testimonials-carousel-horizontal swiper carousel nav-center">
+				<div class="swiper-wrapper">
+				{% for item in node.field_patient_testimonials %}
+				{% set testimonial_item = item.entity %}
+
+					<div class="testimonial-item swiper-slide text-center flex-center">
+						<div class="content-wrap flex-column-center">
+							<h4 class="heading32">{{testimonial_item.field_title.value}}</h4>
+							<p>{{testimonial_item.field_description.value|raw}}</p>
+							<div class="author flex-column-center flex-justify-center">
+								<h5>{{testimonial_item.field_card_title.value}}</h5>
+								<span>{{testimonial_item.field_cta_title.value}}</span>
+							</div>
+						</div>
+					</div>
+				{% endfor %}
+					<!-- testimonial-item -->
+
+				</div>
+
+				<div class="swiper-nav">
+				<div class="swiper-pagination"></div>
+					<div class="swiper-button-prev"></div>
+					<div class="swiper-button-next"></div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+</main>

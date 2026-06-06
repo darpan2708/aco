@@ -1,0 +1,26 @@
+uuid: 53cceb9f-bfb8-4db8-8868-331070de5fa5
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_feature_card_item_descript
+    - filter.format.basic_html
+    - filter.format.full_html
+    - paragraphs.paragraphs_type.feature_card_items
+  module:
+    - text
+id: paragraph.feature_card_items.field_feature_card_item_descript
+field_name: field_feature_card_item_descript
+entity_type: paragraph
+bundle: feature_card_items
+label: 'Feature card item description'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats:
+    - basic_html
+    - full_html
+field_type: text_long

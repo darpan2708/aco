@@ -1,0 +1,216 @@
+@use "../vars" as *;
+
+header {
+    position: relative;
+    z-index: 3;
+
+    .container {
+        // padding: 17px 0 16px;
+        gap: 60px;
+    }
+
+    .nav-container {
+        // padding-right: 72px;
+        flex: 1;
+    }
+
+
+    .header-bottom {
+        padding: 12px 15px 12px 52px;
+        ul {
+            list-style: none;
+            gap: 0 32px;
+            padding: 0;
+            margin: 0;
+
+            li {
+                a {
+                    color: $color-text;
+                    font-family: $font-heading;
+                    font-size: 20px;
+                    font-weight: 300;
+                    line-height: 160%;
+                    // cursor: pointer;
+                    // letter-spacing: -0.5px;
+
+                    &:hover, &.active {
+                        color: $color-accent-primary;
+                    }
+                }
+            }
+        }
+
+        .sub-menu {
+            ul {
+                li {
+                    a {
+                        font-family: $font-basic;
+                        font-size: 14px;
+                        line-height: normal;
+                    }
+                }
+            }
+        }
+    }
+
+    .header-top {
+        > h3 {
+            display: none;
+            font-size: 24px;
+            font-style: normal;
+            font-weight: 300;
+            line-height: 120%;
+            margin-bottom: 16px;
+        }
+    }
+    
+    .top-nav {
+        background-color: $color-background-secondary;
+        padding: 4px 120px 4px 60px;
+        gap: 24px;
+        // margin-right: -108px;
+        margin-right: min(calc(((1440px - 100vw) / 2) - 107px), -108px);
+        padding-right: max((calc((100vw - 1224px)/2) + 12px), 120px);
+
+        a {
+            font-family: $font-heading;
+            color: $color-text;
+            font-size: 17px;
+            font-weight: 300;
+            line-height: normal;
+        }
+    }
+
+    .login-btn {
+        color: $color-text;
+        font-family: $font-heading;
+        font-size: 20px;
+        font-weight: 300;
+        line-height: 160%;
+    }
+
+    .search {
+        padding: 0 48px;
+        .search-icon {
+            display: block;
+            width: 29px;
+            height: 29px;
+            background: url(../images/icon-search.svg) no-repeat center /29px;
+        }
+    }
+
+    
+}
+
+.geo-location {
+    position: absolute;
+        right: 10px;
+        top: 7px;
+        width: 16px;
+        height: 16px;
+        padding: 0;
+        background: url(../images/icon-geolocation.svg) no-repeat center /16px;
+}
+
+.sub-menu {
+    display: none;
+    position: absolute;
+    width: 300px;
+    background-color: $color-white;
+    box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
+
+    ul {
+        li {
+            padding: 10px 11px;
+        }
+    }
+}
+
+.logo {
+    position: relative;
+    gap: 10px;
+
+    .logo-wrapper {
+        transition: all 0.3s ease-in-out;
+        transform-origin: left;
+    }
+
+    // &:hover {
+    //     .logo-wrapper {
+    //         transform: scale(0.88);
+    //     }
+        
+    // }
+}
+
+.logo-wrapper {
+    gap: 10px;
+}
+
+.site-toggle {
+    width: 12px;
+    height: 12px;
+    background: url(../images/icon-arrow-short-down.svg) no-repeat center /contain;
+    text-indent: 99999999px;
+    transition: all 0.3s linear;
+
+    &.active {
+        transform: rotate(-180deg);
+    }
+}
+
+.site-list {
+    display: none;
+    position: absolute;
+    top: 100%;
+    width: calc(100vw - 40px);
+    max-width: 650px;
+    background-color: $color-white;
+    box-shadow: 0px 4px 4px 0px rgba(0,0,0,.25);
+
+    &.help-block {
+        .help-card {
+            padding: 20px 30px 20px 40px;
+            border-top: 1px solid $color-accent-tertiary;
+            gap: 24px;
+            transition: all 0.3s ease-in-out;
+            
+            &.help-card-left {
+                background-color: unset;
+                border-right: 0;
+                padding-left: 40px;
+    
+                &:hover {
+                    background-color: $color-background-primary;
+                }
+            }
+    
+            &.help-card-right {
+                padding-right: 30px;
+            }
+            
+    
+            img {
+                min-width: 87px;
+                width: 15%;
+                max-width: unset !important;
+            }
+    
+            .flex-column-center {
+                gap: 20px;
+                flex: 1;
+            }
+        }
+    }
+
+    h4 {
+        font-weight: 300;
+        padding: 10px 30px;
+    }
+}
+
+.login-wrap {
+    .sub-menu {
+        right: 0;
+    }
+}

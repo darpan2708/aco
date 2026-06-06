@@ -1,0 +1,19 @@
+uuid: 6ef48482-1547-41b5-bc21-22b1ea7fd479
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_contact_value
+    - paragraphs.paragraphs_type.contact_options
+id: paragraph.contact_options.field_contact_value
+field_name: field_contact_value
+entity_type: paragraph
+bundle: contact_options
+label: 'Contact Value'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

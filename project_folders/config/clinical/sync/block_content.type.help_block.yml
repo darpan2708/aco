@@ -1,0 +1,8 @@
+uuid: 4c9a9494-fbae-4ca7-9797-a420dcea6cb5
+langcode: en
+status: true
+dependencies: {  }
+id: help_block
+label: 'Help Block'
+revision: false
+description: null

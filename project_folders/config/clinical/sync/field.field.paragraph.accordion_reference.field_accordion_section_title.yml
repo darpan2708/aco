@@ -1,0 +1,19 @@
+uuid: 05994f36-9c8d-4ce8-988d-f696ed7095d7
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_accordion_section_title
+    - paragraphs.paragraphs_type.accordion_reference
+id: paragraph.accordion_reference.field_accordion_section_title
+field_name: field_accordion_section_title
+entity_type: paragraph
+bundle: accordion_reference
+label: Title
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

@@ -1,0 +1,19 @@
+uuid: 43abcb97-c39e-4c20-8977-5745b0ce6d35
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_latitude
+    - paragraphs.paragraphs_type.location
+id: paragraph.location.field_latitude
+field_name: field_latitude
+entity_type: paragraph
+bundle: location
+label: Latitude
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

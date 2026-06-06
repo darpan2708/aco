@@ -1,0 +1,7 @@
+uuid: d3beba4f-5fed-4d86-8827-296706b8c7d4
+langcode: en
+status: false
+dependencies: {  }
+formId: node_image_block_form
+captchaType: default
+label: node_image_block_form

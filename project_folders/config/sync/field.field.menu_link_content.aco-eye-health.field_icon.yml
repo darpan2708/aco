@@ -1,0 +1,29 @@
+uuid: 47e2d057-8263-470e-9b87-e4fc04595c5c
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.menu_link_content.field_icon
+    - media.type.image
+    - system.menu.aco-eye-health
+id: menu_link_content.aco-eye-health.field_icon
+field_name: field_icon
+entity_type: menu_link_content
+bundle: aco-eye-health
+label: Icon
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:media'
+  handler_settings:
+    target_bundles:
+      image: image
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

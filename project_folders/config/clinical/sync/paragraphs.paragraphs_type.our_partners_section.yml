@@ -1,0 +1,10 @@
+uuid: 5011bcf8-c02d-407d-8b89-f6c642e6cb8a
+langcode: en
+status: true
+dependencies: {  }
+id: our_partners_section
+label: 'Our Partners Section'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

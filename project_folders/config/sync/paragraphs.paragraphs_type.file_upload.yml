@@ -1,0 +1,10 @@
+uuid: 8a8ce631-cff5-4d3a-8070-da59308963c5
+langcode: en
+status: true
+dependencies: {  }
+id: file_upload
+label: 'File Upload'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

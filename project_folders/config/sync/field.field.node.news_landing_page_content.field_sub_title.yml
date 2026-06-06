@@ -1,0 +1,19 @@
+uuid: 4828eb68-4c80-4ded-9272-2b1b1bb98222
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_sub_title
+    - node.type.news_landing_page_content
+id: node.news_landing_page_content.field_sub_title
+field_name: field_sub_title
+entity_type: node
+bundle: news_landing_page_content
+label: 'Featured Section Title'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

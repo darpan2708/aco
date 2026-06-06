@@ -1,0 +1,24 @@
+uuid: 007a7594-998c-47ae-980a-2e0bca70700e
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.research_participation
+    - field.storage.block_content.field_participate_cta_title
+    - filter.format.plain_text
+  module:
+    - text
+id: block_content.research_participation.field_participate_cta_title
+field_name: field_participate_cta_title
+entity_type: block_content
+bundle: research_participation
+label: 'Participate CTA Title'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats:
+    - plain_text
+field_type: text_long

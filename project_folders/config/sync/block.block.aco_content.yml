@@ -1,0 +1,22 @@
+uuid: eb189d6f-7af9-4f03-b589-5dec33644d1c
+langcode: en
+status: false
+dependencies:
+  module:
+    - system
+  theme:
+    - aco
+_core:
+  default_config_hash: erQSEZF2XUjNmgTl0uNRBzmg18ZGXwUcw2FhApoeuHk
+id: aco_content
+theme: aco
+region: content
+weight: 0
+provider: null
+plugin: system_main_block
+settings:
+  id: system_main_block
+  label: 'Main page content'
+  label_display: '0'
+  provider: system
+visibility: {  }

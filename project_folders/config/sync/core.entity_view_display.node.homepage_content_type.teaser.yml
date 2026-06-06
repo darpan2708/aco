@@ -1,0 +1,42 @@
+uuid: 300669c4-f6e2-43fc-9636-436591f34be9
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.homepage_content_type.field_banner_frame_color
+    - field.field.node.homepage_content_type.field_benefits_blocks
+    - field.field.node.homepage_content_type.field_image_block
+    - field.field.node.homepage_content_type.field_membership_content
+    - field.field.node.homepage_content_type.field_meta_tag
+    - field.field.node.homepage_content_type.field_paragraph_banner
+    - field.field.node.homepage_content_type.field_quick_links
+    - field.field.node.homepage_content_type.field_related_courses
+    - field.field.node.homepage_content_type.field_sites_block
+    - field.field.node.homepage_content_type.field_slider_section
+    - field.field.node.homepage_content_type.field_video_section
+    - node.type.homepage_content_type
+  module:
+    - user
+id: node.homepage_content_type.teaser
+targetEntityType: node
+bundle: homepage_content_type
+mode: teaser
+content:
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  field_banner_frame_color: true
+  field_benefits_blocks: true
+  field_image_block: true
+  field_membership_content: true
+  field_meta_tag: true
+  field_paragraph_banner: true
+  field_quick_links: true
+  field_related_courses: true
+  field_sites_block: true
+  field_slider_section: true
+  field_video_section: true

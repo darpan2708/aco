@@ -1,0 +1,243 @@
+uuid: 9a3ec33b-b8bb-429d-a9fe-2a72abbc93a9
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_tier_1_blocks
+    - node.type.clinical_tier_1
+    - paragraphs.paragraphs_type.accordion_section
+    - paragraphs.paragraphs_type.banner_paragraph_type
+    - paragraphs.paragraphs_type.card_paragraph
+    - paragraphs.paragraphs_type.card_section
+    - paragraphs.paragraphs_type.card_slider
+    - paragraphs.paragraphs_type.clinical_news_section
+    - paragraphs.paragraphs_type.clinical_testimonial_slider
+    - paragraphs.paragraphs_type.content_block_pargraph
+    - paragraphs.paragraphs_type.cta_section
+    - paragraphs.paragraphs_type.feature_card_section
+    - paragraphs.paragraphs_type.file_upload
+    - paragraphs.paragraphs_type.image_block
+    - paragraphs.paragraphs_type.locations
+    - paragraphs.paragraphs_type.our_partners_section
+    - paragraphs.paragraphs_type.our_people_section
+    - paragraphs.paragraphs_type.pdf
+    - paragraphs.paragraphs_type.quick_links
+    - paragraphs.paragraphs_type.reports_and_policies
+    - paragraphs.paragraphs_type.view_paragraph
+    - paragraphs.paragraphs_type.webform_paragraph
+  module:
+    - entity_reference_revisions
+id: node.clinical_tier_1.field_tier_1_blocks
+field_name: field_tier_1_blocks
+entity_type: node
+bundle: clinical_tier_1
+label: 'Tier 1 Blocks'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      accordion_section: accordion_section
+      banner_paragraph_type: banner_paragraph_type
+      card_paragraph: card_paragraph
+      card_section: card_section
+      card_slider: card_slider
+      clinical_testimonial_slider: clinical_testimonial_slider
+      cta_section: cta_section
+      content_block_pargraph: content_block_pargraph
+      image_block: image_block
+      file_upload: file_upload
+      pdf: pdf
+      quick_links: quick_links
+      reports_and_policies: reports_and_policies
+      view_paragraph: view_paragraph
+      feature_card_section: feature_card_section
+      clinical_news_section: clinical_news_section
+      our_partners_section: our_partners_section
+      webform_paragraph: webform_paragraph
+      locations: locations
+      our_people_section: our_people_section
+    negate: 0
+    target_bundles_drag_drop:
+      accordion:
+        weight: 34
+        enabled: false
+      accordion_reference:
+        weight: 46
+        enabled: false
+      accordion_section:
+        weight: 35
+        enabled: true
+      aco_fellows:
+        weight: 36
+        enabled: false
+      aco_programs:
+        weight: 37
+        enabled: false
+      award_recipients:
+        weight: 38
+        enabled: false
+      banner_paragraph_type:
+        weight: 39
+        enabled: true
+      block_quote_section:
+        weight: 52
+        enabled: false
+      card_items:
+        weight: 40
+        enabled: false
+      card_paragraph:
+        weight: 41
+        enabled: true
+      card_section:
+        weight: 42
+        enabled: true
+      card_slider:
+        weight: 44
+        enabled: true
+      clinical_news_section:
+        weight: 72
+        enabled: true
+      clinical_testimonial_slider:
+        weight: 44
+        enabled: true
+      clinical_testimonials:
+        weight: 43
+        enabled: false
+      contact_card:
+        weight: 66
+        enabled: false
+      contact_card_section:
+        weight: 67
+        enabled: false
+      contact_listing_card:
+        weight: 45
+        enabled: false
+      contact_opening_hours:
+        weight: 75
+        enabled: false
+      contact_options:
+        weight: 76
+        enabled: false
+      content_block_pargraph:
+        weight: 49
+        enabled: true
+      cta_section:
+        weight: 46
+        enabled: true
+      description_section:
+        weight: 62
+        enabled: false
+      feature_card_items:
+        weight: 72
+        enabled: false
+      feature_card_section:
+        weight: 66
+        enabled: true
+      file_upload:
+        weight: 52
+        enabled: true
+      get_involved:
+        weight: 47
+        enabled: false
+      getting_here_block:
+        weight: 83
+        enabled: false
+      hear_from_optometrists:
+        weight: 48
+        enabled: false
+      icon_list:
+        weight: 49
+        enabled: false
+      image_block:
+        weight: 50
+        enabled: true
+      image_section:
+        weight: 68
+        enabled: false
+      life_members:
+        weight: 51
+        enabled: false
+      list_paragraph_type:
+        weight: 52
+        enabled: false
+      location:
+        weight: 75
+        enabled: false
+      location_information:
+        weight: 92
+        enabled: false
+      locations:
+        weight: 93
+        enabled: true
+      members_name:
+        weight: 53
+        enabled: false
+      news_article_body:
+        weight: 54
+        enabled: false
+      nvri_history:
+        weight: 55
+        enabled: false
+      our_partners_section:
+        weight: 86
+        enabled: true
+      our_people_section:
+        weight: 97
+        enabled: true
+      our_people_section_items:
+        weight: 98
+        enabled: false
+      paragraph_section:
+        weight: 56
+        enabled: false
+      patient_stories:
+        weight: 57
+        enabled: false
+      pdf:
+        weight: 58
+        enabled: true
+      quick_links:
+        weight: 59
+        enabled: true
+      reports_and_policies:
+        weight: 60
+        enabled: true
+      researcher_section:
+        weight: 79
+        enabled: false
+      reviews_slider:
+        weight: 61
+        enabled: false
+      sign_up_section:
+        weight: 62
+        enabled: false
+      supported_by_section:
+        weight: 82
+        enabled: false
+      title_description:
+        weight: 63
+        enabled: false
+      title_links_block_paragraph:
+        weight: 64
+        enabled: false
+      video_section:
+        weight: 85
+        enabled: false
+      view_paragraph:
+        weight: 65
+        enabled: true
+      webform_paragraph:
+        weight: 87
+        enabled: true
+      webform_section:
+        weight: 66
+        enabled: false
+      yearly_award:
+        weight: 94
+        enabled: false
+field_type: entity_reference_revisions

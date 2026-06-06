@@ -1,0 +1,8 @@
+uuid: 35a1b354-a4ac-4700-8edb-3160a246ebd6
+langcode: en
+status: true
+dependencies: {  }
+id: education_banner
+label: 'Education Banner'
+revision: false
+description: null

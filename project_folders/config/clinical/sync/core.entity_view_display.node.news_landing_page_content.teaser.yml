@@ -1,0 +1,22 @@
+uuid: ca2eec17-b6ca-4115-b76a-6af0a9db1a57
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.news_landing_page_content.field_benefits_blocks
+    - node.type.news_landing_page_content
+  module:
+    - user
+id: node.news_landing_page_content.teaser
+targetEntityType: node
+bundle: news_landing_page_content
+mode: teaser
+content:
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  field_benefits_blocks: true

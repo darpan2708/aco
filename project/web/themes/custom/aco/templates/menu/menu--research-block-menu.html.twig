@@ -1,0 +1,33 @@
+<div class="cta-block ac-primary dual-cta-block">
+	<div class="container flex-column-center text-center">
+		{% for item in items %}
+			{% set menu = item.entity %}
+			<h3 class="heading40">{{menu.field_menu_name.value}}</h3>
+			{# {% set menu_link = menu.link.uri|split(':')[1] %} #}
+
+			{% set form_references = menu.field_embedded_form_reference %}
+					{% for item in form_references %}
+						{% set form_entity = item.entity %}
+						{% if form_entity %}
+							<div class="flex-column-center text-center cta-block dialog-cta-block">
+								<a href="" data-id="{{form_entity.field_form_data_id.value}}" class="btn btn-primary">{{form_entity.field_form_link_text.value}}</a>
+							</div>
+
+
+							<section class="dialog" id="dialog" data-id="{{form_entity.field_form_data_id.value}}">
+								<div class="container">
+									<a href="" class="close-btn">close</a>
+
+									{{form_entity.field_form_code.value|raw}}
+
+								</div>
+							</section>
+
+						{% endif %}
+					{% endfor %}
+
+			{# <a href="{{menu.link.0.url}}" class="btn btn-primary">{{menu.title.value}}</a> #}
+		{% endfor %}
+
+	</div>
+</div>

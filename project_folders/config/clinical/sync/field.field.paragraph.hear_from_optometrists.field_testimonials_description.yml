@@ -1,0 +1,26 @@
+uuid: dc8334c9-9487-4dba-92ae-88178e258d2d
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_testimonials_description
+    - filter.format.basic_html
+    - filter.format.full_html
+    - paragraphs.paragraphs_type.hear_from_optometrists
+  module:
+    - text
+id: paragraph.hear_from_optometrists.field_testimonials_description
+field_name: field_testimonials_description
+entity_type: paragraph
+bundle: hear_from_optometrists
+label: 'Testimonials Description'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats:
+    - basic_html
+    - full_html
+field_type: text_long

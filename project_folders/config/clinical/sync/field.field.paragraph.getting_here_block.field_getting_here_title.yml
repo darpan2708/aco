@@ -1,0 +1,19 @@
+uuid: 6b2396c8-094e-4846-8e2c-403b650a6c10
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_getting_here_title
+    - paragraphs.paragraphs_type.getting_here_block
+id: paragraph.getting_here_block.field_getting_here_title
+field_name: field_getting_here_title
+entity_type: paragraph
+bundle: getting_here_block
+label: 'Getting here Title'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

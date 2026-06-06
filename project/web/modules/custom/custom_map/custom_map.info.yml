@@ -1,0 +1,8 @@
+name: 'Custom Map'
+type: module
+description: 'A custom module to display Google Maps with dynamic latitude and longitude.'
+core_version_requirement: ^8 || ^9 || ^10
+package: Custom
+dependencies:
+  - drupal:field
+  - drupal:system

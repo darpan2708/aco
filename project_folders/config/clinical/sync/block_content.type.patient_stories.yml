@@ -1,0 +1,8 @@
+uuid: b9ad4534-ee4c-4fee-b2b2-ef557f5e7af8
+langcode: en
+status: true
+dependencies: {  }
+id: patient_stories
+label: 'Patient Stories'
+revision: false
+description: null

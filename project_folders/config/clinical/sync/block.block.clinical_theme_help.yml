@@ -1,0 +1,22 @@
+uuid: df9332ad-1f10-4779-911e-9954ab927c81
+langcode: en
+status: false
+dependencies:
+  module:
+    - help
+  theme:
+    - clinical_theme
+_core:
+  default_config_hash: VfPFqqxfkomud5CO8DUijw85QIl9GIxh_nIxLOYESxg
+id: clinical_theme_help
+theme: clinical_theme
+region: header
+weight: 0
+provider: null
+plugin: help_block
+settings:
+  id: help_block
+  label: Help
+  label_display: '0'
+  provider: help
+visibility: {  }

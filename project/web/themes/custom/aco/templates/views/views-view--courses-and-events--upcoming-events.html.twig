@@ -1,0 +1,57 @@
+<section class="events-block">
+	<div class="container flex-column-start">
+		<h2 class="heading64">Upcoming Programs & Events</h2>
+		<div class="events-carousel swiper carousel nav-center">
+			<div class="swiper-wrapper">
+
+				{% set rows = rows[0][ "#rows" ]   %}
+				{% for row in rows %}
+					{% set related_news = row[ "#row" ]._entity %}
+					<a href="{{ path('entity.node.canonical', {'node': related_news.id()}) }}" class="event-item swiper-slide flex-column">
+
+						{% if related_news.field_banner_img|length %}
+							{% set banner_img = related_news.field_banner_img[0] %}
+							{% if banner_img %}
+								<div class="image-wrap">
+
+									<img src="{{ file_url(banner_img.entity.uri.value) }}" alt="{{ banner_img.alt }}">
+								</div>
+							{% endif %}
+						{% endif %}
+						<div class="content-wrap flex-column-start">
+							<div class="tags-wrap flex flex-wrap">
+								{% set news_category = related_news.field_course_type.entity %}
+								<span class="tag event-type">{{news_category.name.value}}</span>
+								{% set delivery_method = related_news.field_delivery_method.entity %}
+								<span class="tag publish-type">{{delivery_method.name.value}}</span>
+							</div>
+							<h4 class="heading25">{{related_news.title.value}}</h4>
+							<div class="event-info flex-column">
+								{% if related_news.field_published_date.value %}
+
+									<p>Date:
+										<span>{{related_news.field_published_date.value|date('F, Y')}}</span>
+									</p>
+								{% endif %}
+
+								{% if related_news.field_location.value %}
+									<p>Location:
+										<span>{{related_news.field_location.value}}</span>
+									</p>
+								{% endif %}
+
+							</div>
+							<span class="more-link">Learn more</span>
+						</div>
+					</a>
+					<!-- event-item -->
+				{% endfor %}
+			</div>
+			<div class="swiper-pagination"></div>
+			<div class="swiper-nav">
+				<div class="swiper-button-prev"></div>
+				<div class="swiper-button-next"></div>
+			</div>
+		</div>
+	</div>
+</section>

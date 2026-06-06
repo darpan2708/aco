@@ -1,0 +1,21 @@
+uuid: 754a110a-3203-4f09-822f-3fe3defe5761
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_meta_tag
+    - node.type.courses_and_events_landing_page
+  module:
+    - metatag
+id: node.courses_and_events_landing_page.field_meta_tag
+field_name: field_meta_tag
+entity_type: node
+bundle: courses_and_events_landing_page
+label: 'Meta Tag'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: metatag

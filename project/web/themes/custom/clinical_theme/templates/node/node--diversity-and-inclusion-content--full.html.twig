@@ -1,0 +1,86 @@
+
+
+
+<main class="diversity-page">
+
+
+	<section class="hero-block">
+		<div class="container flex-center-space-between">
+			<div class="fan-image"></div>
+			<div class="hero-text flex-column">
+				{% set banner = node.field_paragraph_banner.entity %}
+				{# <span class="pre-heading">Optional Pre heading</span> #}
+				<h1 class="heading64">{{banner.field_title.value}}</h1>
+				<span class="sub-heading">{{banner.field_sub_title.value}}</span>
+				<p>{{banner.field_description.value|raw}}</p>
+			</div>
+			<div class="image-wrap">
+				{% set banner_image_entity = banner.field_image.entity %}
+				{% set banner_media_entity = banner_image_entity.field_media_image.entity %}
+				<img src="{{file_url(banner_media_entity.uri.value)}}" alt="Hero Image">
+			</div>
+		</div>
+	</section>
+	<section class="type-block quick-links-block bg-secondary full-width ">
+		<div class="container flex-column">
+			<h3 class="heading40 text-center">Quick Links</h3>
+			<div class="type-group flex-justify-center flex-wrap ">
+				{% for blocks in node.field_image_blocks %}
+					{% set page_blocks = blocks.entity %}
+					{% set block_id = page_blocks.field_title.value|striptags|lower|replace({' ': '-', '&': 'and'}) %}
+					<a href="#{{ block_id }}" class="type-item">
+						{{page_blocks.field_title.value}}</a>
+				{% endfor %}
+			</div>
+		</div>
+	</section>
+
+
+	{% for blocks in node.field_image_blocks %}
+		{% set page_blocks = blocks.entity %}
+		{% set block_id = page_blocks.field_title.value|striptags|lower|replace({' ': '-', '&': 'and'}) %}
+		<section id="{{ block_id }}" class="image-text-block {% if loop.index == 2 %}reverse {% endif %} ">
+			<div  class="container {% if loop.index is even %}flex-center{% else %}flex-center-end{% endif %}">
+				{% set image = page_blocks.field_image.entity %}
+				{% set media = image.field_media_image.entity %}
+				{% if loop.index is even %}
+
+					<div class="image-wrap">
+						<img src="{{file_url(media.uri.value)}}" alt="membership image">
+					</div>
+				{% endif %}
+				<div class="text-block-content flex-column-start">
+					<h4 class="heading42">{{page_blocks.field_title.value}}</h4>
+					{{page_blocks.field_description.value|raw}}
+				</div>
+				{% set image = page_blocks.field_image.entity %}
+				{% set media = image.field_media_image.entity %}
+				{% if loop.index is odd %}
+
+					<div class="image-wrap">
+						<img src="{{file_url(media.uri.value)}}" alt="membership image">
+					</div>
+				{% endif %}
+			</div>
+		</section>
+		{% if faq_by_category[page_blocks.field_title.value] is defined %}
+			{% set faqs = faq_by_category[page_blocks.field_title.value] %}
+			<section class="accordion-block accordion-module flex-column">
+				<div class="container flex-column flex-column ">
+					<h3>FAQs</h3>
+					<div class="accordions-wrap">
+						{% for faq in faqs %}
+
+							<div class="accordion-item">
+								<label class="acc-title">{{faq.question}}</label>
+								<div class="acc-content">{{faq.answer|raw}}</div>
+							</div>
+
+						{% endfor %}
+					</div>
+
+				</div>
+			</section>
+		{% endif %}
+	{% endfor %}
+</main>

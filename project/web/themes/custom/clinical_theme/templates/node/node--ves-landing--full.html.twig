@@ -1,0 +1,99 @@
+<pre>
+    {{ dump(node) }}
+</pre>
+
+<main class="ves-page">
+
+	<section class="hero-block">
+		<div class="container flex-center-space-between">
+			<div class="fan-image"></div>
+			<div class="hero-text flex-column">
+				{% set banner = node.field_paragraph_banner.entity %}
+				{# <span class="pre-heading">Optional Pre heading</span> #}
+				<h1 class="heading64">{{banner.field_title.value}}</h1>
+				<span class="sub-heading">{{banner.field_sub_title.value}}</span>
+				<p>{{banner.field_description.value|raw}}</p>
+			</div>
+			<div class="image-wrap">
+				{% set banner_image_entity = banner.field_image.entity %}
+				{% set banner_media_entity = banner_image_entity.field_media_image.entity %}
+				<img src="{{file_url(banner_media_entity.uri.value)}}" alt="Hero Image">
+			</div>
+		</div>
+	</section>
+
+     <section class="about-locations-block">
+        <div class="container flex-column">
+        {% set service_title_description = node.field_intro_title_description.entity %}
+            <h2 class="text-center">{{service_title_description.field_title.value}}</h2>
+            <p class="text-center">{{service_title_description.field_description.value|raw}}</p>
+            <div class="about-locations-wrap flex flex-wrap">
+
+    
+            {% for service_item_entity in node.field_service_cards %}
+            {% set service_item = service_item_entity.entity %}
+                <a href="{{service_item.field_cta_link.uri}}" class="about-location-item flex-column-start">
+                    <h4>{{service_item.field_cta_title.value}}</h4>
+                    <p>{{service_item.field_cta_description.value|raw}}</p>
+                    <span class="more-link">{{service_item.field_cta_link.title}}</span>
+                </a>
+            {% endfor %}
+            </div>
+        </div>
+      </section>
+
+
+      <section class="accordion-block accordion-module flex-column">
+         <div class="container flex-column">
+         {% set accordian1_entity = node.field_accordian_section|first %}
+            {% set accordian1 = accordian1_entity.entity %}
+ 
+            <h3>{{accordian1.field_title.value}}</h3>
+ 
+            <div class="accordions-wrap flex-column">
+            {% for accordian_content_item_entity1 in accordian1.field_accordian_content %}
+            {% set accordian_item1 = accordian_content_item_entity1.entity %}
+               <div class="accordion-item">
+                  <label class="acc-title">{{accordian_item1.field_title.value}}</label>
+                  <div class="acc-content">{{accordian_item1.field_descripton.value}}</div>
+               </div><!-- Accordion Item -->
+            {% endfor %}
+            </div><!-- Accordion Wrap -->
+         </div>
+      </section>
+
+      <section class="image-text-block">
+        <div class="container flex-center-end">
+           <div class="text-block-content flex-column-start">
+           {% set image_block = node.field_ves_service_cards.entity %}
+              <h3>{{image_block.field_title.value}}</h3>
+              <p>{{image_block.field_description.value|raw}}</p>
+           </div>
+           <div class="image-wrap">
+           				{% set image = image_block.field_image.entity %}
+				{% set media = image.field_media_image.entity %}
+              <img src="{{file_url(media.uri.value)}}" alt="general image">
+           </div>
+        </div>
+     </section>
+
+      <section class="accordion-block accordion-module flex-column">
+         <div class="container flex-column">
+         {% set accordian1_entity = node.field_accordian_section|last %}
+            {% set accordian2 = accordian1_entity.entity %}
+     
+            <h3>{{accordian2.field_title.value}}</h3>
+ 
+            <div class="accordions-wrap flex-column">
+            {% for accordian_content_item_entity2 in accordian2.field_accordian_content %}
+            {% set accordian_item2 = accordian_content_item_entity2.entity %}
+               <div class="accordion-item">
+                  <label class="acc-title">{{accordian_item2.field_title.value}}</label>
+                  <div class="acc-content">{{accordian_item2.field_descripton.value}}</div>
+               </div><!-- Accordion Item -->
+            {% endfor %}
+            </div><!-- Accordion Wrap -->
+         </div>
+      </section>
+     
+   </main>

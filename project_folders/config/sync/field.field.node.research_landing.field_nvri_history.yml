@@ -1,0 +1,100 @@
+uuid: 8464ed3c-185d-4501-80a8-d1a5e3aad292
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_nvri_history
+    - node.type.research_landing
+    - paragraphs.paragraphs_type.nvri_history
+  module:
+    - entity_reference_revisions
+id: node.research_landing.field_nvri_history
+field_name: field_nvri_history
+entity_type: node
+bundle: research_landing
+label: 'NVRI History'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      nvri_history: nvri_history
+    negate: 0
+    target_bundles_drag_drop:
+      accordion:
+        weight: 25
+        enabled: false
+      aco_fellows:
+        weight: 26
+        enabled: false
+      aco_programs:
+        weight: 27
+        enabled: false
+      award_recipients:
+        weight: 28
+        enabled: false
+      banner_paragraph_type:
+        weight: 29
+        enabled: false
+      card_items:
+        weight: 30
+        enabled: false
+      card_paragraph:
+        weight: 31
+        enabled: false
+      card_section:
+        weight: 32
+        enabled: false
+      contact_listing_card:
+        weight: 33
+        enabled: false
+      cta_section:
+        weight: 34
+        enabled: false
+      get_involved:
+        weight: 35
+        enabled: false
+      hear_from_optometrists:
+        weight: 36
+        enabled: false
+      life_members:
+        weight: 37
+        enabled: false
+      list_paragraph_type:
+        weight: 38
+        enabled: false
+      members_name:
+        weight: 39
+        enabled: false
+      news_article_body:
+        weight: 40
+        enabled: false
+      nvri_history:
+        weight: 41
+        enabled: true
+      paragraph_section:
+        weight: 42
+        enabled: false
+      patient_stories:
+        weight: 43
+        enabled: false
+      reviews_slider:
+        weight: 44
+        enabled: false
+      sign_up_section:
+        weight: 45
+        enabled: false
+      title_description:
+        weight: 46
+        enabled: false
+      title_links_block_paragraph:
+        weight: 47
+        enabled: false
+      webform_section:
+        weight: 48
+        enabled: false
+field_type: entity_reference_revisions

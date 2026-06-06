@@ -1,0 +1,19 @@
+uuid: b38d6b09-1242-43b1-bf82-d38d900bb803
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_title
+    - paragraphs.paragraphs_type.location
+id: paragraph.location.field_title
+field_name: field_title
+entity_type: paragraph
+bundle: location
+label: Address
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

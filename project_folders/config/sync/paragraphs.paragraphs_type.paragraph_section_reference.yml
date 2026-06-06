@@ -1,0 +1,10 @@
+uuid: 0fa3b8b6-79b4-4f73-81ae-9adfb8dddcfd
+langcode: en
+status: true
+dependencies: {  }
+id: paragraph_section_reference
+label: 'Paragraph Section Reference'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

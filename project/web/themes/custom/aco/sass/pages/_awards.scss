@@ -1,0 +1,46 @@
+@use '../vars' as *;
+
+
+
+.awardee-block {
+    .container {
+        padding: 60px 0;
+        gap: 30px;
+
+        h1 {
+            + .list-block {
+                padding: 40px 20px;
+            }
+        }
+        
+    }
+}
+
+.list-block {
+    gap: 20px;
+    padding: 20px;
+    border: 1px solid $color-background-tertiary;
+    background: #ECF2F3;
+
+    h4 {
+        color: $color-accent-primary;
+    }
+}
+
+.list-columns-wrap {
+    gap: 37px;
+    .list-column {
+        width: calc(33% - 20px);
+        gap: 10px;
+
+        a {
+            display: block;
+            color: $color-background-tertiary;
+            line-height: 25px; /* 156.25% */
+
+            &:hover {
+                color: $color-accent-tertiary;
+            }
+        }
+    }
+}

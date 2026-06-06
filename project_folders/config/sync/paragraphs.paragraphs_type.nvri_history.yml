@@ -1,0 +1,10 @@
+uuid: 34da1327-32cd-4b37-bd5c-2cccb84d9bef
+langcode: en
+status: true
+dependencies: {  }
+id: nvri_history
+label: 'NVRI History'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

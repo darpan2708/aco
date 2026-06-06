@@ -1,0 +1,67 @@
+uuid: 3e7e2d54-7cb6-4c01-8a4c-2f9e66cf7d57
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.courses_and_events_landing_page.body
+    - field.field.node.courses_and_events_landing_page.field_featured_section
+    - field.field.node.courses_and_events_landing_page.field_meta_tag
+    - field.field.node.courses_and_events_landing_page.field_sign_up_section
+    - field.field.node.courses_and_events_landing_page.field_sub_title
+    - node.type.courses_and_events_landing_page
+  module:
+    - entity_reference_revisions
+    - metatag
+    - text
+    - user
+id: node.courses_and_events_landing_page.default
+targetEntityType: node
+bundle: courses_and_events_landing_page
+mode: default
+content:
+  body:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 101
+    region: content
+  field_featured_section:
+    type: entity_reference_revisions_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 102
+    region: content
+  field_meta_tag:
+    type: metatag_empty_formatter
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 114
+    region: content
+  field_sign_up_section:
+    type: entity_reference_revisions_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 103
+    region: content
+  field_sub_title:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 12
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden: {  }

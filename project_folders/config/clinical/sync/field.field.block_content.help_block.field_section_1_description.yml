@@ -1,0 +1,26 @@
+uuid: ce52e523-475e-48c5-a425-e376feb4fb47
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.help_block
+    - field.storage.block_content.field_section_1_description
+    - filter.format.basic_html
+    - filter.format.full_html
+  module:
+    - text
+id: block_content.help_block.field_section_1_description
+field_name: field_section_1_description
+entity_type: block_content
+bundle: help_block
+label: 'Section 1 Description'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats:
+    - basic_html
+    - full_html
+field_type: text_long

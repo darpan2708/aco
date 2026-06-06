@@ -1,0 +1,9 @@
+uuid: ebccd402-c585-4410-afd1-c6cd4418d830
+langcode: en
+status: true
+dependencies: {  }
+name: 'Location category'
+vid: location_category
+description: null
+weight: 0
+new_revision: false

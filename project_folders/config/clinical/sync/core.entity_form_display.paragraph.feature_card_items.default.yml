@@ -1,0 +1,53 @@
+uuid: df560bef-d061-401b-b690-318a62bdb431
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.feature_card_items.field_feature_card_item_descript
+    - field.field.paragraph.feature_card_items.field_feature_card_item_image
+    - field.field.paragraph.feature_card_items.field_feature_card_item_link
+    - field.field.paragraph.feature_card_items.field_feature_card_item_title
+    - paragraphs.paragraphs_type.feature_card_items
+  module:
+    - link
+    - media_library
+    - text
+id: paragraph.feature_card_items.default
+targetEntityType: paragraph
+bundle: feature_card_items
+mode: default
+content:
+  field_feature_card_item_descript:
+    type: text_textarea
+    weight: 1
+    region: content
+    settings:
+      rows: 5
+      placeholder: ''
+    third_party_settings: {  }
+  field_feature_card_item_image:
+    type: media_library_widget
+    weight: 3
+    region: content
+    settings:
+      media_types: {  }
+    third_party_settings: {  }
+  field_feature_card_item_link:
+    type: link_default
+    weight: 2
+    region: content
+    settings:
+      placeholder_url: ''
+      placeholder_title: ''
+    third_party_settings: {  }
+  field_feature_card_item_title:
+    type: string_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+hidden:
+  created: true
+  status: true

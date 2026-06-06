@@ -1,0 +1,19 @@
+uuid: 6ced70ad-c939-4d85-9903-8e8a9706dabb
+langcode: en
+status: true
+dependencies:
+  module:
+    - block_content
+    - link
+id: block_content.field_participate_cta_link
+field_name: field_participate_cta_link
+entity_type: block_content
+type: link
+settings: {  }
+module: link
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

@@ -1,0 +1,66 @@
+<div class="container flex-column">
+	<h2 class="heading64 text-center">Hear From Optometrists..</h2>
+	<div class="carousel-wrap flex">
+
+		<div class="testimonialContentCarousel swiper carousel nav-left">
+			<div class="swiper-wrapper">
+				{% set rows = rows[0][ "#rows" ]   %}
+				{% for row in rows %}
+					{% set item = row[ "#row" ]._entity %}
+
+					{% if item.field_banner_img|length %}
+						{% set banner_img = item.field_banner_img[0] %}
+						{% if banner_img %}
+
+							<div class="image-wrap image-tall">
+								<img src="{{ file_url(banner_img.entity.uri.value) }}" width="100%" alt="testimonial image">
+							</div>
+						{% endif %}
+					{% endif %}
+
+
+					<div class="testimonial-item swiper-slide flex-center-space-between">
+						<div class="content-wrap flex-column-start">
+							<h3 class="heading30">{{ item.field_description.value|raw }}</h3>
+							<p class="student-name">{{ item.title.value }}</p>
+							<span>{{ item.field_sub_title.value }}</span>
+						</div>
+					</div>
+
+				{% endfor %}
+			</div>
+			<div class="swiper-pagination"></div>
+			<div class="swiper-nav">
+				<div class="swiper-button-prev"></div>
+				<div class="swiper-button-next"></div>
+			</div>
+		</div>
+
+
+		<div class="testimonials-carousel swiper carousel">
+			<div class="swiper-wrapper">
+
+				{% for row in rows %}
+					{% set item = row[ "#row" ]._entity %}
+
+					{% if item.field_banner_img|length %}
+						{% set banner_img = item.field_banner_img[0] %}
+						{% if banner_img %}
+							<div class="testimonial-item swiper-slide flex-center-space-between">
+
+								<div class="image-wrap image-tall">
+									<div class="">
+										<img src="{{ file_url(banner_img.entity.uri.value) }}" width="100%" alt="testimonial image">
+									</div>
+								</div>
+							</div>
+						{% endif %}
+					{% endif %}
+
+				{% endfor %}
+
+			</div>
+		</div>
+
+	</div>
+</div>

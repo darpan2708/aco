@@ -1,0 +1,21 @@
+uuid: 4f57096b-531b-4d5d-a3c6-0f1c9a2554ea
+langcode: en
+status: true
+dependencies:
+  module:
+    - entity_reference_revisions
+    - node
+    - paragraphs
+id: node.field_icon_list_title_descriptio
+field_name: field_icon_list_title_descriptio
+entity_type: node
+type: entity_reference_revisions
+settings:
+  target_type: paragraph
+module: entity_reference_revisions
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

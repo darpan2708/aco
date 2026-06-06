@@ -1,0 +1,23 @@
+uuid: 5f546fe0-8d21-46dd-91ba-8509f45bdc6c
+langcode: en
+status: false
+dependencies:
+  module:
+    - search
+  theme:
+    - aco
+_core:
+  default_config_hash: imMyHD6LYci0gtXq56qr9ZKGHzbEG9uFydrN5EhKtSU
+id: aco_search_form_wide
+theme: aco
+region: topheader
+weight: -5
+provider: null
+plugin: search_form_block
+settings:
+  id: search_form_block
+  label: 'Search form (wide)'
+  label_display: '0'
+  provider: search
+  page_id: ''
+visibility: {  }

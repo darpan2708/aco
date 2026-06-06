@@ -1,0 +1,26 @@
+uuid: 498e9f5b-dad8-4b73-9644-fcb2796796c0
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_body_image_caption
+    - filter.format.basic_html
+    - filter.format.full_html
+    - paragraphs.paragraphs_type.image_section
+  module:
+    - text
+id: paragraph.image_section.field_body_image_caption
+field_name: field_body_image_caption
+entity_type: paragraph
+bundle: image_section
+label: 'Body Image Caption'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats:
+    - basic_html
+    - full_html
+field_type: text_long

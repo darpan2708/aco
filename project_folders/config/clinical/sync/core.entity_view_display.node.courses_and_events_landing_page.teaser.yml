@@ -1,0 +1,32 @@
+uuid: a563f43d-5c53-4485-ab0d-3226026c263b
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.courses_and_events_landing_page.body
+    - field.field.node.courses_and_events_landing_page.field_benefits_blocks
+    - node.type.courses_and_events_landing_page
+  module:
+    - text
+    - user
+id: node.courses_and_events_landing_page.teaser
+targetEntityType: node
+bundle: courses_and_events_landing_page
+mode: teaser
+content:
+  body:
+    type: text_summary_or_trimmed
+    label: hidden
+    settings:
+      trim_length: 600
+    third_party_settings: {  }
+    weight: 101
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  field_benefits_blocks: true

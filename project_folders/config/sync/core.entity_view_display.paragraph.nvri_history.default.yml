@@ -1,0 +1,66 @@
+uuid: 66ed029b-ecf8-45f1-ae0f-d7ec91acd715
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.nvri_history.field_cta_link
+    - field.field.paragraph.nvri_history.field_description
+    - field.field.paragraph.nvri_history.field_nvri_img
+    - field.field.paragraph.nvri_history.field_sub_title
+    - field.field.paragraph.nvri_history.field_title
+    - paragraphs.paragraphs_type.nvri_history
+  module:
+    - image
+    - link
+    - text
+id: paragraph.nvri_history.default
+targetEntityType: paragraph
+bundle: nvri_history
+mode: default
+content:
+  field_cta_link:
+    type: link
+    label: above
+    settings:
+      trim_length: 80
+      url_only: false
+      url_plain: false
+      rel: ''
+      target: ''
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_description:
+    type: text_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_nvri_img:
+    type: image
+    label: above
+    settings:
+      image_link: ''
+      image_style: ''
+      image_loading:
+        attribute: lazy
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  field_sub_title:
+    type: basic_string
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_title:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden: {  }

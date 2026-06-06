@@ -1,0 +1,123 @@
+@use '../vars' as *;
+
+
+.hero-block {
+
+    .container {
+        padding: 60px 0;
+    }
+
+    .hero-text {
+        position: relative;
+        padding: 60px 59px;
+        gap: 25px;
+        border-top: 2px solid $color-accent-primary;
+        border-left: 2px solid $color-accent-primary;
+        background: rgba(242, 242, 242, 0.30);
+        backdrop-filter: blur(10px);
+        width: 50%;
+        max-width: 530px;
+        min-height: 488px;
+        z-index: 2;
+
+        [class*=heading] {
+            + .sub-heading {
+                margin-top: -25px;
+            }
+        }
+
+        .sub-heading {
+            font-weight: 500;
+        }
+    }
+
+    .hero-image {
+        aspect-ratio: 1/0.8056;
+        width: 60%;
+        max-width: 720px;
+        margin-left: -30px;
+
+        .image-wrap {
+            position: relative;
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+            z-index: 1;
+        }
+    }
+}
+
+.sub-heading {
+    color: $color-accent-primary;
+}
+
+.benefits-block {
+    .container {
+        padding: 40px 0 60px;
+        gap: 16px;
+    }
+}
+
+.benefit-cards {
+    padding-top: 24px;
+    .benefit-item {
+        width: 33%;
+        padding: 20px;
+    }
+}
+
+.benefit-item {
+    gap: 15px;
+    color: $color-text;
+
+    .image-wrap {
+        flex: 1;
+        min-height: 323px;
+    }
+
+    .content-wrap {
+        gap: 15px;
+
+        h4 {
+            color: $color-accent-primary;
+        }
+
+        p {
+            font-size: 14px;
+            line-height: 178.571%;
+        }
+    }
+
+    &:hover {
+        .more-link {
+            filter: invert(47%) sepia(72%) saturate(3764%) hue-rotate(159deg) brightness(101%) contrast(101%);
+        }
+    }
+}
+
+.get-in-touch {
+    .container {
+        padding: 60px 0;
+        gap: 24px;
+    }
+
+    .text-block-content {
+        padding: 30px 31px;
+        gap: 20px;
+        width: 49.29%;
+    }
+    
+    .image-wrap {
+        height: unset;
+    }
+
+    form {
+        margin-top: 40px;
+        
+        input {
+            &[type=submit] {
+                margin-top: -20px;
+            }
+        }
+    }
+}

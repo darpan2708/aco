@@ -1,0 +1,49 @@
+uuid: d7330696-5664-4e6d-9736-ada1fe157b9c
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_benefits_title_description
+    - node.type.about_carrers_page_content_type
+    - paragraphs.paragraphs_type.title_description
+  module:
+    - entity_reference_revisions
+id: node.about_carrers_page_content_type.field_benefits_title_description
+field_name: field_benefits_title_description
+entity_type: node
+bundle: about_carrers_page_content_type
+label: 'Benefits Title Description'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      title_description: title_description
+    negate: 0
+    target_bundles_drag_drop:
+      banner_paragraph_type:
+        weight: 8
+        enabled: false
+      card_paragraph:
+        weight: 9
+        enabled: false
+      contact_listing_card:
+        weight: 10
+        enabled: false
+      list_paragraph_type:
+        weight: 11
+        enabled: false
+      reviews_slider:
+        weight: 12
+        enabled: false
+      title_description:
+        weight: 13
+        enabled: true
+      title_links_block_paragraph:
+        weight: 14
+        enabled: false
+field_type: entity_reference_revisions

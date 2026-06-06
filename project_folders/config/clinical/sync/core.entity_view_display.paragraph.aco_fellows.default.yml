@@ -1,0 +1,22 @@
+uuid: ef7d4bb6-1840-49dc-871b-fb4bc1ec7629
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.aco_fellows.field_aco_fellows
+    - paragraphs.paragraphs_type.aco_fellows
+  module:
+    - text
+id: paragraph.aco_fellows.default
+targetEntityType: paragraph
+bundle: aco_fellows
+mode: default
+content:
+  field_aco_fellows:
+    type: text_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden: {  }

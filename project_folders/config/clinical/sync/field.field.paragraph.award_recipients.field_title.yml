@@ -1,0 +1,19 @@
+uuid: 674129fc-d674-4131-8322-6e0c604ccd8e
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_title
+    - paragraphs.paragraphs_type.award_recipients
+id: paragraph.award_recipients.field_title
+field_name: field_title
+entity_type: paragraph
+bundle: award_recipients
+label: 'Award Recipients'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

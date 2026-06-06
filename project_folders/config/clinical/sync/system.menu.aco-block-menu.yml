@@ -1,0 +1,8 @@
+uuid: 372be954-aa21-4aa2-97e2-cd0e377e5046
+langcode: en
+status: true
+dependencies: {  }
+id: aco-block-menu
+label: 'ACO Block Menu'
+description: ''
+locked: false

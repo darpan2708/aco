@@ -1,0 +1,17 @@
+uuid: 9e3c6d04-52bc-45d0-9deb-89b81c3e4e0d
+langcode: en
+status: true
+dependencies:
+  module:
+    - menu_ui
+third_party_settings:
+  menu_ui:
+    available_menus: {  }
+    parent: ''
+name: 'Courses and Events'
+type: courses_and_events
+description: null
+help: null
+new_revision: true
+preview_mode: 1
+display_submitted: true

@@ -1,0 +1,19 @@
+uuid: b02d73cc-ec41-4ebd-b270-2039c5c124f3
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_section_title
+    - node.type.location
+id: node.location.field_section_title
+field_name: field_section_title
+entity_type: node
+bundle: location
+label: 'Section Title'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

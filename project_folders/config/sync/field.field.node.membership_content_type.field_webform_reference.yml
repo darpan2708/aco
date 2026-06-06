@@ -1,0 +1,31 @@
+uuid: 34671a01-9349-4114-bce8-c69295a664b2
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.webform_section
+    - field.storage.node.field_webform_reference
+    - node.type.membership_content_type
+  module:
+    - entity_reference_revisions
+id: node.membership_content_type.field_webform_reference
+field_name: field_webform_reference
+entity_type: node
+bundle: membership_content_type
+label: 'Webform Reference'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:block_content'
+  handler_settings:
+    target_bundles:
+      webform_section: webform_section
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference_revisions

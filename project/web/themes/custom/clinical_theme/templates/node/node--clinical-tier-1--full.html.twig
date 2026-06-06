@@ -1,0 +1,971 @@
+{% for item in node.field_tier_1_blocks %}
+	{% set paragraph = item.entity %}
+
+	{% if paragraph.bundle() == 'reports_and_policies' %}
+
+
+		<section class="documents-block">
+			<div class="container flex-column">
+				{% if paragraph.field_title is not empty %}
+					<h3>{{paragraph.field_title.value}}</h3>
+				{% endif %}
+				<div class="documents-carousel swiper carousel nav-left nav-bottom">
+					<div class="swiper-wrapper">
+						{% for pdf_item_entity in paragraph.field_pdf_reference %}
+							{% set pdf_item = pdf_item_entity.entity %}
+
+							<a href="{{pdf_item.field_cta_link.uri}}" class="swiper-slide document-card flex-column-start">
+								<div class="image-wrap icon-wrap">
+									<img src="images/icon-doc.svg" alt="document icon" class="doc-icon">
+								</div>
+								{% if pdf_item.field_title is not empty %}
+									<h6 class="heading20">{{pdf_item.field_title.value}}</h6>
+								{% endif %}
+								{% if pdf_item.field_description is not empty %}
+									<span class="foot-info">{{pdf_item.field_description.value|raw}}</span>
+								{% endif %}
+							</a>
+						{% endfor %}
+					</div>
+					<div class="swiper-nav">
+						<div class="swiper-pagination"></div>
+						<div class="swiper-button-prev"></div>
+						<div class="swiper-button-next"></div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+	{% endif %}
+	{% if paragraph.bundle() == 'quick_links' %}
+
+		<section class="type-block quick-links-block bg-secondary">
+			<div class="container flex-column">
+				{% if paragraph.field_title is not empty %}
+					<h3 class="heading32 text-center">{{paragraph.field_title.value}}</h3>
+				{% endif %}
+				<div class="type-group flex-justify-center flex-wrap">
+					{% for link in paragraph.field_link %}
+						<a href="{{ link.url }}" class="type-item">{{ link.title }}</a>
+					{% endfor %}
+				</div>
+			</div>
+		</section>
+	{% endif %}
+	{% if paragraph.bundle() == 'banner_paragraph_type' %}
+		<section class="hero-block">
+			<div class="container flex-center-space-between">
+				<div class="fan-image{% if paragraph.field_banner_fan_color.value == 'red'%} red{% endif %}{% if paragraph.field_banner_fan_color.value == 'yellow'%} yellow{% endif %}{% if paragraph.field_banner_fan_color.value == 'grey'%} grey{% endif %}"></div>
+				<div class="hero-text flex-column">
+					{% if paragraph.field_title is not empty %}
+						<h1 class="heading64">{{ paragraph.field_title.value }}</h1>
+					{% endif %}
+					{% if paragraph.field_sub_title is not empty %}
+						<span class="sub-heading">{{ paragraph.field_sub_title.value }}</span>
+					{% endif %}
+					{% if paragraph.field_description is not empty %}
+						{{ paragraph.field_description.value|raw }}
+					{% endif %}
+				</div>
+				{% if paragraph.field_image is not empty %}
+					<div class="image-wrap">
+						{% set banner_image_entity = paragraph.field_image.entity %}
+						{% set banner_media_entity = banner_image_entity.field_media_image.entity %}
+						<img src="{{ file_url(banner_media_entity.uri.value) }}" alt="Hero Image">
+					</div>
+				{% endif %}
+			</div>
+		</section>
+	{% endif %}
+	{% if paragraph.bundle() == 'clinical_testimonial_slider' %}
+
+		<section class="testimonials-slider-block">
+			<div class="container flex-column-start">
+				<div class="testimonials-carousel-horizontal swiper carousel nav-center">
+					<div class="swiper-wrapper">
+						{% for testimonial_entity in paragraph.field_clinical_testimonials %}
+
+							{% set testimonial = testimonial_entity.entity %}
+
+							<div class="testimonial-item swiper-slide text-center flex-center">
+								<div class="content-wrap flex-column-center">
+									{% if testimonial.field_title is not empty %}
+										<h4 class="heading32">{{ testimonial.field_title.value }}</h4>
+									{% endif %}
+									{% if testimonial.field_description is not empty %}
+										{{ testimonial.field_description.value|raw }}
+									{% endif %}
+									<div class="author flex-column-center flex-justify-center">
+										{% if testimonial.field_card_title is not empty %}
+											<h5>{{ testimonial.field_card_title.value }}</h5>
+										{% endif %}
+										{% if testimonial.field_cta_title is not empty %}
+											<span>{{ testimonial.field_cta_title.value }}</span>
+										{% endif %}
+									</div>
+								</div>
+							</div>
+						{% endfor %}
+					</div>
+					<div class="swiper-nav">
+						<div class="swiper-pagination"></div>
+						<div class="swiper-button-prev"></div>
+						<div class="swiper-button-next"></div>
+					</div>
+				</div>
+			</div>
+		</section>
+	{% endif %}
+	{% if paragraph.bundle() == 'card_slider' %}
+
+		<section class="community-block">
+			<div class="container">
+				<div class="community-carousel swiper carousel nav-custom">
+					<div class="swiper-wrapper">
+						{% for slider_items in paragraph.field_cards %}
+							{% set slider_item = slider_items.entity %}
+
+							{% if slider_item is not empty %}
+								<div class="community-item swiper-slide flex">
+									{% if slider_item.field_card_item_image.entity is not empty %}
+										{% set slider_image_entity = slider_item.field_card_item_image.entity %}
+										{% set slider_media_entity = slider_image_entity.field_media_image.entity %}
+
+										{% if slider_media_entity is not empty %}
+											<img src="{{ file_url(slider_media_entity.uri.value) }}" alt="about image">
+										{% endif %}
+									{% endif %}
+
+									<div class="floating-content flex-center">
+										<div class="content-wrap flex-column-start">
+											{% if slider_item.field_card_item_title.value is not empty %}
+												<h3 class="heading32">{{ slider_item.field_card_item_title.value }}</h3>
+											{% endif %}
+											{% if slider_item.field_card_item_description.value is not empty %}
+												{{ slider_item.field_card_item_description.value|raw }}
+											{% endif %}
+											{% if slider_item.field_card_item_link.title is not empty and slider_item.field_card_item_link.uri is not empty %}
+												<a href="{{ slider_item.field_card_item_link.0.url }}" class="btn btn-primary">
+													{{ slider_item.field_card_item_link.title }}
+												</a>
+											{% endif %}
+										</div>
+									</div>
+								</div>
+							{% endif %}
+						{% endfor %}
+					</div>
+
+					<div class="swiper-nav">
+						<div class="swiper-pagination"></div>
+						<div class="swiper-button-prev"></div>
+						<div class="swiper-button-next"></div>
+					</div>
+				</div>
+			</div>
+		</section>
+	{% endif %}
+
+	{% if paragraph.bundle() == 'view_paragraph' %}
+
+		{% if paragraph.field_view.target_id == "product_view" %}
+			{{ drupal_view('product_view', 'tier_1') }}
+		{% endif %}
+		{% if paragraph.field_view.target_id == "news_view" %}
+			{{ drupal_view('news_view', 'clinical') }}
+		{% endif %}
+		{% if paragraph.field_view.target_id == "service_view" %}
+			{{ drupal_view('service_view', 'block_1') }}
+		{% endif %}
+
+	{% endif %}
+
+
+	{# Image Block #}
+	{% if paragraph.bundle() == 'image_block' %}
+		<section class="overview-block">
+			<div class="container flex-end{% if paragraph.field_top_space.value == '1' %} pt-0{% endif %}{% if paragraph.field_bottom_space.value == '1' %} pb-0{% endif %}{% if paragraph.field_reduce_space.value == '1' %} reduced-padding{% endif %}">
+				{% if paragraph.field_image.entity is not empty %}
+					{% set block_image_entity = paragraph.field_image.entity %}
+					{% set block_media_entity = block_image_entity.field_media_image.entity %}
+
+					{% if block_media_entity is not empty %}
+						<img src="{{ file_url(block_media_entity.uri.value) }}" alt="">
+					{% endif %}
+				{% endif %}
+
+				<div class="floating-content flex-center">
+					<div class="content-wrap flex-column-start">
+						{% if paragraph.field_title.value is not empty %}
+							<h2>{{ paragraph.field_title.value }}</h2>
+						{% endif %}
+						{% if paragraph.field_description.value is not empty %}
+							{{ paragraph.field_description.value|raw }}
+						{% endif %}
+						{% if paragraph.field_item_link is not empty %}
+							{% for item in paragraph.field_item_link %}
+								<a href="{{ item.url }}" class="btn btn-primary">{{ item.title }}</a>
+							{% endfor %}
+						{% endif %}
+
+					</div>
+				</div>
+			</div>
+		</section>
+	{% endif %}
+
+	{% if paragraph.bundle() == 'feature_card_section' %}
+
+		<section class="feature-cards-block{% if paragraph.field_carousel.value == 'carousel' %}{% else %} no-carousel{% endif %}">
+			<div class="container flex-column">
+				{% if paragraph.field_feature_card_title is not empty %}
+					<h4 class="heading32">{{ paragraph.field_feature_card_title.value }}</h4>
+				{% endif %}
+				<div class="feature-cards-carousel swiper carousel{% if paragraph.field_carousel.value == 'carousel' %} nav-right service-cards-carousel{% else %} nav-center{% endif %}">
+					<div class="swiper-wrapper">
+
+						{% for item in paragraph.field_feature_card_items %}
+							{% set card_item = item.entity %}
+							{% set image_entity = card_item.field_feature_card_item_image.entity %}
+							{% set media_entity = image_entity.field_media_image.entity %}
+
+							<div class="feature-card-item swiper-slide flex-column">
+								{% if media_entity.uri is not empty %}
+									<div class="image-wrap">
+										<img src="{{ file_url(media_entity.uri.value) }}" alt="">
+									</div>
+								{% endif %}
+								<div class="content-wrap flex-column-start">
+									{% if card_item.field_feature_card_item_title is not empty %}
+										<h6 class="heading24">{{ card_item.field_feature_card_item_title.value }}</h6>
+									{% endif %}
+									{% if card_item.field_feature_card_item_descript is not empty %}
+										{{ card_item.field_feature_card_item_descript.value|raw }}
+									{% endif %}
+									{% if card_item.field_feature_card_item_link.uri is not empty %}
+										<a href="{{ card_item.field_feature_card_item_link.0.url }}" class="btn btn-primary">{{ card_item.field_feature_card_item_link.title }}</a>
+									{% endif %}
+								</div>
+							</div>
+							<!-- feature-item -->
+
+						{% endfor %}
+
+					</div>
+					<div class="swiper-nav">
+						<div class="swiper-pagination"></div>
+						<div class="swiper-button-prev"></div>
+						<div class="swiper-button-next"></div>
+					</div>
+				</div>
+			</div>
+		</section>
+	{% endif %}
+
+	{% if paragraph.bundle() == 'card_paragraph' %}
+		{% if paragraph.field_image_placement.value == "center" %}
+			<section {% if paragraph.field_section_id %} id="{{ paragraph.field_section_id.value }}" {% endif %} class="image-heading-block">
+				<div class="container flex-column-start{% if paragraph.field_top_space.value == '1' %} pt-0{% endif %}{% if paragraph.field_bottom_space.value == '1' %} pb-0{% endif %}{% if paragraph.field_reduce_space.value == '1' %} reduced-padding{% endif %}">
+					{% if paragraph.field_title is not empty %}
+						<h3>{{ paragraph.field_title.value }}</h3>
+					{% endif %}
+					{% if paragraph.field_description is not empty %}
+						{{ paragraph.field_description.value|raw }}
+					{% endif %}
+					{% set center_image_entity = paragraph.field_image %}
+					{% set center_media_entity = center_image_entity.entity.field_media_image.entity %}
+					{% if center_media_entity.uri.value is not empty %}
+						<figure>
+							<img src="{{file_url(center_media_entity.uri.value)}}" alt="">
+							<figcaption>{{ center_image_entity.field_media_image.alt }}</figcaption>
+						</figure>
+					{% endif %}
+
+					{% for item in paragraph.field_link %}
+						{% if paragraph.field_link.uri is not empty %}
+							<a href="{{ item.url }}" class="btn btn-primary">{{ item.title }}</a>
+						{% endif %}
+					{% endfor %}
+				</div>
+			</section>
+		{% else %}
+			<section {% if paragraph.field_section_id %} id="{{ paragraph.field_section_id.value }}" {% endif %} class="image-text-block">
+				<div class="container flex-center-space-between">
+					{% if paragraph.field_image_placement.value == "left" %}
+						{% set left_image_entity = paragraph.field_image.entity %}
+						{% set left_media_entity = left_image_entity.field_media_image.entity %}
+						{% if left_media_entity.uri.value is not empty %}
+							<div class="image-wrap">
+								<img src="{{ file_url(left_media_entity.uri.value) }}" alt="general image">
+							</div>
+						{% endif %}
+					{% endif %}
+					<div class="text-block-content flex-column-start">
+						{% if paragraph.field_title is not empty %}
+							<h3 class="heading32">{{ paragraph.field_title.value }}</h3>
+						{% endif %}
+						{% if paragraph.field_description is not empty %}
+							{{ paragraph.field_description.value|raw }}
+						{% endif %}
+
+						{% for item in paragraph.field_link %}
+							{% if paragraph.field_link.uri is not empty %}
+								<a href="{{ item.url }}" class="btn btn-primary">{{ item.title }}</a>
+							{% endif %}
+						{% endfor %}
+
+					</div>
+					{% if paragraph.field_image_placement.value == "right" %}
+						{% set right_image_entity = paragraph.field_image.entity %}
+						{% set right_media_entity = right_image_entity.field_media_image.entity %}
+						{% if right_media_entity.uri.value is not empty %}
+							<div class="image-wrap">
+								<img src="{{ file_url(right_media_entity.uri.value) }}" alt="general image">
+							</div>
+						{% endif %}
+					{% endif %}
+				</div>
+			</section>
+		{% endif %}
+	{% endif %}
+
+	{% if paragraph.bundle() == 'card_section' %}
+		{% set has_images = false %}
+
+		{# Check if any card has a valid image #}
+		{% for card_items in paragraph.field_card_items %}
+			{% set card_item = card_items.entity %}
+			{% if card_item.field_card_item_image.entity is not empty %}
+				{% set image_entity = card_item.field_card_item_image.entity %}
+				{% set media_entity = image_entity.field_media_image.entity %}
+				{% if media_entity.uri.value is not empty %}
+					{% set has_images = true %}
+				{% endif %}
+			{% endif %}
+		{% endfor %}
+
+		{% if has_images %}
+
+			<section class="two-cards-block large">
+				<div class="container flex-column text-center">
+
+					{% if paragraph.field_card_title.value is not empty %}
+						<h3 class="heading32">{{ paragraph.field_card_title.value }}</h3>
+					{% endif %}
+
+					{% if paragraph.field_card_description.value is not empty %}
+						{{ paragraph.field_card_description.value|raw }}
+					{% endif %}
+
+					<div class="two-cards-carousel swiper carousel nav-left nav-bottom">
+						<div class="swiper-wrapper">
+							{% for card_items in paragraph.field_card_items %}
+								{% set card_item = card_items.entity %}
+								{% if card_item is not empty %}
+									<div class="two-card-item swiper-slide flex-column text-left">
+										<div class="image-wrap">
+											{% if card_item.field_card_item_image.entity is not empty %}
+												{% set servicecard_image_entity = card_item.field_card_item_image.entity %}
+												{% set servicecard_media_entity = servicecard_image_entity.field_media_image.entity %}
+												{% if servicecard_media_entity is not empty %}
+													<img src="{{ file_url(servicecard_media_entity.uri.value) }}" alt="">
+												{% endif %}
+											{% endif %}
+										</div>
+										<div class="content-wrap flex-column-start">
+											{% if card_item.field_card_item_title.value is not empty %}
+												<h6 class="heading20">{{ card_item.field_card_item_title.value }}</h6>
+											{% endif %}
+											{% if card_item.field_card_item_description.value is not empty %}
+												{{ card_item.field_card_item_description.value|raw }}
+											{% endif %}
+											{% if card_item.field_card_item_link.uri is not empty %}
+												<a href="{{ card_item.field_card_item_link.0.url }}" class="btn btn-primary more-link">
+													{{ card_item.field_card_item_link.title }}
+												</a>
+											{% endif %}
+										</div>
+									</div>
+								{% endif %}
+							{% endfor %}
+						</div>
+						<div class="swiper-nav">
+							<div class="swiper-pagination"></div>
+							<div class="swiper-button-prev"></div>
+							<div class="swiper-button-next"></div>
+						</div>
+					</div>
+				</div>
+			</section>
+		{% else %}
+
+			<section class="about-locations-block">
+				<div class="container flex-column">
+					{% if paragraph.field_card_title.value is not empty %}
+						<h2>{{ paragraph.field_card_title.value }}</h2>
+					{% endif %}
+					{% if paragraph.field_card_description is not empty %}
+						{{paragraph.field_card_description.value|raw}}
+					{% endif %}
+					<div class="about-locations-wrap flex flex-wrap">
+						{% for card_items in paragraph.field_card_items %}
+							{% set card_item = card_items.entity %}
+							{% if card_item is not empty %}
+								<a href="{{ card_item.field_card_item_link.0.url }}" class="about-location-item flex-column-start">
+									{% if card_item.field_card_item_title.value is not empty %}
+										<h4>{{ card_item.field_card_item_title.value }}</h4>
+									{% endif %}
+									{% if card_item.field_card_item_description.value is not empty %}
+										{{ card_item.field_card_item_description.value|raw }}
+									{% endif %}
+									{% if card_item.field_card_item_link.uri is not empty %}
+										<span class="more-link">View</span>
+									{% endif %}
+								</a>
+							{% endif %}
+						{% endfor %}
+					</div>
+				</div>
+			</section>
+		{% endif %}
+	{% endif %}
+
+	{% if paragraph.bundle() == 'cta_section' %}
+		{% if paragraph.field_cta_title.value is not empty %}
+
+			<section class="cta-block {% if paragraph.field_background.value == 'blue' %}bg-secondary{% endif %}{% if paragraph.field_background.value == 'red' %}bg-mat-red{% endif %}{% if paragraph.field_background.value == 'yellow' %}bg-mat-yellow{% endif %}{% if paragraph.field_background.value == 'orange' %}bg-mat-orange{% endif %}">
+				<div class="container {% if paragraph.field_button_plaement.value == 'bottom' %}flex-column-center text-center{% endif %}{% if paragraph.field_button_plaement.value == 'right' %}flex-center-center{% endif %}">
+					{% if paragraph.field_button_plaement.value == 'right' %}
+						<div class="content-wrap flex-column">
+						{% endif %}
+						{% if paragraph.field_cta_title.value is not empty %}
+							<h3 class="heading32">{{ paragraph.field_cta_title.value }}</h3>
+						{% endif %}
+						{% if paragraph.field_cta_description.value is not empty %}
+							{{ paragraph.field_cta_description.value|raw }}
+						{% endif %}
+						{% if paragraph.field_button_plaement.value == 'right' %}
+						</div>
+					{% endif %}
+					{% if paragraph.field_cta_link.uri is not empty %}
+						<a href="{{ paragraph.field_cta_link.0.url }}" class="btn btn-primary">{{ paragraph.field_cta_link.title }}</a>
+					{% endif %}
+				</div>
+			</section>
+		{% endif %}
+	{% endif %}
+
+
+	{# Accordion Section #}
+	{% if paragraph.bundle() == 'accordion_section' %}
+		<section id="{{ paragraph.field_section_id.value }}" class="accordion-block mid">
+			<div class="container flex-column">
+				{% if paragraph.field_title is not empty %}
+					<h3>{{ paragraph.field_title.value }}</h3>
+				{% endif %}
+				{% if paragraph.field_description is not empty %}
+					{{ paragraph.field_description.value|raw }}
+				{% endif %}
+				<div class="accordions-wrap flex-column">
+					{% for accordion_item in paragraph.field_accordian_content %}
+						{% set accordion_item = accordion_item.entity %}
+						<div class="accordion-item">
+							{% if accordion_item.field_title is not empty %}
+								<label class="acc-title">{{ accordion_item.field_title.value }}</label>
+							{% endif %}
+							{% if accordion_item.field_description is not empty %}
+								<div class="acc-content">{{ accordion_item.field_description.value|raw }}</div>
+							{% endif %}
+						</div>
+					{% endfor %}
+				</div>
+			</div>
+		</section>
+	{% endif %}
+
+	{% if paragraph.bundle() == 'content' %}{# {{content}} #}
+		{# {{content.field_tier_1_blocks}} #}
+
+	{% endif %}
+
+	{% if paragraph.bundle() == 'content_block_pargraph' %}
+		{% set block_id = paragraph.field_content_block.entity.type.value.0.target_id %}
+
+		{% set block_data = paragraph.field_content_block.entity %}
+
+		{% set section_1_image = block_data.field_section_1_image.entity.field_media_image.entity.uri.value %}
+		{% set section_2_image = block_data.field_section_2_image.entity.field_media_image.entity.uri.value %}
+
+
+		{% if block_id == 'location' %}
+
+			{# {{ drupal_block('location') }} #}
+			<section class="location-finder-block">
+				<div class="container flex-column">
+					<div class="title-group">
+						<h3 class="heading32 text-center">Find one of our locations</h3>
+					</div>
+					<div class="locations-wrap flex">
+						<div class="finder-group flex-column">
+							<div class="location-search-group flex-column">
+								<div class="search-header flex-center-space-between">
+									<h4 class="heading24">Find a Location</h4>
+									{# <a href="#" class="filter-toggle">Filters</a> #}
+									<a id="map-reset-button" class="btn btn-primary">Reset</a>
+
+								</div>
+								<form>
+									<input type="text" name="location-search" placeholder="Search by name, location etc...">
+									<input type="submit" value="Search" class="no-text">
+								</form>
+								<div class="flex-start-end">
+									<a href="#" class="geo-location">Use your current location...</a>
+								</div>
+							</div>
+							<div class="locations-list flex-column"></div>
+
+							<div class="filters-wrap flex-column-start">
+								<hgroup
+									class="heading-group flex-center-space-between">
+									{# <h6 class="heading24">Filters</h6> #}
+									<a id="map-reset-button" class="btn btn-primary">Reset</a>
+									<a href="#" class="back-link">Go Back</a>
+								</hgroup>
+								<div class="category-selector-wrap flex-column">
+									<label for="category-selector">Showing</label>
+									<select name="category-selector" id="category-selector" class="custom-select">
+										<option value="0">Clinics</option>
+										<option value="1">Example</option>
+									</select>
+								</div>
+
+								<div class="services-selectors flex-column">
+									<label>Services</label>
+									<div class="checkboxes-wrap flex-column"></div>
+								</div>
+								{# <a id="filters" class="btn btn-primary">Apply Filters</a> #}
+							</div>
+
+							<div class="location-detail-wrap flex-column-start">
+								<hgroup class="heading-group flex-center-space-between">
+									<h6 class="heading24">Location</h6>
+									<a href="#" class="back-link">Go Back</a>
+								</hgroup>
+								<address class="address">123 Something st, Melb, VIC, 3000</address>
+								<p>Rorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vulputate libero et velit interdum, ac aliquet odio mattis. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Curabitur tempus urna at turpis condimentum lobortis.</p>
+								<div class="contact-info flex-column">
+									<label>Contact</label>
+									<span class="phone">04+ 9887 1303</span>
+									<span class="email">LocationNameACO@gmail.com</span>
+								</div>
+								<a href="#" class="btn btn-primary">View Location Page</a>
+							</div>
+
+						</div>
+						<div class="locations-map">
+							<img src="images/map-bg-image.png" alt="">
+						</div>
+					</div>
+				</div>
+			</section>
+
+		{% endif %}
+		{% if block_id == 'help_block' %}
+
+			<section class="help-block flex-column flex-center">
+				{% if block_data.field_help_block_title is not empty %}
+					<h4 class="heading24">{{ block_data.field_help_block_title.value }}</h4>
+				{% endif %}
+				<div class="container flex-center">
+					<div class="help-card help-card-left text-center flex-column-center">
+						{% if section_1_image %}
+							<img src="{{ file_url(section_1_image) }}" alt="ACO EYE">
+						{% endif %}
+						{{ block_data.field_section_1_description.value|raw }}
+						<span>You are here!</span>
+					</div>
+					<div class="help-card help-card-right text-center flex-column-center">
+						{% if section_1_image %}
+							<img src="{{ file_url(section_2_image) }}" alt="ACO EYE">
+						{% endif %}
+						{{ block_data.field_section_2_description.value|raw }}
+						<a href="{{ block_data.field_section_2_link.url }}" class="btn btn-primary">{{ block_data.field_section_2_link.title }}</a>
+					</div>
+				</div>
+			</section>
+
+		{% endif %}
+
+
+	{% endif %}
+
+	{% if paragraph.bundle() == 'locations' %}
+		<section class="location-finder-block" {% if paragraph.field_section_id is not empty %} id="{{ paragraph.field_section_id.value }}" {% endif %}>
+			<div class="container flex-column">
+				<div class="title-group">
+					{% if paragraph.field_location_section_title is not empty %}
+						<h3 class="heading32 text-center">{{ paragraph.field_location_section_title.value }}</h3>
+					{% endif %}
+				</div>
+				<div class="locations-wrap flex">
+					<div class="finder-group flex-column">
+						<div class="location-search-group flex-column">
+							<div class="search-header flex-center-space-between">
+								<h4 class="heading24">Find a Location</h4>
+								{# <a href="#" class="filter-toggle">Filters</a> #}
+								<a id="map-reset-button" class="btn btn-primary">Reset</a>
+							</div>
+							<form id="location-search-form">
+								<input id="location-search" type="text" name="location-search" placeholder="Search by name, location etc..." required>
+								<input type="submit" value="Search" id="location-search" class="no-text">
+								<label id="location-validation" style="display: none;">Please Enter Location...</label>
+							</form>
+							<div id="autocomplete-suggestions" style="border-radius: 10px; display: none; position: absolute; z-index: 1000; background-color: white; border: 1px solid #ccc; width: 83%; margin-top: 105px; max-height: 200px; overflow-y: auto;"></div>
+							<div class="flex-start-end">
+								<a id="current-location" class="geo-location">Use your current location...</a>
+							</div>
+						</div>
+						<div id="locations_all" class="locations-list flex-column">
+
+							{% for item in paragraph.field_location_items %}
+
+								{% set location_item = item.entity %}
+
+								<div class="location-item flex-column-start">
+									{% if location_item.title is not empty %}
+										<h4 id="location_heading" class="heading24">{{ location_item.title.value }}</h4>
+									{% endif %}
+									{% if location_item.field_address is not empty %}
+										<address id="location_adress" class="address pin">{{ location_item.field_address.value }}</address>
+									{% endif %}
+									{% if location_item.field_phone is not empty %}
+										<span id="location_phone" class="phone">{{ location_item.field_phone.value }}</span>
+									{% endif %}
+									{% if location_item.field_email is not empty %}
+										<span id="location_email" class="email">{{ location_item.field_email.value }}</span>
+									{% endif %}
+									<a data-desc="{{ location_item.field_location_description.value }}" data-address="{{ location_item.field_address.value }}" data-title="{{ location_item.title.value }}" data-phone="{{ location_item.field_phone.value }}" data-link-title="{{ location_item.field_detail_page_url.title }}" data-link="{{ location_item.field_detail_page_url.0.url }}" data-email="{{ location_item.field_email.value }}" data-lat="{{ location_item.field_latitude.value }}" data-lng="{{ location_item.field_longitude.value }}" class="btn btn-primary view_location">View Location</a>
+								</div>
+
+							{% endfor %}
+
+						</div>
+
+						<div class="filters-wrap flex-column-start">
+							<hgroup
+								class="heading-group flex-center-space-between">
+								{# <h6 class="heading24">Filters</h6> #}
+								<a href="#" id="filter-back-link" class="back-link">Go Back</a>
+							</hgroup>
+							<div class="category-selector-wrap flex-column">
+								<label for="category-selector">Showing</label>
+
+								<select name="category-selector" id="category-selector" class="custom-select">
+									{% for item in location_category %}
+										<option value="{{ item }}">{{ item }}</option>
+									{% endfor %}
+								</select>
+
+							</div>
+
+							<div class="services-selectors flex-column">
+								<label>Services</label>
+								<div class="checkboxes-wrap flex-column">
+
+									{% for key, item in services %}
+										<div class="custom-checkbox">
+											<input type="checkbox" value="{{ item }}" name="service{{ key }}" id="service{{ key }}">
+											<label for="service{{ key }}">{{ item }}</label>
+										</div>
+									{% endfor %}
+
+								</div>
+							</div>
+							{# <a id="filters" class="btn btn-primary">Apply Filters</a> #}
+						</div>
+
+						<div class="location-detail-wrap flex-column-start">
+							<hgroup class="heading-group flex-center-space-between">
+								<h6 id="detailed-title" class="heading24">Location</h6>
+								<a href="#" id="detailed-back-link" class="back-link">Go Back</a>
+							</hgroup>
+							<address id="detailed-address" class="address"></address>
+							<p id="detailed-desc"></p>
+							<div class="contact-info flex-column">
+								<label>Contact</label>
+								<span id="detailed-phone" class="phone"></span>
+								<span id="detailed-email" class="email"></span>
+							</div>
+							<a href="#" id="detailed-link" class="btn btn-primary">View Location Page</a>
+						</div>
+
+					</div>
+					<div class="locations-map">
+						{{ custom_map_all }}
+						{# <script async defer src="https://maps.googleapis.com/maps/api/js?key={{ maps_key }}&libraries=places,geometry&callback=Drupal.behaviors.customMap.attach"></script> #}
+					</div>
+				</div>
+			</div>
+		</section>
+
+	{% endif %}
+
+	{% if paragraph.bundle() == 'clinical_news_section' %}
+		<section class="news-cards-block">
+			<div class="container flex-column">
+				{% if paragraph.field_section_title is not empty %}
+					<h4 class="heading32">{{ paragraph.field_section_title.value }}</h4>
+				{% endif %}
+				<div class="news-cards-carousel swiper carousel nav-right">
+					<div class="swiper-wrapper">
+
+						{% for item in news %}
+
+							<div class="news-card-item swiper-slide flex-column">
+								<div class="image-wrap">
+									<img src="{{ item.banner_img }}" alt="News banner image">
+								</div>
+								<div class="content-wrap flex-column-start">
+									<span class="category">{{ item.category }}</span>
+									<h6 class="heading20">{{ item.title }}</h6>
+									<span class="date">{{ item.published_date|date("F, Y") }}</span>
+									{{ item.description|replace({'/<a\b[^>]*>(.*?)<\/a>/i': '\1'})|raw }}
+									<a href="{{ item.link }}" class="more-link">View</a>
+								</div>
+							</div>
+
+						{% endfor %}
+
+					</div>
+					<div class="swiper-nav">
+						<div class="swiper-pagination"></div>
+						<div class="swiper-button-prev"></div>
+						<div class="swiper-button-next"></div>
+					</div>
+				</div>
+			</div>
+		</section>
+	{% endif %}
+
+	{% if paragraph.bundle() == 'our_people_section' %}
+
+		<section class="people-block"{% if paragraph.field_section_id is not empty %} id="{{ paragraph.field_section_id.value }}"{% endif %}>
+			<div class="container flex-column">
+				<hgroup class="header-group flex-end-space-between">
+					<div class="text-wrap flex-column">
+						{% if paragraph.field_our_people_section_title is not empty %}
+							<h2 class="heading42">{{ paragraph.field_our_people_section_title.value }}</h2>
+						{% endif %}
+						{% if paragraph.field_our_people_section_descri is not empty %}
+							<p>{{ paragraph.field_our_people_section_descri.value }}</p>
+						{% endif %}
+					</div>
+					{% if paragraph.field_our_people_section_link.uri is not empty %}
+						<a href="{{ paragraph.field_our_people_section_link.0.url }}" class="btn btn-primary">{{ paragraph.field_our_people_section_link.title }}</a>
+					{% endif %}
+				</hgroup>
+
+				{% if paragraph.field_want_our_people.value == "1" %}
+					<div class="people-sliders-wrap">
+						<div class="bio-card-expanded flex-column-start"></div>
+
+						<div class="people-slider swiper swiper-container main-slider nav-left nav-bottom">
+							<div class="swiper-wrapper">
+								{% if people_references %}
+									{% for reference_id, reference in people_references %}
+										{# {% if reference.attributes.field_title == paragraph.field_our_people_title.value %} #}
+										{% if (paragraph.field_want_clinical_leaders.value == 1 and reference.attributes.field_title == "Clinical Leaders") or 
+                          (paragraph.field_want_leadership.value == 1 and reference.attributes.field_title == "Leadership") %}
+											{% for person in reference.children %}
+												<div class="people-item swiper-slide">
+													<div class="item-wrap flex-column-start">
+														<div class="image-wrap">
+															<img src="{{ person.image_url }}" alt="{{ person.attributes.field_title }} Image">
+														</div>
+														<div class="content-wrap flex-column-start">
+															<h4 class="heading24">{{ person.attributes.field_title }}</h4>
+															<p class="pronouns">{{ person.attributes.field_sub_title }}</p>
+															<span class="role">{{ person.attributes.field_role }}</span>
+															{% if person.educational_qualifications %}
+																<p>{{ person.educational_qualifications|join(', ') }}</p>
+															{% endif %}
+															{% if person.attributes.field_description is not empty %}
+																{{ person.attributes.field_description.value|raw }}
+															{% endif %}
+															<a href="#" class="btn btn-primary">{{ person.attributes.field_link_text }}</a>
+														</div>
+													</div>
+												</div>
+											{% endfor %}
+										{% endif %}
+									{% endfor %}
+								{% endif %}
+
+							</div>
+							<div class="swiper-nav">
+								<div class="swiper-pagination"></div>
+								<div class="swiper-button-prev"></div>
+								<div class="swiper-button-next"></div>
+							</div>
+						</div>
+					</div>
+				{% endif %}
+
+
+			</div>
+
+		</section>
+
+	{% endif %}
+
+
+	{% if paragraph.bundle() == 'our_partners_section' %}
+		<section class="partners-block">
+			<div class="container flex-column text-center">
+				{% if paragraph.field_section_title %}
+					<h3>{{ paragraph.field_section_title.value }}</h3>
+				{% endif %}
+				<div class="partners-wrap flex-center-space-between swiper carousel">
+					<div class="swiper-wrapper">
+						{% for item in paragraph.field_partner_image %}
+							{% set image_entity = item.entity %}
+							{% set media_url = image_entity.field_media_image.entity.uri.value %}
+							<div class="partner-item swiper-slide">
+								<img src="{{ file_url(media_url) }}" alt="partner">
+							</div>
+						{% endfor %}
+					</div>
+					<div class="swiper-nav">
+						<div class="swiper-pagination"></div>
+						<div class="swiper-button-prev"></div>
+						<div class="swiper-button-next"></div>
+					</div>
+				</div>
+			</div>
+		</section>
+	{% endif %}
+
+	{% if paragraph.bundle() == 'webform_paragraph' %}
+		{% if paragraph.field_webform.target_id == "get_in_touch_clinical" %}
+			<section class="contact-form-block">
+				<div class="container flex-column">
+					{% if paragraph.field_webform_title is not empty %}
+						<h3>{{ paragraph.field_webform_title.value }}</h3>
+					{% endif %}
+					{% if paragraph.field_webform_description is not empty %}
+						{{ paragraph.field_webform_description.value|raw }}
+					{% endif %}
+					{{ drupal_entity('webform', 'get_in_touch_clinical') }}
+				</div>
+			</section>
+
+		{% endif %}
+
+		{% if paragraph.field_webform.target_id == "get_in_touch_ves" %}
+			<section id="{{ paragraph.field_section_id.value }}" class="image-text-block get-in-touch">
+				<div class="container flex-start-space-between">
+					<div class="text-block-content flex-column-start">
+						{% if paragraph.field_webform_title is not empty %}
+							<h3>{{ paragraph.field_webform_title.value }}</h3>
+						{% endif %}
+						{% if paragraph.field_webform_description is not empty %}
+							{{ paragraph.field_webform_description.value|raw }}
+						{% endif %}
+					</div>
+					<div class="quick-contact-form">
+						{{ drupal_entity('webform', 'get_in_touch_ves') }}
+					</div>
+				</div>
+			</section>
+		{% endif %}
+
+		{% if paragraph.field_webform.target_id == "get_in_touch_to_partner_with_us" %}
+			<section id="{{ paragraph.field_section_id.value }}" class="image-text-block get-in-touch request-form">
+				<div class="container flex-column">
+					{% if paragraph.field_webform_title is not empty %}
+						<h3>{{ paragraph.field_webform_title.value }}</h3>
+					{% endif %}
+					<div class="data-wrap flex-start-space-between">
+						<div class="text-block-content flex-column-start">
+							{% if paragraph.field_webform_description is not empty %}
+								{{ paragraph.field_webform_description.value|raw }}
+							{% endif %}
+						</div>
+						<div class="quick-contact-form">
+							{{ drupal_entity('webform', 'get_in_touch_to_partner_with_us') }}
+						</div>
+					</div>
+				</div>
+			</section>
+		{% endif %}
+
+		{% if paragraph.field_webform.target_id == "referral_form" %}
+			<section id="{{ paragraph.field_section_id.value }}" class="contact-form-block appointment-form-block referral-form-block">
+				<div class="container flex-column-start">
+					<h3>Or complete a referral form online</h3>
+					<div class="complete-referral-btn btn btn-primary">Complete online referral form</div>
+					<div class="steppers flex referral-step-section" style="display:none;">
+						<span class="btn btn-primary">Stage 1</span>
+						<span class="btn btn-primary">Stage 2</span>
+						<span class="btn btn-primary">Stage 3</span>
+					</div>
+					<div class="referral-form-section" style="display:none;">
+						{{ drupal_entity('webform', 'referral_form') }}
+					</div>
+
+				</div>
+			</section>
+		{% endif %}
+
+		{% if paragraph.field_webform.target_id == "already_got_a_referral_form" %}
+			<section id="{{ paragraph.field_section_id.value }}" class="referral-upload-block">
+				<div class="container flex-column-start">
+					{% if paragraph.field_webform_title is not empty %}
+						<h3>{{ paragraph.field_webform_title.value }}</h3>
+					{% endif %}
+					{% if paragraph.field_webform_description is not empty %}
+						{{ paragraph.field_webform_description.value|raw }}
+					{% endif %}
+					{{ drupal_entity('webform', 'already_got_a_referral_form') }}
+				</div>
+			</section>
+		{% endif %}
+
+		{% if paragraph.field_webform.target_id == "online_appointment_form" %}
+			<section id="{{ paragraph.field_section_id.value }}" class="contact-form-block appointment-form-block">
+				<div class="container flex-column">
+					{% if paragraph.field_webform_title is not empty %}
+						<h3>{{ paragraph.field_webform_title.value }}</h3>
+					{% endif %}
+					{% if paragraph.field_webform_description is not empty %}
+						{{ paragraph.field_webform_description.value|raw }}
+					{% endif %}
+
+					{{ drupal_entity('webform', 'online_appointment_form') }}
+
+				</div>
+			</section>
+		{% endif %}
+
+		{% if paragraph.field_webform.target_id == "clinical_eye_webinar" %}
+			<section id="{{ paragraph.field_section_id.value }}" class="image-text-block get-in-touch request-form">
+				<div class="container flex-column">
+					{% if paragraph.field_webform_title is not empty %}
+						<h3>{{ paragraph.field_webform_title.value }}</h3>
+					{% endif %}
+					<div class="data-wrap flex-start-space-between">
+						<div class="text-block-content flex-column-start">
+							{% if paragraph.field_webform_description is not empty %}
+								{{ paragraph.field_webform_description.value|raw }}
+							{% endif %}
+						</div>
+						<div class="quick-contact-form">
+							{{ drupal_entity('webform', 'clinical_eye_webinar') }}
+						</div>
+					</div>
+				</div>
+			</section>
+		{% endif %}
+
+	{% endif %}
+{% endfor %}

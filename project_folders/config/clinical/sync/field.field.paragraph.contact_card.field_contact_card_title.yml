@@ -1,0 +1,19 @@
+uuid: 76698ed7-6ab1-44d3-9e5c-799080842ae1
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_contact_card_title
+    - paragraphs.paragraphs_type.contact_card
+id: paragraph.contact_card.field_contact_card_title
+field_name: field_contact_card_title
+entity_type: paragraph
+bundle: contact_card
+label: 'Contact Card Title'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

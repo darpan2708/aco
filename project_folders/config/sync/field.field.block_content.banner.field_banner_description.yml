@@ -1,0 +1,26 @@
+uuid: 41cea4ac-854f-4310-9bd6-1bf9f7481e2d
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.banner
+    - field.storage.block_content.field_banner_description
+    - filter.format.basic_html
+    - filter.format.full_html
+  module:
+    - text
+id: block_content.banner.field_banner_description
+field_name: field_banner_description
+entity_type: block_content
+bundle: banner
+label: "Banner Description\t"
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats:
+    - basic_html
+    - full_html
+field_type: text_long

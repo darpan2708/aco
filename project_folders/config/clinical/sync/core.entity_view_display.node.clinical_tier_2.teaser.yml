@@ -1,0 +1,28 @@
+uuid: 63e5a344-5cab-4af1-84d5-962cf740b8ca
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.clinical_tier_2.field_locations
+    - field.field.node.clinical_tier_2.field_meta_tag
+    - field.field.node.clinical_tier_2.field_page_type
+    - field.field.node.clinical_tier_2.field_tier_2_blocks
+    - node.type.clinical_tier_2
+  module:
+    - user
+id: node.clinical_tier_2.teaser
+targetEntityType: node
+bundle: clinical_tier_2
+mode: teaser
+content:
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  field_locations: true
+  field_meta_tag: true
+  field_page_type: true
+  field_tier_2_blocks: true

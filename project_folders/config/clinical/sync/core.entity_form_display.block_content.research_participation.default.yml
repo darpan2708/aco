@@ -1,0 +1,41 @@
+uuid: 77484914-710e-42e6-ad59-4c1d0eb39524
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.research_participation
+    - field.field.block_content.research_participation.field_participate_cta_link
+    - field.field.block_content.research_participation.field_participate_cta_title
+  module:
+    - link
+    - text
+id: block_content.research_participation.default
+targetEntityType: block_content
+bundle: research_participation
+mode: default
+content:
+  field_participate_cta_link:
+    type: link_default
+    weight: 2
+    region: content
+    settings:
+      placeholder_url: ''
+      placeholder_title: ''
+    third_party_settings: {  }
+  field_participate_cta_title:
+    type: text_textarea
+    weight: 1
+    region: content
+    settings:
+      rows: 5
+      placeholder: ''
+    third_party_settings: {  }
+  info:
+    type: string_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+hidden: {  }

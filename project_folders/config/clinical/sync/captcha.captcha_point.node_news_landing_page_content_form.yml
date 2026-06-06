@@ -1,0 +1,7 @@
+uuid: 362cbc04-7b31-4f3d-9507-c9794fcf058d
+langcode: en
+status: false
+dependencies: {  }
+formId: node_news_landing_page_content_form
+captchaType: default
+label: node_news_landing_page_content_form

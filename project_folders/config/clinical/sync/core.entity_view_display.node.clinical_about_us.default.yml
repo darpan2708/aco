@@ -1,0 +1,70 @@
+uuid: 77cce027-adcf-4cd7-8c51-33c5cddd300c
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.clinical_about_us.field_about_us_cta
+    - field.field.node.clinical_about_us.field_benefits_title_description
+    - field.field.node.clinical_about_us.field_image_block
+    - field.field.node.clinical_about_us.field_image_desc_block
+    - field.field.node.clinical_about_us.field_paragraph_banner
+    - node.type.clinical_about_us
+  module:
+    - entity_reference_revisions
+    - user
+id: node.clinical_about_us.default
+targetEntityType: node
+bundle: clinical_about_us
+mode: default
+content:
+  field_about_us_cta:
+    type: entity_reference_revisions_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 103
+    region: content
+  field_benefits_title_description:
+    type: entity_reference_revisions_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 103
+    region: content
+  field_image_block:
+    type: entity_reference_revisions_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 105
+    region: content
+  field_image_desc_block:
+    type: entity_reference_revisions_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 108
+    region: content
+  field_paragraph_banner:
+    type: entity_reference_revisions_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 107
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden: {  }

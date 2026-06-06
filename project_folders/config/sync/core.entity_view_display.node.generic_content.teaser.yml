@@ -1,0 +1,30 @@
+uuid: dad6b0aa-3c79-4651-bda4-4494b8c748c7
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.generic_content.field_banner_img
+    - field.field.node.generic_content.field_body_reference
+    - field.field.node.generic_content.field_description
+    - field.field.node.generic_content.field_meta_tag
+    - field.field.node.generic_content.field_sub_title
+    - node.type.generic_content
+  module:
+    - user
+id: node.generic_content.teaser
+targetEntityType: node
+bundle: generic_content
+mode: teaser
+content:
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  field_banner_img: true
+  field_body_reference: true
+  field_description: true
+  field_meta_tag: true
+  field_sub_title: true

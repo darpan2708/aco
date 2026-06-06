@@ -1,0 +1,40 @@
+uuid: cf451c62-841c-4708-8d55-758d9081f3fc
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.outreach_page.field_image_blocks
+    - field.field.node.outreach_page.field_paragraph_banner
+    - node.type.outreach_page
+  module:
+    - entity_reference_revisions
+    - user
+id: node.outreach_page.default
+targetEntityType: node
+bundle: outreach_page
+mode: default
+content:
+  field_image_blocks:
+    type: entity_reference_revisions_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 103
+    region: content
+  field_paragraph_banner:
+    type: entity_reference_revisions_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 107
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden: {  }

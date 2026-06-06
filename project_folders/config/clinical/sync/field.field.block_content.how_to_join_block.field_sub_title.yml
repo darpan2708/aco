@@ -1,0 +1,19 @@
+uuid: 53751912-3060-4dab-a5f6-f4af0cb29cc6
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.how_to_join_block
+    - field.storage.block_content.field_sub_title
+id: block_content.how_to_join_block.field_sub_title
+field_name: field_sub_title
+entity_type: block_content
+bundle: how_to_join_block
+label: 'Sub Title'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

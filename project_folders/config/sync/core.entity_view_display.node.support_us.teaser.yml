@@ -1,0 +1,33 @@
+uuid: ab4c8f8d-92cd-43ae-ad02-cb41aff12bf9
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.support_us.field_banner_frame_color
+    - field.field.node.support_us.field_meta_tag
+    - field.field.node.support_us.field_related_news
+    - field.field.node.support_us.field_support_helps_section
+    - field.field.node.support_us.field_support_us_banner
+    - field.field.node.support_us.field_support_us_paragraph
+    - node.type.support_us
+  module:
+    - user
+id: node.support_us.teaser
+targetEntityType: node
+bundle: support_us
+mode: teaser
+content:
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  field_banner_frame_color: true
+  field_meta_tag: true
+  field_patient_stories: true
+  field_related_news: true
+  field_support_helps_section: true
+  field_support_us_banner: true
+  field_support_us_paragraph: true

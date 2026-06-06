@@ -1,0 +1,26 @@
+uuid: 0dc23943-166f-4aef-ad11-0af98522e75d
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_parking
+    - filter.format.basic_html
+    - filter.format.full_html
+    - paragraphs.paragraphs_type.getting_here_block
+  module:
+    - text
+id: paragraph.getting_here_block.field_parking
+field_name: field_parking
+entity_type: paragraph
+bundle: getting_here_block
+label: Parking
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats:
+    - basic_html
+    - full_html
+field_type: text_long

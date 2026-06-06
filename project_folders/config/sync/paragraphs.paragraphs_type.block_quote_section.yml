@@ -1,0 +1,10 @@
+uuid: b1059812-0b87-4bdf-98a3-98e2034e9066
+langcode: en
+status: true
+dependencies: {  }
+id: block_quote_section
+label: 'Block Quote Section'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

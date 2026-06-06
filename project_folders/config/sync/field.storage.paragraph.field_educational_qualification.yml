@@ -1,0 +1,20 @@
+uuid: 4effdab5-a488-4486-a21a-0d95056c81ba
+langcode: en
+status: true
+dependencies:
+  module:
+    - paragraphs
+    - taxonomy
+id: paragraph.field_educational_qualification
+field_name: field_educational_qualification
+entity_type: paragraph
+type: entity_reference
+settings:
+  target_type: taxonomy_term
+module: core
+locked: false
+cardinality: -1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

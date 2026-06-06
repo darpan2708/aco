@@ -1,0 +1,18 @@
+uuid: 1a6de642-f8e8-46b6-8cb5-36c55faa793c
+langcode: en
+status: true
+dependencies:
+  module:
+    - menu_ui
+third_party_settings:
+  menu_ui:
+    available_menus:
+      - main
+    parent: 'main:'
+name: 'Reports and Policies'
+type: reports_and_policies
+description: null
+help: null
+new_revision: true
+preview_mode: 1
+display_submitted: true

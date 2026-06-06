@@ -1,0 +1,23 @@
+uuid: 22203e49-b708-4605-819b-706feb52510a
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.how_to_join_block
+    - field.storage.block_content.field_link
+  module:
+    - link
+id: block_content.how_to_join_block.field_link
+field_name: field_link
+entity_type: block_content
+bundle: how_to_join_block
+label: Link
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  title: 1
+  link_type: 17
+field_type: link

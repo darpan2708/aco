@@ -1,0 +1,64 @@
+<section class="course-search-block news-search-block">
+	<div class="container flex-column">
+		<div class="logo-wrap flex-center-center">
+			{{ drupal_view('institute_logo', 'institute_logo') }}
+		</div>
+
+
+		<h1 class="heading64 text-center">Research Projects</h1>
+
+
+		<div class="search-filters">
+
+			<div class="form-group">
+				{{ form.title }}
+			</div>
+			<div class="form-group">
+				{{ form.field_research_status_target_id }}
+			</div>
+			<div class="form-group">
+				{{ form.field_research_target_id }}
+			</div>
+			<div class="form-group">
+				{{ form.field_researcher_target_id }}
+			</div>
+			<div class="form-group">
+				{{ form.actions }}
+			</div>
+		</div>
+	</div>
+</section>
+
+<section class="course-search-block news-search-block">
+	<div id="search-keyword" class="container flex-column">
+		<h2 id="search_heading_news" class="heading30 "></h2>
+		<div class="category-only text-center flex-column">
+			<p id="category_paragraph"></p>
+		</div>
+	</div>
+</section>
+
+<div class="middle-block">
+	{{ drupal_menu('research-block-menu') }}
+</div>
+
+
+<section class="courses-collection-block">
+	<div class="container">
+		<div class="collection-filters flex-center-space-between">
+			<div class="filters-left flex">
+
+				{{form.field_research_status_target_id_1}}
+
+			</div>
+			<div class="filters-right">
+
+				{{form.sort_bef_combine}}
+
+			</div>
+		</div>
+
+
+		{{form.items_per_page}}
+
+		{{pager}}

@@ -1,0 +1,7 @@
+uuid: 21e19506-ef58-4b87-99fd-547184518787
+langcode: en
+status: false
+dependencies: {  }
+formId: node_generic_content_form
+captchaType: default
+label: node_generic_content_form

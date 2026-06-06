@@ -1,0 +1,19 @@
+uuid: ace9089c-32b0-46ca-9d33-acce8ccae01f
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_body_subtitle
+    - paragraphs.paragraphs_type.pdf
+id: paragraph.pdf.field_body_subtitle
+field_name: field_body_subtitle
+entity_type: paragraph
+bundle: pdf
+label: 'PDF Link Text '
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

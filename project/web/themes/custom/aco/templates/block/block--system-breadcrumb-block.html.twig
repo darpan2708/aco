@@ -1,0 +1,21 @@
+{% if content['#links'] %}
+<section class="breadcrumbs">
+    <ul class="container flex">
+        {% for item in content['#links'] %}
+            {% if item.text|trim is not empty %} 
+                <li>
+                    {% if loop.last %}
+                        <span>{{ item.text }}</span> 
+                    {% elseif item.url|render|trim is not empty %}
+                        <a href="{{ item.url }}">{{ item.text }}</a>
+                    {% else %}
+                        <span>{{ item.text }}</span> 
+                    {% endif %}
+                </li>
+            {% endif %}
+        {% endfor %}
+    </ul>
+</section>
+{% endif %}
+
+

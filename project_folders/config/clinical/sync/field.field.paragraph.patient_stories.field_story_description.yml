@@ -1,0 +1,26 @@
+uuid: 4925b581-fb1b-4b75-ad10-93b8cc4e412a
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_story_description
+    - filter.format.basic_html
+    - filter.format.full_html
+    - paragraphs.paragraphs_type.patient_stories
+  module:
+    - text
+id: paragraph.patient_stories.field_story_description
+field_name: field_story_description
+entity_type: paragraph
+bundle: patient_stories
+label: 'Story Description'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats:
+    - basic_html
+    - full_html
+field_type: text_long

@@ -1,0 +1,111 @@
+@use "fonts";
+// @import url(https://use.typekit.net/okv6tpx.css);
+
+$color-white: #FFFFFF;
+// $color-background-primary: #F5FAFB;
+$color-background-primary: #FFFFFF;
+$color-background-secondary: #253255;
+$color-background-tertiary: #001E2F;
+$color-accent-primary: #1AB2BF;
+$color-accent-secondary: #004C6E;
+$color-accent-tertiary: #E83854;
+$color-accent-material-green: #3E6C15;
+$color-accent-material-green-light: #9CC21C;
+$color-accent-material-orange: #D89645;
+$color-accent-material-yellow: #F5C22E;
+$color-accent-material-red: #B71C35;
+// $color-accent-material-blue: #1AB2BF;
+$color-text: #171D1E;
+$color-text-seconday: #00272A;
+$color-text-button: #242F40;
+// $font-heading: 'Source Sans Pro';
+$font-heading: 'Avenir';
+$font-basic: 'Avenir';
+
+
+$heading64: (
+    font-family: $font-heading,
+    font-size: clamp(32px, 7vw, 64px),
+    font-style: normal,
+    font-weight: 900,
+    line-height: normal
+);
+
+$heading42: (
+    font-family: $font-heading,
+    font-size: clamp(20px, 3vw, 42px),
+    font-style: normal,
+    font-weight: 800,
+    line-height: 130%
+);
+
+$heading40: (
+    font-family: $font-heading,
+    font-size: clamp(20px, 3vw, 40px),
+    font-weight: 300,
+    line-height: 140%,
+    letter-spacing: 0.5px
+);
+
+$heading32: (
+    font-family: $font-heading,
+    font-size: clamp(20px, 3vw, 32px),
+    font-style: normal,
+    font-weight: 800,
+    line-height: 130%
+);
+
+$heading24: (
+    font-family: $font-heading,
+    font-size: clamp(20px, 3vw, 24px),
+    font-style: normal,
+    font-weight: 500,
+    line-height: 120%
+);
+
+$heading20: (
+    font-family: $font-heading,
+    font-size: clamp(16px, 3vw, 20px),
+    font-weight: 400,
+    line-height: 150%
+);
+
+$heading16: (
+    font-family: $font-heading,
+    font-size: clamp(12px, 5vw, 16px),
+    font-weight: 400,
+    line-height: 150%
+);
+
+
+@mixin small-phone {
+    @media (max-width: 320px) { @content; }
+}
+@mixin phone-portrait {
+    @media (max-width: 600px) { @content; }
+}
+@mixin phone {
+    @media (max-width: 767px) { @content; }
+}
+@mixin tablet-portrait {
+    @media (max-width: 768px) { @content; }
+}
+@mixin tablet-landscape {
+    @media (max-width: 992px) { @content; }
+}
+@mixin desktop-small {
+    @media (max-width: 1024px) { @content; }
+}
+@mixin desktop {
+    @media (max-width: 1200px) { @content; }
+}
+@mixin desktop-lg {
+    @media (max-width: 1300px) { @content; }
+}
+@mixin desktop-xl {
+    @media (max-width: 1600px) { @content; }
+}
+@mixin big-desktop {
+    @media (min-width: 1600px) { @content; }
+}
+

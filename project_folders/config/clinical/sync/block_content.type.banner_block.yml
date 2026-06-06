@@ -1,0 +1,8 @@
+uuid: 5c99ccfc-23d2-40c5-aafb-628be587083d
+langcode: en
+status: true
+dependencies: {  }
+id: banner_block
+label: 'Banner Block'
+revision: false
+description: null

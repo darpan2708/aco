@@ -1,0 +1,8 @@
+uuid: e70e3e53-8380-4d29-9fdf-dd9a3561d45a
+langcode: en
+status: true
+dependencies: {  }
+id: quick-links-2
+label: "Quick Links\t2"
+description: ''
+locked: false

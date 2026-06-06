@@ -1,0 +1,25 @@
+uuid: 9aa6994d-d086-488f-b496-468a69bd78f6
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:main_menu_block:bf90dfbc-a380-42ed-a882-35c59ec2431b'
+  module:
+    - block_content
+  theme:
+    - aco
+id: aco_mainheaderblock
+theme: aco
+region: header
+weight: 0
+provider: null
+plugin: 'block_content:bf90dfbc-a380-42ed-a882-35c59ec2431b'
+settings:
+  id: 'block_content:bf90dfbc-a380-42ed-a882-35c59ec2431b'
+  label: 'Main Header Block'
+  label_display: visible
+  provider: block_content
+  status: true
+  info: ''
+  view_mode: full
+visibility: {  }

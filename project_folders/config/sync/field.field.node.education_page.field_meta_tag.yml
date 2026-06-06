@@ -1,0 +1,21 @@
+uuid: dfb8b239-52af-48a3-bfc4-45b1b69d52b5
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_meta_tag
+    - node.type.education_page
+  module:
+    - metatag
+id: node.education_page.field_meta_tag
+field_name: field_meta_tag
+entity_type: node
+bundle: education_page
+label: 'Meta Tag'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: metatag

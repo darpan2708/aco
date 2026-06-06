@@ -1,0 +1,19 @@
+uuid: 2c951eac-af19-4f5d-902c-2363ef1766f8
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.footer_3
+    - field.storage.block_content.field_footer_3_text_1
+id: block_content.footer_3.field_footer_3_text_1
+field_name: field_footer_3_text_1
+entity_type: block_content
+bundle: footer_3
+label: 'Footer 3 Text 1'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

@@ -1,0 +1,19 @@
+uuid: bad2db75-25ef-4311-979a-402e13ea1ec7
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_location_section_title
+    - paragraphs.paragraphs_type.locations
+id: paragraph.locations.field_location_section_title
+field_name: field_location_section_title
+entity_type: paragraph
+bundle: locations
+label: 'Location Section Title'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

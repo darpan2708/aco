@@ -1,0 +1,30 @@
+uuid: 8708657b-f74e-45b3-9aca-e5a484e2ab02
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.location_new.field_location_
+    - node.type.location_new
+  module:
+    - entity_reference_revisions
+    - user
+id: node.location_new.default
+targetEntityType: node
+bundle: location_new
+mode: default
+content:
+  field_location_:
+    type: entity_reference_revisions_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 101
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden: {  }

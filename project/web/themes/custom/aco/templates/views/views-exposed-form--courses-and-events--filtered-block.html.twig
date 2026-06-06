@@ -1,0 +1,29 @@
+<div class="middle-block">
+	{{ drupal_menu('courses-block-menu') }}
+</div>
+
+
+<section class="courses-collection-block">
+	<div class="container">
+		<h2 class="heading64">Upcoming Courses and Events</h2>
+
+		<div class="collection-filters flex-center-space-between">
+			<div class="filters-left flex">
+
+				{{form.field_course_type_target_id}}
+				{{form.field_published_date_value_wrapper}}
+
+			</div>
+			<div class="filters-right">
+
+				{{form.field_published_date_value_1}}
+
+			</div>
+		</div>
+
+
+		{{form.items_per_page}}
+
+		{{form.actions}}
+
+		{{pager}}

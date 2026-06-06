@@ -1,0 +1,300 @@
+{#
+/**
+ * @file
+ * Default theme implementation to display a node.
+ *
+ * Available variables:
+ * - node: The node entity with limited access to object properties and methods.
+ *   Only method names starting with "get", "has", or "is" and a few common
+ *   methods such as "id", "label", and "bundle" are available. For example:
+ *   - node.getCreatedTime() will return the node creation timestamp.
+ *   - node.hasField('field_example') returns TRUE if the node bundle includes
+ *     field_example. (This does not indicate the presence of a value in this
+ *     field.)
+ *   - node.isPublished() will return whether the node is published or not.
+ *   Calling other methods, such as node.delete(), will result in an exception.
+ *   See \Drupal\node\Entity\Node for a full list of public properties and
+ *   methods for the node object.
+ * - label: (optional) The title of the node.
+ * - content: All node items. Use {{ content }} to print them all,
+ *   or print a subset such as {{ content.field_example }}. Use
+ *   {{ content|without('field_example') }} to temporarily suppress the printing
+ *   of a given child element.
+ * - author_picture: The node author user entity, rendered using the "compact"
+ *   view mode.
+ * - metadata: Metadata for this node.
+ * - date: (optional) Themed creation date field.
+ * - author_name: (optional) Themed author name field.
+ * - url: Direct URL of the current node.
+ * - display_submitted: Whether submission information should be displayed.
+ * - attributes: HTML attributes for the containing element.
+ *   The attributes.class element may contain one or more of the following
+ *   classes:
+ *   - node: The current template type (also known as a "theming hook").
+ *   - node--type-[type]: The current node type. For example, if the node is an
+ *     "Article" it would result in "node--type-article". Note that the machine
+ *     name will often be in a short form of the human readable label.
+ *   - node--view-mode-[view_mode]: The View Mode of the node; for example, a
+ *     teaser would result in: "node--view-mode-teaser", and
+ *     full: "node--view-mode-full".
+ *   The following are controlled through the node publishing options.
+ *   - node--promoted: Appears on nodes promoted to the front page.
+ *   - node--sticky: Appears on nodes ordered above other non-sticky nodes in
+ *     teaser listings.
+ *   - node--unpublished: Appears on unpublished nodes visible only to site
+ *     admins.
+ * - title_attributes: Same as attributes, except applied to the main title
+ *   tag that appears in the template.
+ * - content_attributes: Same as attributes, except applied to the main
+ *   content tag that appears in the template.
+ * - author_attributes: Same as attributes, except applied to the author of
+ *   the node tag that appears in the template.
+ * - title_prefix: Additional output populated by modules, intended to be
+ *   displayed in front of the main title tag that appears in the template.
+ * - title_suffix: Additional output populated by modules, intended to be
+ *   displayed after the main title tag that appears in the template.
+ * - view_mode: View mode; for example, "teaser" or "full".
+ * - teaser: Flag for the teaser state. Will be true if view_mode is 'teaser'.
+ * - page: Flag for the full page state. Will be true if view_mode is 'full'.
+ * - readmore: Flag for more state. Will be true if the teaser content of the
+ *   node cannot hold the main body content.
+ * - logged_in: Flag for authenticated user status. Will be true when the
+ *   current user is a logged-in member.
+ * - is_admin: Flag for admin user status. Will be true when the current user
+ *   is an administrator.
+ *
+ * @see template_preprocess_node()
+ *
+ * @ingroup themeable
+ */
+#}
+
+
+<main>
+	<section class="homepage-hero-block">
+		<div class="container flex-center-space-between">
+			<div class="hero-text flex-column">
+				<div id="home-course-search">
+					{{ drupal_view('courses_and_events', 'home_search') }}
+				</div>
+
+				{% set banner_entity = node.field_paragraph_banner.entity %}
+				<h1 class="heading52">{{banner_entity.field_title.value}}</h1>
+			</div>
+			<div class="hero-image frame frame-right frame-large {{node.field_banner_frame_color.value}}">
+				<div class="image-wrap">
+					{% set image_entity = banner_entity.field_image.entity %}
+					{% set media_entity = image_entity.field_media_image.entity %}
+
+					<img src="{{file_url(media_entity.uri.value)}}" alt="Hero Image">
+				</div>
+			</div>
+		</div>
+	</section>
+
+
+	<section class="help-block flex-column flex-center">
+		{% set sites_block = node.field_sites_block.entity %}
+		<h3 class="heading30">{{sites_block.field_help_block_title.value}}</h3>
+		<div class="container flex-center">
+			<div class="help-card help-card-left text-center flex-column-center">
+				{% set image_entity1 = sites_block.field_section_1_image.entity %}
+				{% set media_entity1 = image_entity1.field_media_image.entity %}
+				<img src="{{file_url(media_entity1.uri.value)}}" alt="ACO EYE">
+				{{sites_block.field_section_1_description.value|raw}}
+				{% set sites_block1_url = sites_block.field_section_1_link.uri|split(':')[1] %}
+
+				<a href="{{sites_block.field_section_1_link.0.url}}" class="btn btn-primary">{{sites_block.field_section_1_link.title}}</a>
+			</div>
+			<div class="help-card help-card-right text-center flex-column-center">
+				{% set image_entity2 = sites_block.field_section_2_image.entity %}
+				{% set media_entity2 = image_entity2.field_media_image.entity %}
+				<img src="{{file_url(media_entity2.uri.value)}}" alt="ACO Logo">
+				{{sites_block.field_section_2_description.value|raw}}
+				<span>You are here!</span>
+			</div>
+		</div>
+	</section>
+
+	<section class="general-text-block">
+		<div class="container text-center flex-column">
+			<h2 class="heading64">Explore the ACO</h2>
+		</div>
+	</section>
+
+	<section class="page-cards-block">
+		<div class="container flex-column">
+			<div class="page-cards-wrap flex-start-center flex-wrap">
+
+				{% for item in node.field_benefits_blocks %}
+					{% set benefitsblocks = item.entity %}
+
+					<a href="{{benefitsblocks.field_link.0.url}}" class="page-card-item flex-column-start">
+						{% if benefitsblocks.field_image is not empty %}
+							{% set discover_entity_image = benefitsblocks.field_image.entity %}
+							{% set discover_media_entity = discover_entity_image.field_media_image.entity %}
+							<div class="image-wrap">
+								<img src="{{ file_url(discover_media_entity.uri.value) }}" alt="">
+							</div>
+						{% endif %}
+
+						<h4 class="heading25">{{ benefitsblocks.field_title.value }}</h4>
+						{% set benefitsblocks_url = benefitsblocks.field_link.uri|split(':')[1] %}
+
+						<span class="more-link">{{ benefitsblocks.field_link.title }}</span>
+					</a>
+					<!-- page-card-item -->
+				{% endfor %}
+			</div>
+		</div>
+	</section>
+
+{# --------------------------------------- Upcoming Courses and Events -------------------------------------#}
+
+	{{ drupal_view('courses_and_events', 'upcoming_events') }}
+
+
+	<section class="cta-block ac-primary">
+		<div class="container flex-column-center text-center">
+			{% set aco_block = node.field_quick_links.entity %}
+			<h3 class="heading40">{{aco_block.field_title.value}}</h3>
+			{% set aco_block_url = aco_block.field_link.uri|split(':')[1] %}
+
+			<a href="{{aco_block.field_link.0.url}}" class="btn btn-primary">{{aco_block.field_link.title}}</a>
+		</div>
+	</section>
+
+
+	{# <section class="media-block-with-text">
+					<div class="container flex-center-space-between">
+						<div class="media-block-content flex-column-start">
+							{% set video_block = node.field_video_section.entity %}
+							<h2 class="heading64">{{video_block.field_title.value}}</h2>
+							{% if video_block.field_description.value is not empty %}
+								{{ video_block.field_description.value|raw }}
+							{% endif %}
+							{% set video_block_url = video_block.field_link.uri|split(':')[1] %}
+		
+							<a href="{{video_block.field_link.0.url}}" class="btn btn-primary">{{video_block.field_link.title}}</a>
+						</div>
+						<div class="media-wrap">
+							{% set video_entity = video_block.field_image.entity %}
+							{% set media_video_entity = video_entity.field_media_video_file.entity %}
+							<iframe width="100%" height="100%" src="{{file_url(media_video_entity.uri.value)}}" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+						</div>
+					</div>
+				</section> #}
+
+
+	{% set related_content_reference = node.field_slider_section %}
+	{% if related_content_reference|length > 0 %}
+		<section class="about-block">
+			<div class="container">
+				<div class="about-carousel swiper carousel nav-right">
+					<div class="swiper-wrapper">
+
+						{% for item in related_content_reference %}
+							{% set related_news = item.entity %}
+							{% if related_news %}
+								<div class="about-item swiper-slide flex-center">
+
+									{% set related_image_entity = related_news.field_image.entity %}
+									{% set related_media_entity = related_image_entity.field_media_image.entity %}
+									<img src="{{ file_url(related_media_entity.uri.value) }}" alt="image">
+
+									<div class="floating-content flex-column-start ac-primary">
+										<h3 class="heading64">{{related_news.field_title.value}}</h3>
+										{% if related_news.field_description.value %}
+											{% set description = related_news.field_description.value|striptags %}
+											{{ description|slice(0, 340)|raw }}
+											{% if description|length > 340 %}...
+											{% endif %}
+										{% endif %}
+
+
+										<a href="{{ related_news.field_link.0.url }}" class="btn btn-primary">{{related_news.field_link.title}}</a>
+									</div>
+								</div>
+								<!-- about-item -->
+							{% endif %}
+
+						{% endfor %}
+
+					</div>
+
+					<div class="swiper-pagination"></div>
+					<div class="swiper-nav">
+						<div class="swiper-button-prev"></div>
+						<div class="swiper-button-next"></div>
+					</div>
+				</div>
+			</div>
+		</section>
+	{% endif %}
+
+
+
+	<section class="image-text-block">
+		<div class="container flex-center-space-between">
+			<div class="text-block-content flex-column-start">
+				{% set image_block = node.field_image_block.entity %}
+				<h4 class="heading42">{{image_block.field_title.value}}</h4>
+				{% if image_block.field_description.value is not empty %}
+					{{image_block.field_description.value|raw}}
+				{% endif %}
+				{% set image_block_url = image_block.field_link.uri|split(':')[1] %}
+
+				<a href="{{image_block.field_link.0.url}}" class="btn btn-primary">{{image_block.field_link.title}}</a>
+			</div>
+			<div class="image-wrap">
+				{% set image_entity = image_block.field_image.entity %}
+				{% set media_entity = image_entity.field_media_image.entity %}
+				<img src="{{file_url(media_entity.uri.value)}}" alt="membership image">
+			</div>
+		</div>
+	</section>
+
+	<section class="memberships-block">
+		<div class="container flex-column-start">
+			{% set membership_block = node.field_membership_content.entity %}
+
+			<h2 class="heading64">{{membership_block.field_title.value}}</h2>
+			{% if membership_block.field_description.value is not empty %}
+				{{membership_block.field_description.value|raw}}
+			{% endif %}
+			<div class="memberships-carousel swiper carousel nav-left">
+				<div class="swiper-wrapper">
+
+					{% for item in membership_block.field_benefits_blocks %}
+						{%  set membership_card = item.entity %}
+						<a href="{{membership_card.field_link.0.url}}" class="membership-item swiper-slide">
+							{% set image_entity = membership_card.field_image.entity %}
+							{% set media_entity = image_entity.field_media_image.entity %}
+							<div class="image-wrap">
+								<img src="{{file_url(media_entity.uri.value)}}" alt="">
+							</div>
+							<div class="content-wrap flex-column-start">
+								<h4 class="heading25">{{membership_card.field_title.value}}</h4>
+								{% if membership_card.field_description.value is not empty %}
+									{{membership_card.field_description.value|raw}}
+								{% endif %}
+								{% set membership_block_url = membership_card.field_link.uri|split(':')[1] %}
+
+								<span class="more-link">{{membership_card.field_link.title}}</span>
+							</div>
+						</a>
+					{% endfor %}
+				</div>
+				<div class="swiper-pagination"></div>
+				<div class="swiper-nav">
+					<div class="swiper-button-prev"></div>
+					<div class="swiper-button-next"></div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	{{ drupal_view('news_view', 'home_news') }}
+
+
+</main>

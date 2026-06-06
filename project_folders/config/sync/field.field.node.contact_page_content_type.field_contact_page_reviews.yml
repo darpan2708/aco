@@ -1,0 +1,40 @@
+uuid: 96c48a24-d5e1-47c4-9422-dcceca87da63
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_contact_page_reviews
+    - node.type.contact_page_content_type
+    - paragraphs.paragraphs_type.reviews_slider
+  module:
+    - entity_reference_revisions
+id: node.contact_page_content_type.field_contact_page_reviews
+field_name: field_contact_page_reviews
+entity_type: node
+bundle: contact_page_content_type
+label: 'Contact Page Reviews'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      reviews_slider: reviews_slider
+    negate: 0
+    target_bundles_drag_drop:
+      banner_paragraph_type:
+        weight: 5
+        enabled: false
+      card_paragraph:
+        weight: 6
+        enabled: false
+      contact_listing_card:
+        weight: 7
+        enabled: false
+      reviews_slider:
+        weight: 8
+        enabled: true
+field_type: entity_reference_revisions

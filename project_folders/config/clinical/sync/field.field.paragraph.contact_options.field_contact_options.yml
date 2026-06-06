@@ -1,0 +1,21 @@
+uuid: ce2dd20d-2f3b-41db-ab9f-8757ec051959
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_contact_options
+    - paragraphs.paragraphs_type.contact_options
+  module:
+    - options
+id: paragraph.contact_options.field_contact_options
+field_name: field_contact_options
+entity_type: paragraph
+bundle: contact_options
+label: 'Contact Options'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

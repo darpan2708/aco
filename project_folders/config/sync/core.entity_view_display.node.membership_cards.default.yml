@@ -1,0 +1,56 @@
+uuid: d3476951-9c4d-4606-9618-d5dec52be8ee
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.membership_cards.field_benefits_blocks
+    - field.field.node.membership_cards.field_description
+    - field.field.node.membership_cards.field_meta_tag
+    - field.field.node.membership_cards.field_title
+    - node.type.membership_cards
+  module:
+    - entity_reference_revisions
+    - metatag
+    - text
+    - user
+id: node.membership_cards.default
+targetEntityType: node
+bundle: membership_cards
+mode: default
+content:
+  field_benefits_blocks:
+    type: entity_reference_revisions_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  field_description:
+    type: text_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 102
+    region: content
+  field_meta_tag:
+    type: metatag_empty_formatter
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 114
+    region: content
+  field_title:
+    type: basic_string
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 101
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden: {  }

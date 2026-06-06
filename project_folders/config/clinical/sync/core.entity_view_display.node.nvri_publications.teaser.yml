@@ -1,0 +1,20 @@
+uuid: fa4bec94-e0b4-433c-8f3a-200769fa0c8b
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - node.type.nvri_publications
+  module:
+    - user
+id: node.nvri_publications.teaser
+targetEntityType: node
+bundle: nvri_publications
+mode: teaser
+content:
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden: {  }

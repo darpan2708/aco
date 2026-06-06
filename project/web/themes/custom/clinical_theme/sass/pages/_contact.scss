@@ -1,0 +1,79 @@
+@use '../vars' as *;
+
+
+.contact-form-block {
+    .container {
+        gap: 12px;
+        padding: 30px 0;
+    }
+
+    form {
+        gap: 20px;
+    }
+}
+
+.form-container {
+    margin-top: 8px;
+    width: 100%;
+    gap: 24px;
+
+    [class*=part] {
+        width: 50%;
+        gap: 16px;
+    }
+
+    textarea {
+        height: 196px;
+    }
+
+    input {
+        &[type=search], &[type=text], &[type=tel], &[type=email], &:not([type=submit]) {
+            padding: 8px 10px 7.5px;
+        }
+    }
+}
+
+.phone, .email, .fax {
+    display: block;
+    padding-left: 38px;
+    line-height: 26px;
+}
+
+.phone {
+    background: url(../images/icon-phone.svg) no-repeat left center /26px;
+}
+
+.email {
+    background: url(../images/icon-envelope.svg) no-repeat left center /26px;
+}
+
+.fax {
+    background: url(../images/icon-print.svg) no-repeat left center /26px;
+}
+
+.contact-cards-wrap {
+    gap: 27px;
+    padding-top: 30px;
+    margin-top: 30px;
+    border-top: 1px solid #001E2F;
+}
+
+.contact-card {
+    border-radius: 5px;
+    background-color: #CAE6FF;
+    padding: 15px;
+    flex: 1;
+    transition: all 0.2s ease-in-out;
+
+    h6 {
+        margin-bottom: 12px;
+    }
+
+    &:hover {
+        box-shadow: 0 5px 3px 0 rgba(0,0,0,0.2);
+    }
+
+    a {
+        color: $color-text;
+    }
+}

@@ -1,0 +1,248 @@
+uuid: 6debe84e-671d-4559-beb6-cec5f8d58d4a
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.banner
+    - block_content.type.banner_block
+    - block_content.type.basic
+    - block_content.type.education_banner
+    - block_content.type.footer1
+    - block_content.type.footer_2
+    - block_content.type.footer_3
+    - block_content.type.help_block
+    - block_content.type.how_to_join_block
+    - block_content.type.location
+    - block_content.type.main_menu_block
+    - block_content.type.membership_block
+    - block_content.type.patient_stories
+    - block_content.type.research_participation
+    - block_content.type.webform_section
+    - filter.format.full_html
+    - filter.format.restricted_html
+    - media.type.audio
+    - media.type.document
+    - media.type.image
+    - media.type.remote_video
+    - media.type.video
+    - node.type.about_carrers_page_content_type
+    - node.type.about_us_professional
+    - node.type.article
+    - node.type.awards
+    - node.type.careers
+    - node.type.contact_page_content_type
+    - node.type.courses_and_events
+    - node.type.courses_and_events_landing_page
+    - node.type.education_page
+    - node.type.error_page
+    - node.type.events
+    - node.type.faqs
+    - node.type.generic_content
+    - node.type.generic_structure
+    - node.type.homepage_content_type
+    - node.type.image_block
+    - node.type.membership_cards
+    - node.type.membership_content_type
+    - node.type.news_content
+    - node.type.news_landing_page_content
+    - node.type.nvri_publications
+    - node.type.our_people
+    - node.type.page
+    - node.type.reports_and_policies
+    - node.type.research_article
+    - node.type.research_landing
+    - node.type.support_us
+    - node.type.testimonials
+    - node.type.webform
+    - taxonomy.vocabulary.tags
+  module:
+    - block_content
+    - comment
+    - contextual
+    - file
+    - filter
+    - media
+    - node
+    - path
+    - system
+    - taxonomy
+    - toolbar
+_core:
+  default_config_hash: e_wG1u7SrGaJbY2-Szgbgl-c8T3kdirU3uTNq2c_QJQ
+id: content_editor
+label: 'Content editor'
+weight: 2
+is_admin: false
+permissions:
+  - 'access administration pages'
+  - 'access block library'
+  - 'access content overview'
+  - 'access contextual links'
+  - 'access files overview'
+  - 'access media overview'
+  - 'access toolbar'
+  - 'administer menu'
+  - 'create about_carrers_page_content_type content'
+  - 'create about_us_professional content'
+  - 'create article content'
+  - 'create audio media'
+  - 'create awards content'
+  - 'create banner block content'
+  - 'create banner_block block content'
+  - 'create basic block content'
+  - 'create careers content'
+  - 'create contact_page_content_type content'
+  - 'create courses_and_events content'
+  - 'create courses_and_events_landing_page content'
+  - 'create document media'
+  - 'create education_banner block content'
+  - 'create education_page content'
+  - 'create error_page content'
+  - 'create events content'
+  - 'create faqs content'
+  - 'create footer1 block content'
+  - 'create footer_2 block content'
+  - 'create footer_3 block content'
+  - 'create generic_content content'
+  - 'create generic_structure content'
+  - 'create help_block block content'
+  - 'create homepage_content_type content'
+  - 'create how_to_join_block block content'
+  - 'create image media'
+  - 'create image_block content'
+  - 'create location block content'
+  - 'create main_menu_block block content'
+  - 'create media'
+  - 'create membership_block block content'
+  - 'create membership_cards content'
+  - 'create membership_content_type content'
+  - 'create news_content content'
+  - 'create news_landing_page_content content'
+  - 'create nvri_publications content'
+  - 'create our_people content'
+  - 'create page content'
+  - 'create patient_stories block content'
+  - 'create remote_video media'
+  - 'create reports_and_policies content'
+  - 'create research_article content'
+  - 'create research_landing content'
+  - 'create research_participation block content'
+  - 'create support_us content'
+  - 'create terms in tags'
+  - 'create testimonials content'
+  - 'create url aliases'
+  - 'create video media'
+  - 'create webform content'
+  - 'create webform_section block content'
+  - 'delete any news_content content'
+  - 'delete any video media'
+  - 'delete article revisions'
+  - 'delete own article content'
+  - 'delete own audio media'
+  - 'delete own document media'
+  - 'delete own files'
+  - 'delete own image media'
+  - 'delete own news_content content'
+  - 'delete own page content'
+  - 'delete own remote_video media'
+  - 'delete own video media'
+  - 'delete page revisions'
+  - 'edit any about_carrers_page_content_type content'
+  - 'edit any about_us_professional content'
+  - 'edit any article content'
+  - 'edit any audio media'
+  - 'edit any awards content'
+  - 'edit any banner block content'
+  - 'edit any banner_block block content'
+  - 'edit any basic block content'
+  - 'edit any careers content'
+  - 'edit any contact_page_content_type content'
+  - 'edit any courses_and_events content'
+  - 'edit any courses_and_events_landing_page content'
+  - 'edit any document media'
+  - 'edit any education_banner block content'
+  - 'edit any education_page content'
+  - 'edit any error_page content'
+  - 'edit any events content'
+  - 'edit any faqs content'
+  - 'edit any footer1 block content'
+  - 'edit any footer_2 block content'
+  - 'edit any footer_3 block content'
+  - 'edit any generic_content content'
+  - 'edit any generic_structure content'
+  - 'edit any help_block block content'
+  - 'edit any homepage_content_type content'
+  - 'edit any how_to_join_block block content'
+  - 'edit any image media'
+  - 'edit any image_block content'
+  - 'edit any location block content'
+  - 'edit any main_menu_block block content'
+  - 'edit any membership_block block content'
+  - 'edit any membership_cards content'
+  - 'edit any membership_content_type content'
+  - 'edit any news_content content'
+  - 'edit any news_landing_page_content content'
+  - 'edit any nvri_publications content'
+  - 'edit any our_people content'
+  - 'edit any page content'
+  - 'edit any patient_stories block content'
+  - 'edit any remote_video media'
+  - 'edit any reports_and_policies content'
+  - 'edit any research_article content'
+  - 'edit any research_landing content'
+  - 'edit any research_participation block content'
+  - 'edit any support_us content'
+  - 'edit any testimonials content'
+  - 'edit any video media'
+  - 'edit any webform content'
+  - 'edit any webform_section block content'
+  - 'edit own about_carrers_page_content_type content'
+  - 'edit own about_us_professional content'
+  - 'edit own article content'
+  - 'edit own audio media'
+  - 'edit own awards content'
+  - 'edit own careers content'
+  - 'edit own comments'
+  - 'edit own contact_page_content_type content'
+  - 'edit own courses_and_events content'
+  - 'edit own courses_and_events_landing_page content'
+  - 'edit own document media'
+  - 'edit own education_page content'
+  - 'edit own error_page content'
+  - 'edit own events content'
+  - 'edit own faqs content'
+  - 'edit own generic_content content'
+  - 'edit own generic_structure content'
+  - 'edit own homepage_content_type content'
+  - 'edit own image media'
+  - 'edit own image_block content'
+  - 'edit own membership_cards content'
+  - 'edit own membership_content_type content'
+  - 'edit own news_content content'
+  - 'edit own news_landing_page_content content'
+  - 'edit own nvri_publications content'
+  - 'edit own our_people content'
+  - 'edit own page content'
+  - 'edit own remote_video media'
+  - 'edit own reports_and_policies content'
+  - 'edit own research_article content'
+  - 'edit own research_landing content'
+  - 'edit own support_us content'
+  - 'edit own testimonials content'
+  - 'edit own video media'
+  - 'edit own webform content'
+  - 'edit terms in tags'
+  - 'revert all revisions'
+  - 'update any media'
+  - 'update media'
+  - 'use text format full_html'
+  - 'use text format restricted_html'
+  - 'view all media revisions'
+  - 'view all revisions'
+  - 'view any audio media revisions'
+  - 'view any document media revisions'
+  - 'view any image media revisions'
+  - 'view any remote_video media revisions'
+  - 'view any video media revisions'
+  - 'view own unpublished content'
+  - 'view the administration theme'

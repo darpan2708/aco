@@ -1,0 +1,7 @@
+uuid: ea135e1e-39db-4172-9583-e58f0ff919ae
+langcode: en
+status: false
+dependencies: {  }
+formId: node_courses_and_events_landing_page_form
+captchaType: default
+label: node_courses_and_events_landing_page_form

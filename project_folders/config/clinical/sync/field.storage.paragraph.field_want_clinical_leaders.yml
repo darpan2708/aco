@@ -1,0 +1,18 @@
+uuid: 61383a59-fdd4-4b9b-912a-bd47b67b42b4
+langcode: en
+status: true
+dependencies:
+  module:
+    - paragraphs
+id: paragraph.field_want_clinical_leaders
+field_name: field_want_clinical_leaders
+entity_type: paragraph
+type: boolean
+settings: {  }
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

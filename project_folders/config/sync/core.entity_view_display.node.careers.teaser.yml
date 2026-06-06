@@ -1,0 +1,30 @@
+uuid: 51ce99a7-8f9d-4b5d-922b-4c228397d34c
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.careers.field_career_description
+    - field.field.node.careers.field_career_image
+    - field.field.node.careers.field_career_link
+    - field.field.node.careers.field_career_title
+    - field.field.node.careers.field_meta_tag
+    - node.type.careers
+  module:
+    - user
+id: node.careers.teaser
+targetEntityType: node
+bundle: careers
+mode: teaser
+content:
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  field_career_description: true
+  field_career_image: true
+  field_career_link: true
+  field_career_title: true
+  field_meta_tag: true

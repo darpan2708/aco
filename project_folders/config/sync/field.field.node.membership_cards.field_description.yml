@@ -1,0 +1,26 @@
+uuid: 5dd24ca2-a560-4c45-bf0b-56d5b4a587b7
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_description
+    - filter.format.basic_html
+    - filter.format.full_html
+    - node.type.membership_cards
+  module:
+    - text
+id: node.membership_cards.field_description
+field_name: field_description
+entity_type: node
+bundle: membership_cards
+label: Description
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats:
+    - basic_html
+    - full_html
+field_type: text_long

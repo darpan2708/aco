@@ -1,0 +1,36 @@
+uuid: bc6d7bfd-1d6f-4eef-8d1a-0629a35bc388
+langcode: en
+status: true
+dependencies:
+  module:
+    - options
+    - paragraphs
+id: paragraph.field_background
+field_name: field_background
+entity_type: paragraph
+type: list_string
+settings:
+  allowed_values:
+    -
+      value: blue
+      label: Blue
+    -
+      value: red
+      label: Red
+    -
+      value: yellow
+      label: Yellow
+    -
+      value: orange
+      label: Orange
+    -
+      value: green
+      label: Green
+  allowed_values_function: ''
+module: options
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

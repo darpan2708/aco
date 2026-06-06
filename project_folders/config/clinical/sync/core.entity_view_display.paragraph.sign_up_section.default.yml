@@ -1,0 +1,55 @@
+uuid: ad43548f-cb19-4bc4-97c3-86540678e52b
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.sign_up_section.field_sign_up_section_descriptio
+    - field.field.paragraph.sign_up_section.field_sign_up_section_image
+    - field.field.paragraph.sign_up_section.field_sign_up_section_link
+    - field.field.paragraph.sign_up_section.field_sign_up_section_title
+    - paragraphs.paragraphs_type.sign_up_section
+  module:
+    - link
+    - text
+id: paragraph.sign_up_section.default
+targetEntityType: paragraph
+bundle: sign_up_section
+mode: default
+content:
+  field_sign_up_section_descriptio:
+    type: text_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_sign_up_section_image:
+    type: entity_reference_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: false
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  field_sign_up_section_link:
+    type: link
+    label: above
+    settings:
+      trim_length: 80
+      url_only: false
+      url_plain: false
+      rel: ''
+      target: ''
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_sign_up_section_title:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden: {  }

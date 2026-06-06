@@ -1,0 +1,18 @@
+uuid: 8f63e004-fcbf-4ff8-a0e3-2140b6d79d87
+langcode: en
+status: true
+dependencies:
+  module:
+    - menu_ui
+third_party_settings:
+  menu_ui:
+    available_menus:
+      - main
+    parent: 'main:'
+name: 'About us (Professional)'
+type: about_us_professional
+description: null
+help: null
+new_revision: true
+preview_mode: 1
+display_submitted: true

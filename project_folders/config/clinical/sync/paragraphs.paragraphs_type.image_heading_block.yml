@@ -1,0 +1,10 @@
+uuid: 5de35efc-cd19-46d2-a555-2ec1c69c2fc1
+langcode: en
+status: true
+dependencies: {  }
+id: image_heading_block
+label: 'Image heading block'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

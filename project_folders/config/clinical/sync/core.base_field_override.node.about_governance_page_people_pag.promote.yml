@@ -1,0 +1,22 @@
+uuid: e5307d78-898c-4d06-aee9-0c22bf0ec721
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.about_governance_page_people_pag
+id: node.about_governance_page_people_pag.promote
+field_name: promote
+entity_type: node
+bundle: about_governance_page_people_pag
+label: 'Promoted to front page'
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

@@ -1,0 +1,26 @@
+uuid: 0c860e8c-16a1-4f03-adf6-2ab21d4da60a
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.footer1
+    - field.storage.block_content.field_aco_eye_health_menu
+    - system.menu.aco-eye-health
+id: block_content.footer1.field_aco_eye_health_menu
+field_name: field_aco_eye_health_menu
+entity_type: block_content
+bundle: footer1
+label: 'ACO Eye Health Menu'
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    target_uuid: 72036ae7-5f34-43ec-a6a2-b1fa7ca34c21
+default_value_callback: ''
+settings:
+  handler: 'default:menu'
+  handler_settings:
+    target_bundles: null
+    auto_create: false
+field_type: entity_reference

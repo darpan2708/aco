@@ -1,0 +1,10 @@
+uuid: 7fcb81e2-570b-4e57-81c5-750d33ea18ff
+langcode: en
+status: true
+dependencies: {  }
+id: clinical_testimonial_slider
+label: 'Clinical Testimonial Slider'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

@@ -1,0 +1,26 @@
+uuid: 9cfff663-4105-4caa-9fd8-24f23753d873
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_description
+    - filter.format.basic_html
+    - filter.format.full_html
+    - paragraphs.paragraphs_type.reviews_slider
+  module:
+    - text
+id: paragraph.reviews_slider.field_description
+field_name: field_description
+entity_type: paragraph
+bundle: reviews_slider
+label: Description
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats:
+    - basic_html
+    - full_html
+field_type: text_long

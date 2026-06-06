@@ -1,0 +1,31 @@
+uuid: da2994cf-40a5-4705-bcdc-fc8039138669
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.how_to_join_block
+    - field.storage.node.field_how_to_join_block
+    - node.type.membership_content_type
+  module:
+    - entity_reference_revisions
+id: node.membership_content_type.field_how_to_join_block
+field_name: field_how_to_join_block
+entity_type: node
+bundle: membership_content_type
+label: 'How to join block'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:block_content'
+  handler_settings:
+    target_bundles:
+      how_to_join_block: how_to_join_block
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference_revisions

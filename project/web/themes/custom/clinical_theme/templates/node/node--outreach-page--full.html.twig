@@ -1,0 +1,156 @@
+
+
+   <main class="services-page">
+
+	<section class="hero-block">
+		<div class="container flex-center-space-between">
+			<div class="fan-image"></div>
+			<div class="hero-text flex-column">
+				{% set banner = node.field_paragraph_banner.entity %}
+				{# <span class="pre-heading">Optional Pre heading</span> #}
+				<h1 class="heading64">{{banner.field_title.value}}</h1>
+				<span class="sub-heading">{{banner.field_sub_title.value}}</span>
+				<p>{{banner.field_description.value|raw}}</p>
+			</div>
+			<div class="image-wrap">
+				{% set banner_image_entity = banner.field_image.entity %}
+				{% set banner_media_entity = banner_image_entity.field_media_image.entity %}
+				<img src="{{file_url(banner_media_entity.uri.value)}}" alt="Hero Image">
+			</div>
+		</div>
+	</section>
+
+      <section class="feature-cards-block outreach-cards-block">
+        <div class="container flex-column">
+           <h4 class="heading32">Outreach Programs</h4>
+           <div class="feature-cards-carousel swiper carousel nav-right">
+              <div class="swiper-wrapper">
+                 <div class="feature-card-item swiper-slide flex-column">
+                    <div class="image-wrap">
+                       <img src="images/feature-card-thumb.png" alt="">
+                    </div>
+                    <div class="content-wrap flex-column-start">
+                       <h6 class="heading24">Outreach Program</h6>
+                       <p>Morem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vulputate libero et velit interdum, ac aliquet odio mattis. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos.</p>
+                    </div>
+                 </div><!-- feature-item -->
+                 <div class="feature-card-item swiper-slide flex-column">
+                    <div class="image-wrap">
+                       <img src="images/feature-card-thumb.png" alt="">
+                    </div>
+                    <div class="content-wrap flex-column-start">
+                       <h6 class="heading24">Outreach Program</h6>
+                       <p>Morem ipsum litora torquent per conubia nostra, per inceptos himenaeos.</p>
+                    </div>
+                 </div><!-- feature-item -->
+                 <div class="feature-card-item swiper-slide flex-column">
+                    <div class="image-wrap">
+                       <img src="images/feature-card-thumb.png" alt="">
+                    </div>
+                    <div class="content-wrap flex-column-start">
+                       <h6 class="heading24">Outreach Program</h6>
+                       <p>Morem ipsum litora torquent per conubia nostra, per inceptos himenaeos.</p>
+                    </div>
+                 </div><!-- feature-item -->
+                 <div class="feature-card-item swiper-slide flex-column">
+                    <div class="image-wrap">
+                       <img src="images/feature-card-thumb.png" alt="">
+                    </div>
+                    <div class="content-wrap flex-column-start">
+                       <h6 class="heading24">Outreach Program</h6>
+                       <p>Morem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vulputate libero et velit interdum, ac aliquet odio mattis. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos.</p>
+                    </div>
+                 </div><!-- feature-item -->
+                 <div class="feature-card-item swiper-slide flex-column">
+                    <div class="image-wrap">
+                       <img src="images/feature-card-thumb.png" alt="">
+                    </div>
+                    <div class="content-wrap flex-column-start">
+                       <h6 class="heading24">Outreach Program</h6>
+                       <p>Morem ipsum litora torquent per conubia nostra, per inceptos himenaeos.</p>
+                    </div>
+                 </div><!-- feature-item -->
+              </div>
+              <div class="swiper-nav">
+              <div class="swiper-pagination"></div>
+                 <div class="swiper-button-prev"></div>
+                 <div class="swiper-button-next"></div>
+              </div>
+           </div>
+        </div>
+     </section>
+
+
+	{% for blocks in node.field_image_blocks %}
+		{% set page_blocks = blocks.entity %}
+		{% set block_id = page_blocks.field_title.value|striptags|lower|replace({' ': '-', '&': 'and'}) %}
+		<section id="{{ block_id }}" class="image-text-block {% if loop.index == 2 %}reverse {% endif %} ">
+			<div  class="container {% if loop.index is even %}flex-center{% else %}flex-center-end{% endif %}">
+				{% set image = page_blocks.field_image.entity %}
+				{% set media = image.field_media_image.entity %}
+				{% if loop.index is even %}
+
+					<div class="image-wrap">
+						<img src="{{file_url(media.uri.value)}}" alt="membership image">
+					</div>
+				{% endif %}
+				<div class="text-block-content flex-column-start">
+					<h4 class="heading42">{{page_blocks.field_title.value}}</h4>
+					{{page_blocks.field_description.value|raw}}
+				</div>
+				{% set image = page_blocks.field_image.entity %}
+				{% set media = image.field_media_image.entity %}
+				{% if loop.index is odd %}
+
+					<div class="image-wrap">
+						<img src="{{file_url(media.uri.value)}}" alt="membership image">
+					</div>
+				{% endif %}
+			</div>
+		</section>
+
+{% endfor %}
+{# get_in_touch_to_partner_with_us #}
+
+	{{ drupal_entity('webform', 'get_in_touch_to_partner_with_us') }}
+      {# <section class="image-text-block get-in-touch request-form">
+        <div class="container flex-column">
+            <h3>Get in touch to partner with us</h3>
+            <div class="data-wrap flex-start-space-between">
+                <div class="text-block-content flex-column-start">
+                    <p>Korem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vulputate libero et velit interdum, ac aliquet odio mattis. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Curabitur tempus urna at turpis condimentum lobortis.</p>
+                    <span class="phone">04+ 9887 1303</span>
+                </div>
+                <div class="quick-contact-form">
+                    <form class="flex-column-start">
+                    <div class="form-group flex-column">
+                        <label for="gt-name">First Name</label>
+                        <input type="text" name="gt-name" id="gt-name" placeholder="Enter your full name...">
+                    </div>
+                    <div class="form-group flex-column">
+                        <label for="gt-name">Your organisation</label>
+                        <input type="text" name="gt-name" id="gt-name" placeholder="Enter your organisation name...">
+                    </div>
+                    <div class="form-group-wrap flex">
+                        <div class="form-group flex-column">
+                            <label for="gt-email">Your email</label>
+                            <input type="email" name="gt-email" id="gt-email" placeholder="Enter your email address...">
+                        </div>
+                        <div class="form-group flex-column">
+                            <label for="gt-phone">Phone</label>
+                            <input type="text" name="gt-phone" id="gt-phone" placeholder="Enter your phone number...">
+                        </div>
+                    </div>
+                    <div class="form-group flex-column">
+                        <label for="gt-msg">Message</label>
+                        <textarea name="gt-msg" id="gt-msg" placeholder="leave a message here..."></textarea>
+                    </div>
+    
+                    <input type="submit" class="btn btn-primary" value="Submit">
+                </form>
+                </div>
+           </div>
+        </div>
+     </section> #}
+
+   </main>

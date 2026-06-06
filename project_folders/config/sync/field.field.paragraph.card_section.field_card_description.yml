@@ -1,0 +1,26 @@
+uuid: 499fef25-ad3f-4fd7-8ab4-f7e97a82f140
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_card_description
+    - filter.format.basic_html
+    - filter.format.full_html
+    - paragraphs.paragraphs_type.card_section
+  module:
+    - text
+id: paragraph.card_section.field_card_description
+field_name: field_card_description
+entity_type: paragraph
+bundle: card_section
+label: 'Card Description'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats:
+    - basic_html
+    - full_html
+field_type: text_long

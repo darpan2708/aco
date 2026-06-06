@@ -1,0 +1,86 @@
+<section class="news-resource-block">
+	<div class="container flex-start flex-wrap">
+		<hgroup class="flex-end-space-between">
+			<h2 class="heading64">News and Resources</h2>
+			<a href="{{news_landing_alias}}" class="btn btn-primary">View all News</a>
+		</hgroup>
+		{% set rows = rows[0][ "#rows" ]   %}
+		{% for row in rows %}
+			{% set item = row[ "#row" ]._entity %}
+			{% if loop.index == 1 %}
+
+				<a href="{{ path('entity.node.canonical', {'node': item.id()}) }}" class="news-big flex-column">
+
+					<div class="image-wrap">
+						{% if item.field_banner_img|length %}
+							{% set banner_img = item.field_banner_img[0] %}
+							{% if banner_img %}
+								<img src="{{ file_url(banner_img.entity.uri.value) }}" alt="{{ banner_img.alt }}">
+							{% endif %}
+						{% endif %}
+					</div>
+					<div class="content-wrap flex-column-start">
+						{% set category_entity = item.field_news_category.entity %}
+						<div class="tags-wrap flex flex-start-space-between">
+							<span class="category">{{category_entity.field_news_category_link.title }}</span>
+							<span class="date">{{item.field_published_date.value| date('F, Y')  }}</span>
+						</div>
+
+						<h3 class="heading30">{{item.title.value}}</h3>
+						{# {{item.field_description.value|slice(0, 170)|split('</p>')[0]|replace({'<p>': ''})|raw }}
+																								{% if item.field_description.value|length > 170 %}...
+																								{% endif %}
+																								<span class="more-link">Learn more</span> #}
+						{{ item.field_description.value|slice(0, 170)|split('</p>')[0]|replace({'<p>': ''})|raw }}
+						{% if item.field_description.value|length > 170 %}
+							...
+						</p>
+						<span class="more-link">Learn more</span>
+					{% endif %}
+
+				</div>
+			</a>
+			<div class="news-small-collection flex-column swiper carousel nav-left">
+				<div class="swiper-wrapper">
+				{% endif %}
+				{% if loop.index >= 2 %}
+					<a href="{{ path('entity.node.canonical', {'node': item.id()}) }}" class="news-item swiper-slide flex">
+						<div class="image-wrap">
+							{% if item.field_banner_img|length %}
+								{% set banner_img = item.field_banner_img[0] %}
+								{% if banner_img %}
+									<img src="{{ file_url(banner_img.entity.uri.value) }}" alt="{{ banner_img.alt }}">
+								{% endif %}
+							{% endif %}
+						</div>
+						<div class="content-wrap flex-column-justify-between">
+							<div class="group flex-column">
+								{% set category_entity = item.field_news_category.entity %}
+								<div class="tags-wrap flex flex-start-space-between">
+									<span class="category">{{category_entity.field_news_category_link.title }}</span>
+									<span class="date">{{item.field_published_date.value| date('F, Y')  }}</span>
+								</div>
+
+								<h3 class="heading20">{{item.title.value}}</h3>
+								{# <p>{{item.field_author_name.value}}</p> #}
+								{{item.field_description.value|slice(0, 60)|split('</p>')[0]|replace({'<p>': ''})|raw }}
+								{% if item.field_description.value|length > 60 %}...
+								{% endif %}
+
+							</div>
+							<span class="more-link">Learn more</span>
+						</div>
+					</a>
+				{% endif %}
+			{% endfor %}
+
+		</div>
+		<div class="swiper-pagination"></div>
+		<div class="swiper-nav">
+			<div class="swiper-button-prev"></div>
+			<div class="swiper-button-next"></div>
+		</div>
+
+	</div>
+
+</div></section>

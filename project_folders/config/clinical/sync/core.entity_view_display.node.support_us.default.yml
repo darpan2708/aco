@@ -1,0 +1,60 @@
+uuid: bc76af35-a00e-4a9f-bf34-359db827d8c9
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.support_us.field_related_news
+    - field.field.node.support_us.field_support_helps_section
+    - field.field.node.support_us.field_support_us_banner
+    - field.field.node.support_us.field_support_us_paragraph
+    - node.type.support_us
+  module:
+    - entity_reference_revisions
+    - user
+id: node.support_us.default
+targetEntityType: node
+bundle: support_us
+mode: default
+content:
+  field_related_news:
+    type: entity_reference_revisions_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 8
+    region: content
+  field_support_helps_section:
+    type: entity_reference_revisions_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 102
+    region: content
+  field_support_us_banner:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 101
+    region: content
+  field_support_us_paragraph:
+    type: entity_reference_revisions_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 103
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  field_patient_stories: true

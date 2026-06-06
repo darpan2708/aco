@@ -1,0 +1,31 @@
+uuid: 68bd313f-2f73-479c-92a4-84809fafa2e2
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_related_news
+    - node.type.news_content
+    - node.type.support_us
+  module:
+    - entity_reference_revisions
+id: node.support_us.field_related_news
+field_name: field_related_news
+entity_type: node
+bundle: support_us
+label: 'Patient Stories'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      news_content: news_content
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference_revisions

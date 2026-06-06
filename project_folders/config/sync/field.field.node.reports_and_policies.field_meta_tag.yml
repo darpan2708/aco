@@ -1,0 +1,21 @@
+uuid: 20e8aaf1-ad88-465d-9b4b-885c03ed9721
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_meta_tag
+    - node.type.reports_and_policies
+  module:
+    - metatag
+id: node.reports_and_policies.field_meta_tag
+field_name: field_meta_tag
+entity_type: node
+bundle: reports_and_policies
+label: 'Meta Tag'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: metatag

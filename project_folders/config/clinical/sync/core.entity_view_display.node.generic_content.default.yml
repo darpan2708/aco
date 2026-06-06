@@ -1,0 +1,61 @@
+uuid: 3e052bf4-ecad-421b-a72b-dd7aefc21a98
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.generic_content.field_banner_img
+    - field.field.node.generic_content.field_body_reference
+    - field.field.node.generic_content.field_description
+    - field.field.node.generic_content.field_sub_title
+    - node.type.generic_content
+  module:
+    - entity_reference_revisions
+    - image
+    - text
+    - user
+id: node.generic_content.default
+targetEntityType: node
+bundle: generic_content
+mode: default
+content:
+  field_banner_img:
+    type: image
+    label: above
+    settings:
+      image_link: ''
+      image_style: ''
+      image_loading:
+        attribute: lazy
+    third_party_settings: {  }
+    weight: 17
+    region: content
+  field_body_reference:
+    type: entity_reference_revisions_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_description:
+    type: text_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 102
+    region: content
+  field_sub_title:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 12
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden: {  }

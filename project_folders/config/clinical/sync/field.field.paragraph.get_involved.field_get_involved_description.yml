@@ -1,0 +1,26 @@
+uuid: 020011c9-4bd8-4419-8e0c-201a2e46c753
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_get_involved_description
+    - filter.format.basic_html
+    - filter.format.full_html
+    - paragraphs.paragraphs_type.get_involved
+  module:
+    - text
+id: paragraph.get_involved.field_get_involved_description
+field_name: field_get_involved_description
+entity_type: paragraph
+bundle: get_involved
+label: 'Get Involved Description'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats:
+    - basic_html
+    - full_html
+field_type: text_long

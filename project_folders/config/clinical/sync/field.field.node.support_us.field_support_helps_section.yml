@@ -1,0 +1,55 @@
+uuid: 0af6da1f-12f0-4a2a-bbd3-b93bef616a24
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_support_helps_section
+    - node.type.support_us
+    - paragraphs.paragraphs_type.card_section
+  module:
+    - entity_reference_revisions
+id: node.support_us.field_support_helps_section
+field_name: field_support_helps_section
+entity_type: node
+bundle: support_us
+label: 'Support Helps Section'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      card_section: card_section
+    negate: 0
+    target_bundles_drag_drop:
+      aco_programs:
+        weight: 10
+        enabled: false
+      banner_paragraph_type:
+        weight: 11
+        enabled: false
+      card_items:
+        weight: 12
+        enabled: false
+      card_section:
+        weight: 13
+        enabled: true
+      cta_section:
+        weight: 14
+        enabled: false
+      get_involved:
+        weight: 15
+        enabled: false
+      hear_from_optometrists:
+        weight: 16
+        enabled: false
+      paragraph_section:
+        weight: 17
+        enabled: false
+      sign_up_section:
+        weight: 18
+        enabled: false
+field_type: entity_reference_revisions

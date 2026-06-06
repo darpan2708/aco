@@ -1,0 +1,73 @@
+uuid: 29c3f149-1a3c-433f-8b1c-56fe41e02b38
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.our_people_section_items.field_feature_card_item_descript
+    - field.field.paragraph.our_people_section_items.field_feature_card_item_designat
+    - field.field.paragraph.our_people_section_items.field_feature_card_item_image
+    - field.field.paragraph.our_people_section_items.field_feature_card_item_link
+    - field.field.paragraph.our_people_section_items.field_feature_card_item_pronouns
+    - field.field.paragraph.our_people_section_items.field_feature_card_item_title
+    - paragraphs.paragraphs_type.our_people_section_items
+  module:
+    - link
+    - text
+id: paragraph.our_people_section_items.default
+targetEntityType: paragraph
+bundle: our_people_section_items
+mode: default
+content:
+  field_feature_card_item_descript:
+    type: text_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_feature_card_item_designat:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 5
+    region: content
+  field_feature_card_item_image:
+    type: entity_reference_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: false
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  field_feature_card_item_link:
+    type: link
+    label: above
+    settings:
+      trim_length: 80
+      url_only: false
+      url_plain: false
+      rel: ''
+      target: ''
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_feature_card_item_pronouns:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 4
+    region: content
+  field_feature_card_item_title:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden: {  }

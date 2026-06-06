@@ -1,0 +1,23 @@
+uuid: 0603bbe1-0712-4e15-b6b2-e347281b5cab
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_form_data_id
+    - paragraphs.paragraphs_type.embedded_form
+id: paragraph.embedded_form.field_form_data_id
+field_name: field_form_data_id
+entity_type: paragraph
+bundle: embedded_form
+label: 'Form Data ID'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  min: null
+  max: null
+  prefix: ''
+  suffix: ''
+field_type: integer

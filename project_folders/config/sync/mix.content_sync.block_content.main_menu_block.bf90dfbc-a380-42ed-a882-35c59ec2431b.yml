@@ -1,0 +1,64 @@
+uuid: bf90dfbc-a380-42ed-a882-35c59ec2431b
+dependencies:
+  module:
+    - block
+    - text
+    - user
+entity:
+  id:
+    -
+      value: 6
+  uuid:
+    -
+      value: bf90dfbc-a380-42ed-a882-35c59ec2431b
+  revision_id:
+    -
+      value: 6
+  langcode:
+    -
+      value: en
+  type:
+    -
+      target_id: main_menu_block
+      target_type: block_content_type
+      target_uuid: 02c8f61f-463d-421c-b00a-98bd16131b01
+  revision_created:
+    -
+      value: '2024-12-23T09:28:13+00:00'
+      format: 'Y-m-d\TH:i:sP'
+  revision_user: {  }
+  status:
+    -
+      value: true
+  info:
+    -
+      value: 'Main Header Block'
+  changed:
+    -
+      value: '2025-01-23T09:14:09+00:00'
+      format: 'Y-m-d\TH:i:sP'
+  reusable:
+    -
+      value: true
+  default_langcode:
+    -
+      value: true
+  revision_translation_affected:
+    -
+      value: true
+  field_menu:
+    -
+      target_id: main-menu
+      target_type: menu
+      target_uuid: 5b5e644f-08a5-4626-8f33-6e1ea116a116
+  field_referenced_block:
+    -
+      target_id: 20
+      target_type: block_content
+      target_uuid: 25ffb756-45de-4b81-ab5f-3fb5dbfa4165
+      url: /admin/content/block/20
+  field_top_header_menu:
+    -
+      target_id: top-header-menu
+      target_type: menu
+      target_uuid: ae95f256-e49d-4ebf-a1d3-8af24e3022d5

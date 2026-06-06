@@ -1,0 +1,58 @@
+uuid: f573c1c4-1840-47fd-bdc6-8315bd835ae2
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.patient_stories
+    - field.storage.block_content.field_patient_stories_items
+    - paragraphs.paragraphs_type.patient_stories
+  module:
+    - entity_reference_revisions
+id: block_content.patient_stories.field_patient_stories_items
+field_name: field_patient_stories_items
+entity_type: block_content
+bundle: patient_stories
+label: 'Patient Stories Items'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      patient_stories: patient_stories
+    negate: 0
+    target_bundles_drag_drop:
+      aco_programs:
+        weight: 11
+        enabled: false
+      banner_paragraph_type:
+        weight: 12
+        enabled: false
+      card_items:
+        weight: 13
+        enabled: false
+      card_section:
+        weight: 14
+        enabled: false
+      cta_section:
+        weight: 15
+        enabled: false
+      get_involved:
+        weight: 16
+        enabled: false
+      hear_from_optometrists:
+        weight: 17
+        enabled: false
+      paragraph_section:
+        weight: 18
+        enabled: false
+      patient_stories:
+        weight: 19
+        enabled: true
+      sign_up_section:
+        weight: 20
+        enabled: false
+field_type: entity_reference_revisions

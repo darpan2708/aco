@@ -1,0 +1,19 @@
+uuid: 2057117d-ccd3-407d-a8e7-f298724ec489
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_section_id
+    - paragraphs.paragraphs_type.webform_paragraph
+id: paragraph.webform_paragraph.field_section_id
+field_name: field_section_id
+entity_type: paragraph
+bundle: webform_paragraph
+label: 'Section ID'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

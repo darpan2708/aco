@@ -1,0 +1,19 @@
+uuid: 0cba8ea0-6b56-4467-aee5-ed66fb06ed8c
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_card_item_title
+    - paragraphs.paragraphs_type.card_items
+id: paragraph.card_items.field_card_item_title
+field_name: field_card_item_title
+entity_type: paragraph
+bundle: card_items
+label: 'Card Item Title'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

@@ -1,0 +1,88 @@
+uuid: cc9a323e-d6a9-4309-bcac-431778c01646
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_cta_section
+    - node.type.courses_and_events
+    - paragraphs.paragraphs_type.cta_section
+  module:
+    - entity_reference_revisions
+id: node.courses_and_events.field_cta_section
+field_name: field_cta_section
+entity_type: node
+bundle: courses_and_events
+label: 'CTA Section'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      cta_section: cta_section
+    negate: 0
+    target_bundles_drag_drop:
+      accordion:
+        weight: 21
+        enabled: false
+      aco_programs:
+        weight: 22
+        enabled: false
+      banner_paragraph_type:
+        weight: 23
+        enabled: false
+      card_items:
+        weight: 24
+        enabled: false
+      card_paragraph:
+        weight: 25
+        enabled: false
+      card_section:
+        weight: 26
+        enabled: false
+      contact_listing_card:
+        weight: 27
+        enabled: false
+      cta_section:
+        weight: 28
+        enabled: true
+      detail_page_cta:
+        weight: 29
+        enabled: false
+      get_involved:
+        weight: 30
+        enabled: false
+      hear_from_optometrists:
+        weight: 31
+        enabled: false
+      list_paragraph_type:
+        weight: 32
+        enabled: false
+      news_article_body:
+        weight: 33
+        enabled: false
+      paragraph_section:
+        weight: 34
+        enabled: false
+      patient_stories:
+        weight: 35
+        enabled: false
+      reviews_slider:
+        weight: 36
+        enabled: false
+      sign_up_section:
+        weight: 37
+        enabled: false
+      title_description:
+        weight: 38
+        enabled: false
+      title_links_block_paragraph:
+        weight: 39
+        enabled: false
+      webform_section:
+        weight: 40
+        enabled: false
+field_type: entity_reference_revisions

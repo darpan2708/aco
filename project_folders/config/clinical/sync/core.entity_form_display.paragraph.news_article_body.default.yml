@@ -1,0 +1,104 @@
+uuid: 37ed3e63-1414-4176-8ef3-5b4b639e037f
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.news_article_body.field_accordion_reference
+    - field.field.paragraph.news_article_body.field_body_img
+    - field.field.paragraph.news_article_body.field_caption
+    - field.field.paragraph.news_article_body.field_description
+    - field.field.paragraph.news_article_body.field_news_article_sub_title
+    - field.field.paragraph.news_article_body.field_researcher_name
+    - field.field.paragraph.news_article_body.field_sub_description
+    - field.field.paragraph.news_article_body.field_support_img
+    - field.field.paragraph.news_article_body.field_video_caption
+    - image.style.thumbnail
+    - paragraphs.paragraphs_type.news_article_body
+  module:
+    - image
+    - paragraphs
+    - text
+id: paragraph.news_article_body.default
+targetEntityType: paragraph
+bundle: news_article_body
+mode: default
+content:
+  field_accordion_reference:
+    type: entity_reference_paragraphs
+    weight: 7
+    region: content
+    settings:
+      title: Paragraph
+      title_plural: Paragraphs
+      edit_mode: open
+      add_mode: dropdown
+      form_display_mode: default
+      default_paragraph_type: ''
+    third_party_settings: {  }
+  field_body_img:
+    type: image_image
+    weight: 10
+    region: content
+    settings:
+      progress_indicator: throbber
+      preview_image_style: thumbnail
+    third_party_settings: {  }
+  field_caption:
+    type: text_textarea
+    weight: 3
+    region: content
+    settings:
+      rows: 5
+      placeholder: ''
+    third_party_settings: {  }
+  field_description:
+    type: text_textarea
+    weight: 1
+    region: content
+    settings:
+      rows: 5
+      placeholder: ''
+    third_party_settings: {  }
+  field_news_article_sub_title:
+    type: string_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_researcher_name:
+    type: options_buttons
+    weight: 8
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_sub_description:
+    type: text_textarea_with_summary
+    weight: 4
+    region: content
+    settings:
+      rows: 9
+      summary_rows: 3
+      placeholder: ''
+      show_summary: false
+    third_party_settings: {  }
+  field_support_img:
+    type: image_image
+    weight: 11
+    region: content
+    settings:
+      progress_indicator: throbber
+      preview_image_style: thumbnail
+    third_party_settings: {  }
+  field_video_caption:
+    type: text_textarea
+    weight: 6
+    region: content
+    settings:
+      rows: 5
+      placeholder: ''
+    third_party_settings: {  }
+hidden:
+  created: true
+  status: true

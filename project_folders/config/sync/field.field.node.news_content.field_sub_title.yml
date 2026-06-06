@@ -1,0 +1,19 @@
+uuid: e4813884-9030-4e37-ac4e-7b59aad58e0b
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_sub_title
+    - node.type.news_content
+id: node.news_content.field_sub_title
+field_name: field_sub_title
+entity_type: node
+bundle: news_content
+label: 'Sub Title'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

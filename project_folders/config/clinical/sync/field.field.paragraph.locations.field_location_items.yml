@@ -1,0 +1,29 @@
+uuid: e33d6328-145a-4a22-9585-b75fd437daea
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_location_items
+    - node.type.location
+    - paragraphs.paragraphs_type.locations
+id: paragraph.locations.field_location_items
+field_name: field_location_items
+entity_type: paragraph
+bundle: locations
+label: 'Location Items'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      location: location
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

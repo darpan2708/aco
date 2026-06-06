@@ -1,0 +1,19 @@
+uuid: 6cb6e697-db8d-4b34-a040-e25037284ba5
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_title
+    - paragraphs.paragraphs_type.reports_and_policies
+id: paragraph.reports_and_policies.field_title
+field_name: field_title
+entity_type: paragraph
+bundle: reports_and_policies
+label: Title
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

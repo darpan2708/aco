@@ -1,0 +1,13 @@
+name: 'Clinical Theme'
+type: theme
+description: 'Custom theme for the clinical site in aco'
+core_version_requirement: ^9 || ^10
+base theme: false
+libraries:
+  - clinical_theme/global-styling
+regions:
+  header: 'Header'
+  content: 'Content'
+  footer1: 'Footer 1'
+  footer2: 'Footer 2'
+  footer3: 'Footer 3'

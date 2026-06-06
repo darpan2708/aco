@@ -1,0 +1,342 @@
+<main class="homepage">
+
+	<section class="homepage-hero-block">
+		<div class="container flex-center-space-between">
+			<div class="hero-text flex-column-start">
+				{% set banner = node.field_paragraph_banner.entity %}
+
+				<span class="pre-heading">{{ banner.field_sub_title.value }}</span>
+				<h1 class="heading64">{{ banner.field_title.value }}</h1>
+				{% if banner.field_link.title %}
+					<a href="{{ banner.field_link.0.url }}" class="btn btn-primary">{{ banner.field_link.title }}</a>
+				{% endif %}
+
+			</div>
+
+			<div class="hero-image">
+				{% set classes = ['image-wrap-small', 'image-wrap-medium', 'image-wrap-big'] %}
+				{% for image_item in banner.field_image %}
+					{% set banner_image_entity = image_item.entity %}
+					{% set banner_media_entity = banner_image_entity.field_media_image.entity %}
+					{% if banner_media_entity %}
+						<div class="{{ classes[loop.index0] | default('image-wrap-big') }} image-wrap">
+							<img src="{{ file_url(banner_media_entity.uri.value) }}" alt="Hero Image">
+						</div>
+					{% endif %}
+				{% endfor %}
+			</div>
+		</div>
+	</section>
+
+
+	<div class="flex-column flex-center help-block ">
+		{% set sites_data = node.field_sites_block.entity %}
+		<h4 class="heading24">{{sites_data.field_help_block_title.value}}</h4>
+		<div class="container flex-center">
+			<div class="help-card help-card-left text-center flex-column-center">
+				{% set logo1_image_entity = sites_data.field_section_1_image.entity %}
+				{% set logo1_media_entity = logo1_image_entity.field_media_image.entity %}
+				<img src="{{file_url(logo1_media_entity.uri.value)}}" alt="ACO EYE">
+
+				<p>{{sites_data.field_section_1_description.value|raw}}</p>
+				<span>You are here!</span>
+
+
+			</div>
+			<div class="help-card help-card-right text-center flex-column-center">
+				{% set logo2_image_entity = sites_data.field_section_2_image.entity %}
+				{% set logo2_media_entity = logo2_image_entity.field_media_image.entity %}
+				<img src="{{file_url(logo2_media_entity.uri.value)}}" alt="ACO Logo">
+				<p>{{sites_data.field_section_2_description.value|raw}}</p>
+				{% if sites_data.field_section_2_link.uri %}
+					<a href="{{sites_data.field_section_2_link.0.url}}" class="btn btn-primary">{{sites_data.field_section_2_link.title}}</a>
+				{% endif %}
+			</div>
+		</div>
+	</div>
+</div>
+
+<section class="location-finder-block">
+	<div class="container flex-column">
+		<div class="title-group">
+			{% set paragraph = node.field_locations_block.entity %}
+			{% if paragraph.field_location_section_title is not empty %}
+				<h3 class="heading32 text-center">{{ paragraph.field_location_section_title.value }}</h3>
+			{% endif %}
+		</div>
+		<div class="locations-wrap flex">
+			<div class="finder-group flex-column">
+				<div class="location-search-group flex-column">
+					<div class="search-header flex-center-space-between">
+						<h4 class="heading24">Find a Location</h4>
+						{# <a href="#" class="filter-toggle">Filters</a> #}
+						<a id="map-reset-button" class="btn btn-primary">Reset</a>
+					</div>
+					<form id="location-search-form">
+						<input id="location-search" type="text" name="location-search" placeholder="Search by name, location etc..." required>
+						<input type="submit" value="Search" id="location-search" class="no-text">
+						<label id="location-validation" style="display: none;">Please Enter Location...</label>
+					</form>
+					<div id="autocomplete-suggestions" style="border-radius: 10px; display: none; position: absolute; z-index: 1000; background-color: white; border: 1px solid #ccc; width: 83%; margin-top: 105px; max-height: 200px; overflow-y: auto;"></div>
+					<div class="flex-start-end">
+						<a id="current-location" class="geo-location">Use your current location...</a>
+					</div>
+				</div>
+				<div id="locations_all" class="locations-list flex-column">
+
+					{% for item in paragraph.field_location_items %}
+
+						{% set location_item = item.entity %}
+
+						<div class="location-item flex-column-start">
+							{% if location_item.title is not empty %}
+								<h4 id="location_heading" class="heading24">{{ location_item.title.value }}</h4>
+							{% endif %}
+							{% if location_item.field_address is not empty %}
+								<address id="location_adress" class="address pin">{{ location_item.field_address.value }}</address>
+							{% endif %}
+							{% if location_item.field_phone is not empty %}
+								<span id="location_phone" class="phone">{{ location_item.field_phone.value }}</span>
+							{% endif %}
+							{% if location_item.field_email is not empty %}
+								<span id="location_email" class="email">{{ location_item.field_email.value }}</span>
+							{% endif %}
+							<a data-desc="{{ location_item.field_location_description.value }}" data-address="{{ location_item.field_address.value }}" data-title="{{ location_item.title.value }}" data-phone="{{ location_item.field_phone.value }}" data-link-title="{{ location_item.field_detail_page_url.title }}" data-link="{{ location_item.field_detail_page_url.0.url }}" data-email="{{ location_item.field_email.value }}" data-lat="{{ location_item.field_latitude.value }}" data-lng="{{ location_item.field_longitude.value }}" class="btn btn-primary view_location">View Location</a>
+						</div>
+
+					{% endfor %}
+
+				</div>
+
+				<div class="filters-wrap flex-column-start">
+					<hgroup
+						class="heading-group flex-center-space-between">
+						{# <h6 class="heading24">Filters</h6> #}
+						<a id="map-reset-button" class="btn btn-primary">Reset</a>
+
+						<a href="#" id="filter-back-link" class="back-link">Go Back</a>
+					</hgroup>
+					<div class="category-selector-wrap flex-column">
+						<label for="category-selector">Showing</label>
+
+						<select name="category-selector" id="category-selector" class="custom-select">
+							{% for item in location_category %}
+								<option value="{{ item }}">{{ item }}</option>
+							{% endfor %}
+						</select>
+
+					</div>
+
+					<div class="services-selectors flex-column">
+						<label>Services</label>
+						<div class="checkboxes-wrap flex-column">
+
+							{% for key, item in services %}
+								<div class="custom-checkbox">
+									<input type="checkbox" value="{{ item }}" name="service{{ key }}" id="service{{ key }}">
+									<label for="service{{ key }}">{{ item }}</label>
+								</div>
+							{% endfor %}
+
+						</div>
+					</div>
+					{# <a id="filters" class="btn btn-primary">Apply Filters</a> #}
+				</div>
+
+				<div class="location-detail-wrap flex-column-start">
+					<hgroup class="heading-group flex-center-space-between">
+						<h6 id="detailed-title" class="heading24">Location</h6>
+						<a href="#" id="detailed-back-link" class="back-link">Go Back</a>
+					</hgroup>
+					<address id="detailed-address" class="address"></address>
+					<p id="detailed-desc"></p>
+					<div class="contact-info flex-column">
+						<label>Contact</label>
+						<span id="detailed-phone" class="phone"></span>
+						<span id="detailed-email" class="email"></span>
+					</div>
+					<a href="#" id="detailed-link" class="btn btn-primary">View Location Page</a>
+				</div>
+
+			</div>
+			<div class="locations-map">
+				{{ custom_map_home }}
+				 {# <script async defer src="https://maps.googleapis.com/maps/api/js?key={{ maps_key }}&libraries=places,geometry&callback=Drupal.behaviors.customMap.attach"></script> #}
+			</div>
+		</div>
+	</div>
+</section>
+
+{# {{ drupal_view('service_view', 'block_1') }} #}
+
+<section class="feature-cards-block no-carousel">
+	<div class="container flex-column">
+		<h4 class="heading32 text-center">{{ node.field_card_section.entity.field_card_title.value }}</h4>
+		<div class="feature-cards-carousel swiper carousel nav-center">
+			<div class="swiper-wrapper">
+
+				{% for item in node.field_card_section.entity.field_card_items %}
+					{% set card_item = item.entity %}
+					{% set image_entity = card_item.field_card_item_image.entity %}
+					{% set media_entity = image_entity.field_media_image.entity %}
+
+					<div class="feature-card-item swiper-slide flex-column">
+						<div class="image-wrap">
+							<img src="{{ file_url(media_entity.uri.value) }}" alt="">
+						</div>
+						<div class="content-wrap flex-column-start">
+							<h6 class="heading24">{{ card_item.field_card_item_title.value }}</h6>
+							<p>{{ card_item.field_card_item_description.value|raw }}</p>
+							<a href="{{ card_item.field_card_item_link.0.url }}" class="btn btn-primary">{{ card_item.field_card_item_link.title }}</a>
+						</div>
+					</div>
+					<!-- feature-item -->
+
+				{% endfor %}
+
+			</div>
+			<div class="swiper-nav">
+				<div class="swiper-pagination"></div>
+				<div class="swiper-button-prev"></div>
+				<div class="swiper-button-next"></div>
+			</div>
+		</div>
+	</div>
+</section>
+
+
+<section class="cta-block bg-secondary">
+	{% set cta_link = node.field_home_cta_link.entity %}
+
+	<div class="container flex-column-center text-center">
+		<h3 class="heading32">{{ cta_link.field_title.value }}</h3>
+		{% if cta_link.field_link.uri %}
+			<a href="{{ cta_link.field_link.0.url }}" class="btn btn-primary">{{ cta_link.field_link.title }}</a>
+		{% endif %}
+	</div>
+</section>
+
+
+<section class="testimonials-slider-block">
+	<div class="container flex-column-start">
+		<div class="testimonials-carousel-horizontal swiper carousel nav-center">
+			<div class="swiper-wrapper">
+				{% for item in node.field_patient_testimonials %}
+					{% set testimonial_item = item.entity %}
+
+					<div class="testimonial-item swiper-slide text-center flex-center">
+						<div class="content-wrap flex-column-center">
+							<h4 class="heading32">{{testimonial_item.field_title.value}}</h4>
+							{{testimonial_item.field_description.value|raw}}
+							<div class="author flex-column-center flex-justify-center">
+								<h5>{{testimonial_item.field_card_title.value}}</h5>
+								<span>{{testimonial_item.field_cta_title.value}}</span>
+							</div>
+						</div>
+					</div>
+				{% endfor %}
+				<!-- testimonial-item -->
+
+			</div>
+
+			<div class="swiper-nav">
+				<div class="swiper-pagination"></div>
+				<div class="swiper-button-prev"></div>
+				<div class="swiper-button-next"></div>
+			</div>
+		</div>
+	</div>
+</section>
+
+{% if node.field_image_link_block is not empty %}
+	<section class="community-block">
+		<div class="container">
+			<div class="community-carousel swiper carousel nav-custom">
+				<div class="swiper-wrapper">
+					{% for slider_items in node.field_image_link_block %}
+						{% set slider_item = slider_items.entity %}
+
+
+						{% if slider_item is not empty %}
+							<div class="community-item swiper-slide flex">
+								{% if slider_item.field_image.entity is not empty %}
+									{% set slider_image_entity = slider_item.field_image.entity %}
+									{% set slider_media_entity = slider_image_entity.field_media_image.entity %}
+
+									{% if slider_media_entity is not empty %}
+										<img src="{{ file_url(slider_media_entity.uri.value) }}" alt="about image">
+									{% endif %}
+								{% endif %}
+
+								<div class="floating-content flex-center">
+									<div class="content-wrap flex-column-start">
+										{% if slider_item.field_title.value is not empty %}
+											<h3 class="heading32">{{ slider_item.field_title.value }}</h3>
+										{% endif %}
+										{% if slider_item.field_description.value is not empty %}
+											<p>{{ slider_item.field_description.value|raw }}</p>
+										{% endif %}
+
+										{% for item in slider_item.field_link %}
+											{% if item.title is not empty and item.url is not empty %}
+												<a href="{{ item.url }}" class="btn btn-primary">
+													{{ item.title }}
+												</a>
+											{% endif %}
+										{% endfor %}
+
+									</div>
+								</div>
+							</div>
+						{% endif %}
+					{% endfor %}
+				</div>
+
+				<div class="swiper-nav">
+					<div class="swiper-pagination"></div>
+					<div class="swiper-button-prev"></div>
+					<div class="swiper-button-next"></div>
+				</div>
+			</div>
+		</div>
+	</section>
+{% endif %}
+
+{{ drupal_view('product_view', 'tier_1') }}
+
+{% if node.field_news_section is not empty %}
+	<section class="news-cards-block">
+		<div class="container flex-column">
+			{% if node.field_news_section.entity.field_section_title is not empty %}
+				<h4 class="heading32">{{ node.field_news_section.entity.field_section_title.value }}</h4>
+			{% endif %}
+			<div class="news-cards-carousel swiper carousel nav-right">
+				<div class="swiper-wrapper">
+
+					{% for item in news %}
+
+						<div class="news-card-item swiper-slide flex-column">
+							<div class="image-wrap">
+								<img src="{{ item.banner_img }}" alt="News banner image">
+							</div>
+							<div class="content-wrap flex-column-start">
+								<span class="category">{{ item.category }}</span>
+								<h6 class="heading20">{{ item.title }}</h6>
+								<span class="date">{{ item.published_date|date("F, Y") }}</span>
+								{{ item.description|replace({'/<a\b[^>]*>(.*?)<\/a>/i': '\1'})|raw }}
+								<a href="{{ item.link }}" class="more-link">View</a>
+							</div>
+						</div>
+
+					{% endfor %}
+
+				</div>
+				<div class="swiper-nav">
+					<div class="swiper-pagination"></div>
+					<div class="swiper-button-prev"></div>
+					<div class="swiper-button-next"></div>
+				</div>
+			</div>
+		</div>
+	</section>
+{% endif %}</main>{{ content.field_location_home }}

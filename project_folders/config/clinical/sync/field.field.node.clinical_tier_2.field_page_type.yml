@@ -1,0 +1,21 @@
+uuid: 86800055-ac23-4509-8330-313e1c7d2d84
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_page_type
+    - node.type.clinical_tier_2
+  module:
+    - options
+id: node.clinical_tier_2.field_page_type
+field_name: field_page_type
+entity_type: node
+bundle: clinical_tier_2
+label: 'Page Type'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

@@ -1,0 +1,25 @@
+uuid: 2d9db9d9-ce3b-488b-9a7c-509a16dd03c2
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:footer_3:a6c09323-0443-4854-bee0-eb6a027b6740'
+  module:
+    - block_content
+  theme:
+    - clinical_theme
+id: clinical_theme_footer3block
+theme: clinical_theme
+region: footer3
+weight: 0
+provider: null
+plugin: 'block_content:a6c09323-0443-4854-bee0-eb6a027b6740'
+settings:
+  id: 'block_content:a6c09323-0443-4854-bee0-eb6a027b6740'
+  label: 'Footer 3 Block'
+  label_display: visible
+  provider: block_content
+  status: true
+  info: ''
+  view_mode: full
+visibility: {  }

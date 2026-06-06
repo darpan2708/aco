@@ -1,0 +1,21 @@
+uuid: 20debb01-ff2b-4a96-968f-436083b48faa
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_bottom_space
+    - paragraphs.paragraphs_type.image_block
+id: paragraph.image_block.field_bottom_space
+field_name: field_bottom_space
+entity_type: paragraph
+bundle: image_block
+label: 'Bottom Space'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

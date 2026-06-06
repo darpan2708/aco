@@ -1,0 +1,55 @@
+uuid: a8605612-a422-47e4-9ad7-9ed9d7751e55
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.feature_card_items.field_feature_card_item_descript
+    - field.field.paragraph.feature_card_items.field_feature_card_item_image
+    - field.field.paragraph.feature_card_items.field_feature_card_item_link
+    - field.field.paragraph.feature_card_items.field_feature_card_item_title
+    - paragraphs.paragraphs_type.feature_card_items
+  module:
+    - link
+    - text
+id: paragraph.feature_card_items.default
+targetEntityType: paragraph
+bundle: feature_card_items
+mode: default
+content:
+  field_feature_card_item_descript:
+    type: text_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_feature_card_item_image:
+    type: entity_reference_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: false
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  field_feature_card_item_link:
+    type: link
+    label: above
+    settings:
+      trim_length: 80
+      url_only: false
+      url_plain: false
+      rel: ''
+      target: ''
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_feature_card_item_title:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden: {  }

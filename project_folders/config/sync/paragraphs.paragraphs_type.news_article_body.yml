@@ -1,0 +1,10 @@
+uuid: bc72040a-e57d-4375-87a0-2bd35560e7fd
+langcode: en
+status: true
+dependencies: {  }
+id: news_article_body
+label: 'News Article Body'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

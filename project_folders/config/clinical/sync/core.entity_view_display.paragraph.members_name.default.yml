@@ -1,0 +1,22 @@
+uuid: 47812e05-9190-4a60-a8fe-24435c3127ff
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.members_name.field_members_name
+    - paragraphs.paragraphs_type.members_name
+  module:
+    - text
+id: paragraph.members_name.default
+targetEntityType: paragraph
+bundle: members_name
+mode: default
+content:
+  field_members_name:
+    type: text_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 2
+    region: content
+hidden: {  }

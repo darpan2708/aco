@@ -1,0 +1,25 @@
+uuid: c4c5dd6d-d5d5-4f72-a658-8207978379c5
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.content_block_pargraph.field_content_block
+    - paragraphs.paragraphs_type.content_block_pargraph
+id: paragraph.content_block_pargraph.default
+targetEntityType: paragraph
+bundle: content_block_pargraph
+mode: default
+content:
+  field_content_block:
+    type: entity_reference_autocomplete
+    weight: 0
+    region: content
+    settings:
+      match_operator: CONTAINS
+      match_limit: 10
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+hidden:
+  created: true
+  status: true

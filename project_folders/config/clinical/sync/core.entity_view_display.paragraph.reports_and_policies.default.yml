@@ -1,0 +1,42 @@
+uuid: cc03d2a6-6ebe-427b-894e-f86de37d357f
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.reports_and_policies.field_description
+    - field.field.paragraph.reports_and_policies.field_pdf_reference
+    - field.field.paragraph.reports_and_policies.field_title
+    - paragraphs.paragraphs_type.reports_and_policies
+  module:
+    - entity_reference_revisions
+    - text
+id: paragraph.reports_and_policies.default
+targetEntityType: paragraph
+bundle: reports_and_policies
+mode: default
+content:
+  field_description:
+    type: text_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_pdf_reference:
+    type: entity_reference_revisions_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_title:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden: {  }

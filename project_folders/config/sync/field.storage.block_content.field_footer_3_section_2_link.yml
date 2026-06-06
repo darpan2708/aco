@@ -1,0 +1,19 @@
+uuid: fe048308-c213-481d-a21e-457ce1e59056
+langcode: en
+status: true
+dependencies:
+  module:
+    - block_content
+    - link
+id: block_content.field_footer_3_section_2_link
+field_name: field_footer_3_section_2_link
+entity_type: block_content
+type: link
+settings: {  }
+module: link
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

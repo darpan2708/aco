@@ -1,0 +1,375 @@
+{#
+/**
+ * @file
+ * Default theme implementation to display a node.
+ *
+ * Available variables:
+ * - node: The node entity with limited access to object properties and methods.
+ *   Only method names starting with "get", "has", or "is" and a few common
+ *   methods such as "id", "label", and "bundle" are available. For example:
+ *   - node.getCreatedTime() will return the node creation timestamp.
+ *   - node.hasField('field_example') returns TRUE if the node bundle includes
+ *     field_example. (This does not indicate the presence of a value in this
+ *     field.)
+ *   - node.isPublished() will return whether the node is published or not.
+ *   Calling other methods, such as node.delete(), will result in an exception.
+ *   See \Drupal\node\Entity\Node for a full list of public properties and
+ *   methods for the node object.
+ * - label: (optional) The title of the node.
+ * - content: All node items. Use {{ content }} to print them all,
+ *   or print a subset such as {{ content.field_example }}. Use
+ *   {{ content|without('field_example') }} to temporarily suppress the printing
+ *   of a given child element.
+ * - author_picture: The node author user entity, rendered using the "compact"
+ *   view mode.
+ * - metadata: Metadata for this node.
+ * - date: (optional) Themed creation date field.
+ * - author_name: (optional) Themed author name field.
+ * - url: Direct URL of the current node.
+ * - display_submitted: Whether submission information should be displayed.
+ * - attributes: HTML attributes for the containing element.
+ *   The attributes.class element may contain one or more of the following
+ *   classes:
+ *   - node: The current template type (also known as a "theming hook").
+ *   - node--type-[type]: The current node type. For example, if the node is an
+ *     "Article" it would result in "node--type-article". Note that the machine
+ *     name will often be in a short form of the human readable label.
+ *   - node--view-mode-[view_mode]: The View Mode of the node; for example, a
+ *     teaser would result in: "node--view-mode-teaser", and
+ *     full: "node--view-mode-full".
+ *   The following are controlled through the node publishing options.
+ *   - node--promoted: Appears on nodes promoted to the front page.
+ *   - node--sticky: Appears on nodes ordered above other non-sticky nodes in
+ *     teaser listings.
+ *   - node--unpublished: Appears on unpublished nodes visible only to site
+ *     admins.
+ * - title_attributes: Same as attributes, except applied to the main title
+ *   tag that appears in the template.
+ * - content_attributes: Same as attributes, except applied to the main
+ *   content tag that appears in the template.
+ * - author_attributes: Same as attributes, except applied to the author of
+ *   the node tag that appears in the template.
+ * - title_prefix: Additional output populated by modules, intended to be
+ *   displayed in front of the main title tag that appears in the template.
+ * - title_suffix: Additional output populated by modules, intended to be
+ *   displayed after the main title tag that appears in the template.
+ * - view_mode: View mode; for example, "teaser" or "full".
+ * - teaser: Flag for the teaser state. Will be true if view_mode is 'teaser'.
+ * - page: Flag for the full page state. Will be true if view_mode is 'full'.
+ * - readmore: Flag for more state. Will be true if the teaser content of the
+ *   node cannot hold the main body content.
+ * - logged_in: Flag for authenticated user status. Will be true when the
+ *   current user is a logged-in member.
+ * - is_admin: Flag for admin user status. Will be true when the current user
+ *   is an administrator.
+ *
+ * @see template_preprocess_node()
+ *
+ * @ingroup themeable
+ */
+#}
+
+<main class="research-landing-page">
+
+
+	<section class="hero-block">
+		<div class="container flex-center-space-between">
+			<div class="hero-text flex-column">
+				{% if node.field_banner.entity.field_banner_title.value %}
+					<h1 class="heading64">{{node.field_banner.entity.field_banner_title.value}}</h1>
+				{% endif %}
+				{% if node.field_banner.entity.field_banner_sub_title.value %}
+					<span class="sub-heading">{{node.field_banner.entity.field_banner_sub_title.value}}</span>
+				{% endif %}
+				{% if node.field_banner.entity.field_banner_description.value %}
+					{{node.field_banner.entity.field_banner_description.value|raw}}
+				{% endif %}
+
+				<div class="btns-block flex-start flex-wrap">
+
+					{% if node.field_banner.entity.field_banner_link_1.0.url %}
+						<a href="{{node.field_banner.entity.field_banner_link_1.0.url}}" class="btn btn-primary">{{node.field_banner.entity.field_banner_link_1.title}}</a>
+					{% endif %}
+
+					{% if node.field_banner.entity.field_banner_link_2.0.url %}
+						<a href="{{node.field_banner.entity.field_banner_link_2.0.url}}" class="btn btn-primary">{{node.field_banner.entity.field_banner_link_2.title}}</a>
+					{% endif %}
+
+				</div>
+			</div>
+			<div class="hero-image frame frame-top-right frame-medium {{node.field_banner_frame_color.value}}">
+				{% set banner_image_entity = node.field_banner.entity.field_banner_image.entity %}
+				{% set banner_media_entity = banner_image_entity.field_media_image.entity %}
+				<div class="image-wrap">
+					<img src="{{file_url(banner_media_entity.uri.value)}}" alt="Banner Image">
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<section class="course-search-block news-search-block">
+		<div class="container flex-column">
+			{% if node.field_institute_img|length %}
+				{% set banner_img = node.field_institute_img[0] %}
+				<div class="logo-wrap flex-center-center">
+					{% if banner_img %}
+						<img src="{{ file_url(banner_img.entity.uri.value) }}" alt="{{ banner_img.alt }}">
+					{% endif %}
+				</div>
+			{% endif %}
+			<h1 class="heading64 text-center">Research Projects</h1>
+			{{ drupal_view('research_view', 'research_top_block') }}
+
+		</div>
+	</section>
+
+
+	<section class="type-block ac-primary">
+		<div class="container flex-column">
+			<label class="text-center heading30">Popular Research Topics</label>
+			{{ drupal_view('research_view', 'research_category_block') }}
+		</div>
+	</section>
+
+
+	{# {{ drupal_view('research_view', 'featured_research') }} #}
+
+
+	<section class="courses-block">
+		<div class="container">
+			<div class="courses-carousel swiper carousel nav-left">
+				<div class="swiper-wrapper">
+					{% for item in node.field_benefits_blocks %}
+						{% set benefit_paragraph = item.entity %}
+						<div class="course-item swiper-slide flex-start-space-between">
+							<div class="content-wrap flex-column-start">
+								<span class="pre-heading">{{node.field_sub_title.value}}</span>
+
+								<h4 class="heading42">{{benefit_paragraph.field_title.value  }}</h4>
+								{{benefit_paragraph.field_description.value|raw }}
+								{# <a href="{{ path('entity.node.canonical', {'node': item.id()}) }}" class="btn btn-primary">Learn more</a> #}
+							</div>
+							{% set media_entity = benefit_paragraph.field_image.entity %}
+							{% set image_entity = media_entity.field_media_image.entity %}
+							<div class="image-wrap">
+								<img src="{{file_url(image_entity.uri.value)}}" alt="featured banner image">
+							</div>
+						</div>
+						<!-- course-item -->
+					{% endfor %}
+				</div>
+				<div class="swiper-pagination"></div>
+				<div class="swiper-nav">
+					<div class="swiper-button-prev"></div>
+					<div class="swiper-button-next"></div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+
+	{{ drupal_view('research_view', 'filtered_research') }}
+
+
+	{{ drupal_menu('research-block-menu') }}
+
+
+	<section class="four-column-block">
+		<div class="container flex-column">
+			<h3 class="heading40 text-center">Learn More</h3>
+			<div class="columns-wrap flex flex-wrap">
+				{% set other_pages_reference = node.field_other_pages_reference %}
+				{% for item in other_pages_reference %}
+					{% set other_pages = item.entity %}
+					<a href="{{other_pages.field_cta_link.0.url}}" class="column flex-column">
+
+						{% if other_pages.field_nvri_img|length %}
+							{% set banner_img = other_pages.field_nvri_img[0] %}
+							{% if banner_img %}
+								<div class="image-wrap">
+									<img src="{{ file_url(banner_img.entity.uri.value) }}" alt="{{ banner_img.alt }}">
+								</div>
+
+							{% endif %}
+						{% endif %}
+						<div class="content-wrap flex-column-start">
+							<h4 class="heading25">{{other_pages.field_title.value}}</h4>
+							{{other_pages.field_description.value|raw}}
+
+							<span class="more-link">{{other_pages.field_cta_link.title}}</span>
+						</div>
+					</a>
+				{% endfor %}
+
+			</div>
+		</div>
+	</section>
+
+
+	{% set reference_page_entity = node.field_reference_page %}
+	{% if reference_page_entity|length > 0 %}
+		<section class="about-block">
+			<div class="container">
+				<div class="about-carousel swiper carousel nav-right">
+					<div class="swiper-wrapper">
+						{% for item in reference_page_entity %}
+							{% set reference_page = item.entity %}
+							<div class="about-item swiper-slide flex-center">
+								{% set page_media_entity = reference_page.field_image.entity %}
+								{% set page_image_entity = page_media_entity.field_media_image.entity %}
+								<img src="{{file_url(page_image_entity.uri.value)}}" alt="image">
+
+								<div class="floating-content flex-column-start ac-primary">
+									<h3 class="heading64">{{reference_page.field_title.value}}</h3>
+									{{reference_page.field_description.value|raw }}
+
+
+									<a href="{{reference_page.field_link.0.url}}" class="btn btn-primary">{{reference_page.field_link.title}}</a>
+								</div>
+							</div>
+							<!-- about-item -->
+
+						{% endfor %}
+
+					</div>
+
+					<div class="swiper-pagination"></div>
+					<div class="swiper-nav">
+						<div class="swiper-button-prev"></div>
+						<div class="swiper-button-next"></div>
+					</div>
+				</div>
+			</div>
+		</section>
+	{% endif %}
+
+
+	<section class="courses-block">
+		<div class="container">
+			<div class="courses-carousel swiper carousel nav-left">
+				<div class="swiper-wrapper">
+
+					{% set nvri_history_reference = node.field_nvri_history %}
+					{% for item in nvri_history_reference %}
+						{% set nvri_history = item.entity %}
+						<div class="course-item swiper-slide flex-start-space-between">
+							<div class="content-wrap flex-column-start">
+								<span class="pre-heading">NVRI History</span>
+
+								{% if nvri_history.field_title.value is not empty %}
+								<h4 class="heading42">{{nvri_history.field_title.value}}</h4>
+								{% endif %}
+
+								{% if nvri_history.field_sub_title.value is not empty %}
+								<span class="date">{{nvri_history.field_sub_title.value}}</span>
+								{% endif %}
+								
+								{% if nvri_history.field_description.value is not empty %}
+								{{nvri_history.field_description.value|raw}}
+								{% endif %}
+							</div>
+
+							{% if nvri_history.field_nvri_img|length %}
+								{% set banner_img = nvri_history.field_nvri_img[0] %}
+								{% if banner_img %}
+									<div class="image-wrap">
+										<img src="{{ file_url(banner_img.entity.uri.value) }}" alt="{{ banner_img.alt }}">
+									</div>
+								{% endif %}
+							{% endif %}
+						</div>
+					{% endfor %}
+				</div>
+				<div class="swiper-pagination"></div>
+				<div class="swiper-nav">
+					<div class="swiper-button-prev"></div>
+					<div class="swiper-button-next"></div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+
+	{% set image_entities = node.field_support_img %}
+	{% if image_entities|length > 0 %}
+		<section class="partners-block">
+			<div class="container flex-column text-center">
+				<h2 class="heading64">Supported by</h2>
+				<div class="partners-wrap flex-center-space-between">
+					<div class="swiper-wrapper">
+
+						{% for item in image_entities %}
+							{% set banner_img = item.entity %}
+							{% if banner_img %}
+								<div class="partner-item">
+									<img src="{{ file_url(banner_img.uri.value) }}" alt="{{ banner_img.alt or 'support image' }}">
+								</div>
+							{% endif %}
+						{% endfor %}
+					</div>
+				</div>
+			</div>
+		</section>
+	{% endif %}
+
+
+	{% set related_news_reference = node.field_related_research %}
+	{% if related_news_reference|length > 0 %}
+		<section class="news-block">
+			<div class="container flex-column-start">
+				<h2 class="heading64">Related Research News</h2>
+				<div class="news-carousel swiper carousel nav-center">
+					<div class="swiper-wrapper">
+						{% for item in related_news_reference %}
+							{% set related_news = item.entity %}
+							{% if related_news %}
+								<a href="{{ path('entity.node.canonical', {'node': related_news.id()}) }}" class="collection-item swiper-slide flex-column">
+									<div class="image-wrap">
+										{% if related_news.field_banner_img|length %}
+											{% set banner_img = related_news.field_banner_img[0] %}
+											{% if banner_img %}
+												<img src="{{ file_url(banner_img.entity.uri.value) }}" alt="{{ banner_img.alt }}">
+											{% endif %}
+										{% endif %}
+									</div>
+									{% set research_entity = related_news.field_research_status.entity %}
+									{% if research_entity and research_entity.name.value == 'Active - Seeking Participants' %}
+										<span class="exclusive-tag ac-primary text-center">Seeking Participants</span>
+									{% endif %}
+
+									<div class="content-wrap flex-column-start">
+										<div class="tags-wrap flex flex-start-space-between">
+											{% set research_status = related_news.field_research_status.entity %}
+											<span class="tag">{{research_status.name.value}}</span>
+										</div>
+										<h4 class="heading25">{{related_news.title.value}}</h4>
+										<span class="date category">{{related_news.field_published_date.value| date('F, Y') }}</span>
+										{% set description = related_news.field_description.value %}
+										{% if description is not iterable %}
+											{% set trimmed_description = description|striptags|slice(0, 65) %}
+										{% else %}
+											{% set trimmed_description = description|first|striptags|slice(0, 65) %}
+										{% endif %}
+
+										<p>{{ trimmed_description }}
+											{% if description|length > 65 %}...
+											{% endif %}
+										</p>
+										<span class="more-link">View</span>
+									</div>
+								</a>
+							{% endif %}
+						{% endfor %}
+					</div>
+					<div class="swiper-pagination"></div>
+					<div class="swiper-nav">
+						<div class="swiper-button-prev"></div>
+						<div class="swiper-button-next"></div>
+					</div>
+				</div>
+			</div>
+		</section>
+	{% endif %}
+
+
+</main>

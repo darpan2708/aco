@@ -1,0 +1,31 @@
+uuid: 75da9ee5-c3b2-4de4-a8bc-c3dae0c3f78f
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.contact_card.field_contact_card_description
+    - field.field.paragraph.contact_card.field_contact_card_title
+    - paragraphs.paragraphs_type.contact_card
+  module:
+    - text
+id: paragraph.contact_card.default
+targetEntityType: paragraph
+bundle: contact_card
+mode: default
+content:
+  field_contact_card_description:
+    type: text_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_contact_card_title:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden: {  }

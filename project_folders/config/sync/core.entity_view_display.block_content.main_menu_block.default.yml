@@ -1,0 +1,39 @@
+uuid: 97e55b1e-e7da-48ec-bee2-26299fcd8fec
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.main_menu_block
+    - field.field.block_content.main_menu_block.field_menu
+    - field.field.block_content.main_menu_block.field_referenced_block
+    - field.field.block_content.main_menu_block.field_top_header_menu
+id: block_content.main_menu_block.default
+targetEntityType: block_content
+bundle: main_menu_block
+mode: default
+content:
+  field_menu:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_referenced_block:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_top_header_menu:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 3
+    region: content
+hidden: {  }

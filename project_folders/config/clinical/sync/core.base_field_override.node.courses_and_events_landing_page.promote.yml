@@ -1,0 +1,22 @@
+uuid: 979eb4f4-843a-4870-9afc-2b39554bd121
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.courses_and_events_landing_page
+id: node.courses_and_events_landing_page.promote
+field_name: promote
+entity_type: node
+bundle: courses_and_events_landing_page
+label: 'Promoted to front page'
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

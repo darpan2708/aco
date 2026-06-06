@@ -1,0 +1,29 @@
+uuid: 77661c0f-5c02-4b75-b485-8bf4b67844e3
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.banner
+    - field.storage.node.field_about_us_professional_bann
+    - node.type.about_us_professional
+id: node.about_us_professional.field_about_us_professional_bann
+field_name: field_about_us_professional_bann
+entity_type: node
+bundle: about_us_professional
+label: 'About us (Professional) Banner'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:block_content'
+  handler_settings:
+    target_bundles:
+      banner: banner
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

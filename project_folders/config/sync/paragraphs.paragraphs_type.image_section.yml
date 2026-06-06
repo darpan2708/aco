@@ -1,0 +1,10 @@
+uuid: bea4fa92-0e44-4317-b4aa-73175ce35e96
+langcode: en
+status: true
+dependencies: {  }
+id: image_section
+label: 'Image Section'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

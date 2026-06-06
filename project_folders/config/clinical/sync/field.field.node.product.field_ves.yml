@@ -1,0 +1,21 @@
+uuid: f69c9b44-912d-416c-a691-21a376608702
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ves
+    - node.type.product
+  module:
+    - options
+id: node.product.field_ves
+field_name: field_ves
+entity_type: node
+bundle: product
+label: VES
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

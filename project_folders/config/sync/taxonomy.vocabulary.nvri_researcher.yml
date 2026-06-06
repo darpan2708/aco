@@ -1,0 +1,9 @@
+uuid: 08b4d8f7-b1f3-467f-a5e8-d13c9d62fc14
+langcode: en
+status: true
+dependencies: {  }
+name: 'NVRI Researcher'
+vid: nvri_researcher
+description: null
+weight: 0
+new_revision: false

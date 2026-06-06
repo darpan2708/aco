@@ -1,0 +1,96 @@
+{# <pre>
+    {{ dump(items) }}
+</pre>
+
+{% for item in items %}
+  {{ item.content }}
+{% endfor %} #}
+
+<section class="location-finder-block">
+	<div class="container flex-column">
+		<div class="title-group">
+			<h3 class="heading32 text-center">Find one of our locations</h3>
+		</div>
+		<div class="locations-wrap flex">
+			<div class="finder-group flex-column">
+				<div class="location-search-group flex-column">
+					<div class="search-header flex-center-space-between">
+						<h4 class="heading24">Find a Location</h4>
+						<a href="#" class="filter-toggle">Filters</a>
+					</div>
+					<form>
+						<input type="text" name="location-search" placeholder="Search by name, location etc...">
+						<input type="submit" value="Search" class="no-text">
+					</form>
+					<div class="flex-start-end">
+						<a href="#" class="geo-location">Use your current location...</a>
+					</div>
+				</div>
+				<div class="locations-list flex-column">
+
+					{% for item in element["#object"].field_location_block %}
+
+
+						{% set location_details = item.entity.field_location_.entity %}
+
+						<div class="location-item flex-column-start">
+							<h4 class="heading24">{{item.entity.title.value}}</h4>
+							<address class="address pin">{{location_details.field_title.value}}</address>
+							<div class="hours-group time flex-column">
+								{{location_details.field_opening_hours.value|raw}}
+							</div>
+							<p>{{location_details.field_description.value|raw}}</p>
+
+							<a href="{{ path('entity.node.canonical', {'node': item.entity.id()}) }}" class="btn btn-primary">View Location</a>
+						</div>
+					{% endfor %}
+					<!-- LOCATION ITEM -->
+				</div>
+
+			</div>
+
+			<div class="filters-wrap flex-column-start">
+				<hgroup class="heading-group flex-center-space-between">
+					<h6 class="heading24">Filters</h6>
+					<a href="#" class="back-link">Go Back</a>
+				</hgroup>
+				<div class="category-selector-wrap flex-column">
+					<label for="category-selector">Showing</label>
+					<select name="category-selector" id="category-selector" class="custom-select">
+						<option value="0">Clinics</option>
+						<option value="1">Example</option>
+					</select>
+				</div>
+
+				<div class="services-selectors flex-column">
+					<label>Services</label>
+					<div
+						class="checkboxes-wrap flex-column">{# <div class="custom-checkbox">
+																																																																																																					</div> #}
+					</div>
+				</div>
+				<a href="#" class="btn btn-primary">Apply Filters</a>
+			</div>
+
+			<div class="location-detail-wrap flex-column-start">
+				<hgroup class="heading-group flex-center-space-between">
+					<h6 class="heading24">Location</h6>
+					<a href="#" class="back-link">Go Back</a>
+				</hgroup>
+				<address class="address">123 Something st, Melb, VIC, 3000</address>
+				<p>Rorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vulputate libero et velit interdum, ac aliquet odio mattis. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Curabitur tempus urna at turpis condimentum lobortis.</p>
+				<div class="contact-info flex-column">
+					<label>Contact</label>
+					<span class="phone">04+ 9887 1303</span>
+					<span class="email">LocationNameACO@gmail.com</span>
+				</div>
+				<a href="#" class="btn btn-primary">View Location Page</a>
+			</div>
+
+		</div>
+		<div class="locations-map">
+			{% set image = element["#object"].field_image.entity %}
+			<img src="{{ file_url(image.uri.value) }}" alt="Hero Image">
+		</div>
+	</div>
+</div></section>

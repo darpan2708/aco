@@ -1,0 +1,7 @@
+uuid: 6d8afdb8-6010-4d44-ac9d-d9df5ed57b81
+langcode: en
+status: false
+dependencies: {  }
+formId: node_ves_landing_form
+captchaType: default
+label: node_ves_landing_form

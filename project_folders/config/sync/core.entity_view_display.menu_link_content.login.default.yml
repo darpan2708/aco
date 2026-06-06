@@ -1,0 +1,25 @@
+uuid: 1dad5c62-f877-4d49-890f-5020feb9d878
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.menu_link_content.login.field_menu_description
+    - system.menu.login
+id: menu_link_content.login.default
+targetEntityType: menu_link_content
+bundle: login
+mode: default
+content:
+  children:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_menu_description:
+    type: basic_string
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 3
+    region: content
+hidden: {  }

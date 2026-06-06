@@ -1,0 +1,42 @@
+uuid: 8cb74c65-d730-4582-81c3-67f2229dbb31
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.embedded_form.field_form_code
+    - field.field.paragraph.embedded_form.field_form_data_id
+    - field.field.paragraph.embedded_form.field_form_link_text
+    - paragraphs.paragraphs_type.embedded_form
+  module:
+    - text
+id: paragraph.embedded_form.default
+targetEntityType: paragraph
+bundle: embedded_form
+mode: default
+content:
+  field_form_code:
+    type: text_textarea
+    weight: 2
+    region: content
+    settings:
+      rows: 5
+      placeholder: ''
+    third_party_settings: {  }
+  field_form_data_id:
+    type: number
+    weight: 0
+    region: content
+    settings:
+      placeholder: ''
+    third_party_settings: {  }
+  field_form_link_text:
+    type: string_textfield
+    weight: 1
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+hidden:
+  created: true
+  status: true

@@ -1,0 +1,26 @@
+uuid: 7afdfd2d-6137-4e97-bcff-a73f5f83ef6b
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_description
+    - filter.format.basic_html
+    - filter.format.full_html
+    - paragraphs.paragraphs_type.accordion
+  module:
+    - text
+id: paragraph.accordion.field_description
+field_name: field_description
+entity_type: paragraph
+bundle: accordion
+label: 'Accordion Description'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats:
+    - basic_html
+    - full_html
+field_type: text_long

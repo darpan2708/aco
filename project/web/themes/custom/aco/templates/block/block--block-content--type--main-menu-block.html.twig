@@ -1,0 +1,24 @@
+<div class="header-bottom flex-center-space-between">
+	<nav class="">
+		<ul class="flex">
+			{% for item in main_menu %}
+				<li>
+					<a href="{{item.url}}">{{item.title}}</a>
+					{% if item[ "submenu" ] %}
+						<div class="sub-menu">
+							<ul class="links-wrap">
+								{% for submenu in item[ "submenu" ] %}
+									<li>
+										<a href="{{submenu.url}}">{{submenu.title}}</a>
+									</li>
+								{% endfor %}
+							</ul>
+						</div>
+					{% endif %}
+				</li>
+			{% endfor %}
+		</ul>
+	</nav>
+	<a href="#" class="login-btn">Login</a>
+</div>
+

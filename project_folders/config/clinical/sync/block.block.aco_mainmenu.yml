@@ -1,0 +1,25 @@
+uuid: 4d1cd454-d68d-4fe9-991b-ded52cf81660
+langcode: en
+status: false
+dependencies:
+  config:
+    - system.menu.main-menu
+  module:
+    - system
+  theme:
+    - aco
+id: aco_mainmenu
+theme: aco
+region: header
+weight: -5
+provider: null
+plugin: 'system_menu_block:main-menu'
+settings:
+  id: 'system_menu_block:main-menu'
+  label: 'Main Menu'
+  label_display: visible
+  provider: system
+  level: 1
+  depth: 0
+  expand_all_items: false
+visibility: {  }

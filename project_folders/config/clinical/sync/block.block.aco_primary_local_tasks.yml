@@ -1,0 +1,22 @@
+uuid: d96b250b-b8c3-42a8-87f6-6a347e7d4bab
+langcode: en
+status: false
+dependencies:
+  theme:
+    - aco
+_core:
+  default_config_hash: nGE3EoPQQaQCuqTUtZgw0-KIzmrqdKDzdNQf2JyPUt4
+id: aco_primary_local_tasks
+theme: aco
+region: topheader
+weight: -4
+provider: null
+plugin: local_tasks_block
+settings:
+  id: local_tasks_block
+  label: 'Primary tabs'
+  label_display: '0'
+  provider: core
+  primary: true
+  secondary: false
+visibility: {  }

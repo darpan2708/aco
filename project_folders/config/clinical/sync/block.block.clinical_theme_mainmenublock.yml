@@ -1,0 +1,21 @@
+uuid: 518b1809-103e-468a-9ec8-de4b5f489c78
+langcode: en
+status: false
+dependencies:
+  theme:
+    - clinical_theme
+id: clinical_theme_mainmenublock
+theme: clinical_theme
+region: header
+weight: -6
+provider: null
+plugin: 'block_content:b8b8d3dd-cccd-487e-997f-2f35a76821ee'
+settings:
+  id: 'block_content:b8b8d3dd-cccd-487e-997f-2f35a76821ee'
+  label: 'Main Menu Block'
+  label_display: visible
+  provider: block_content
+  status: true
+  info: ''
+  view_mode: full
+visibility: {  }

@@ -1,0 +1,80 @@
+<pre>
+    {{ dump(paragraph) }}
+</pre>
+<span>{{ item._entity.created.value }}</span>
+<span>{{ content }}</span>
+<pre>
+    {{ dump(element["#object"].field_location_.entity) }}
+</pre>
+
+{% set location_details = element["#object"].field_location_.entity %}
+{{location_details.field_title.value|raw}}
+{{location_details.field_description.value|raw}}
+{{location_details.field_news_description.value|raw}}
+
+<h5 class="heading20">{{location_details.field_contact.entity.field_title.value}}</h5>
+<span class="phone">{{location_details.field_contact.entity.field_contact_number.value}}</span>
+<span class="email">{{location_details.field_contact.entity.field_email.value}}</span>
+{# {{ drupal_view('services_by_location', 'services', node.id) }} #}
+
+		{% set cta = location_details.field_about_us_cta.entity %}
+
+		{{cta.field_cta_title.value}}
+		
+			<a href="{{cta.field_cta_link.uri}}" class="btn btn-primary">{{cta.field_cta_link.title}}</a>
+
+
+
+
+		{% set image_link_card = location_details.field_image_link_block.entity %}
+
+
+				{{image_link_card.field_title.value}}
+				{{image_link_card.field_description.value|raw}}
+				<a href="{{image_link_card.field_link.uri}}" class="btn btn-primary">{{image_link_card.field_link.title}}</a>
+	
+				{% set image_link_card_image_entity = image_link_card.field_image.entity %}
+				{% set image_link_card_media_entity = image_link_card_image_entity.field_media_image.entity %}
+				<img src="{{file_url(image_link_card_media_entity.uri.value)}}" alt="general image">
+
+
+
+                {% set card_section = location_details.field_card_section.entity %}
+				<h2>{{card_section.field_card_title.value}}</h2>
+				<p>{{card_section.field_card_description.value|raw}}</p>
+				<a href="{{card_section.field_card_link.uri}}" class="btn btn-primary">{{card_section.field_card_link.title}}</a>
+			</div>
+
+
+
+
+				{% for items in card_section.field_card_items %}
+
+							{% set item = items.entity %}
+
+							{% set card_image_entity = item.field_card_item_image.entity %}
+
+							{% set card_media_entity = card_image_entity.field_media_image.entity %}
+							<img src="{{file_url(card_media_entity.uri.value)}}" alt="transport">
+							<h5>{{item.field_card_item_title.value}}</h5>
+						</div>
+						<p>{{item.field_card_item_description.value|raw}}</p>
+					</div>
+				{% endfor %}
+
+
+
+
+
+
+                					{% for item in location_details.field_patient_testimonials %}
+						{% set testimonial_item = item.entity %}
+
+	
+							{{testimonial_item.field_title.value}}
+								{{testimonial_item.field_description.value|raw}}
+		
+									{{testimonial_item.field_card_title.value}}
+                                    {{testimonial_item.field_cta_title.value}}
+
+					{% endfor %}

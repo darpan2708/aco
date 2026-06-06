@@ -1,0 +1,10 @@
+uuid: baf06c56-a267-4fdb-93b9-279717783d38
+langcode: en
+status: true
+dependencies: {  }
+id: patient_stories
+label: 'Patient Stories'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

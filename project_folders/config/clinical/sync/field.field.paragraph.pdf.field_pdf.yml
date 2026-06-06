@@ -1,0 +1,29 @@
+uuid: d57b814a-9370-4284-8f76-3f4997a543f4
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_pdf
+    - media.type.document
+    - paragraphs.paragraphs_type.pdf
+id: paragraph.pdf.field_pdf
+field_name: field_pdf
+entity_type: paragraph
+bundle: pdf
+label: PDF
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:media'
+  handler_settings:
+    target_bundles:
+      document: document
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

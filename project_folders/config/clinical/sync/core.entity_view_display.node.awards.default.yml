@@ -1,0 +1,67 @@
+uuid: 38c314de-8d23-4edd-a9c0-fb38a765aa6c
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.awards.field_aco_fellows_reference
+    - field.field.node.awards.field_award_recipients
+    - field.field.node.awards.field_fellows_title
+    - field.field.node.awards.field_life_member_title
+    - field.field.node.awards.field_life_members_reference
+    - node.type.awards
+  module:
+    - entity_reference_revisions
+    - text
+    - user
+id: node.awards.default
+targetEntityType: node
+bundle: awards
+mode: default
+content:
+  field_aco_fellows_reference:
+    type: entity_reference_revisions_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 107
+    region: content
+  field_award_recipients:
+    type: entity_reference_revisions_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 103
+    region: content
+  field_fellows_title:
+    type: text_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 105
+    region: content
+  field_life_member_title:
+    type: text_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 104
+    region: content
+  field_life_members_reference:
+    type: entity_reference_revisions_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 106
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden: {  }

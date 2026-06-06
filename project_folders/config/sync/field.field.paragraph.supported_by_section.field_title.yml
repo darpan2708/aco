@@ -1,0 +1,19 @@
+uuid: dcbc0245-3277-4380-985b-d9fa81e6271b
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_title
+    - paragraphs.paragraphs_type.supported_by_section
+id: paragraph.supported_by_section.field_title
+field_name: field_title
+entity_type: paragraph
+bundle: supported_by_section
+label: 'Support Section Title'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

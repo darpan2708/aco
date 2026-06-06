@@ -1,0 +1,88 @@
+uuid: 3e151479-4d91-4acb-852a-d1df66c533bb
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_optional_card_section
+    - node.type.tier_2
+    - paragraphs.paragraphs_type.card_section
+  module:
+    - entity_reference_revisions
+id: node.tier_2.field_optional_card_section
+field_name: field_optional_card_section
+entity_type: node
+bundle: tier_2
+label: 'Optional Card Section'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      card_section: card_section
+    negate: 0
+    target_bundles_drag_drop:
+      accordion_section:
+        weight: 21
+        enabled: false
+      aco_programs:
+        weight: 22
+        enabled: false
+      banner_paragraph_type:
+        weight: 23
+        enabled: false
+      card_items:
+        weight: 24
+        enabled: false
+      card_paragraph:
+        weight: 25
+        enabled: false
+      card_section:
+        weight: 26
+        enabled: true
+      clinical_testimonials:
+        weight: 27
+        enabled: false
+      contact_listing_card:
+        weight: 28
+        enabled: false
+      cta_section:
+        weight: 29
+        enabled: false
+      get_involved:
+        weight: 30
+        enabled: false
+      hear_from_optometrists:
+        weight: 31
+        enabled: false
+      image_block:
+        weight: 32
+        enabled: false
+      list_paragraph_type:
+        weight: 33
+        enabled: false
+      paragraph_section:
+        weight: 34
+        enabled: false
+      patient_stories:
+        weight: 35
+        enabled: false
+      reviews_slider:
+        weight: 36
+        enabled: false
+      sign_up_section:
+        weight: 37
+        enabled: false
+      title_description:
+        weight: 38
+        enabled: false
+      title_links_block_paragraph:
+        weight: 39
+        enabled: false
+      webform_section:
+        weight: 40
+        enabled: false
+field_type: entity_reference_revisions

@@ -1,0 +1,23 @@
+uuid: 6d2cc764-fef0-4d23-960d-2a15897d2f11
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_cta_link
+    - node.type.education_page
+  module:
+    - link
+id: node.education_page.field_cta_link
+field_name: field_cta_link
+entity_type: node
+bundle: education_page
+label: 'View All Events Link'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  title: 1
+  link_type: 17
+field_type: link

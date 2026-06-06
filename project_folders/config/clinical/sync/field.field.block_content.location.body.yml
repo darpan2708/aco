@@ -1,0 +1,24 @@
+uuid: 1b2898a7-4be2-44a7-a399-775905538892
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.location
+    - field.storage.block_content.body
+  module:
+    - text
+id: block_content.location.body
+field_name: body
+entity_type: block_content
+bundle: location
+label: Body
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  display_summary: false
+  required_summary: false
+  allowed_formats: {  }
+field_type: text_with_summary

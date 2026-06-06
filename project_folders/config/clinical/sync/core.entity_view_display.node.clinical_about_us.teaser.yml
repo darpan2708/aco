@@ -1,0 +1,30 @@
+uuid: 4bf9014c-a830-4052-9526-42b475d52ba5
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.clinical_about_us.field_about_us_cta
+    - field.field.node.clinical_about_us.field_benefits_title_description
+    - field.field.node.clinical_about_us.field_image_block
+    - field.field.node.clinical_about_us.field_image_desc_block
+    - field.field.node.clinical_about_us.field_paragraph_banner
+    - node.type.clinical_about_us
+  module:
+    - user
+id: node.clinical_about_us.teaser
+targetEntityType: node
+bundle: clinical_about_us
+mode: teaser
+content:
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  field_about_us_cta: true
+  field_benefits_title_description: true
+  field_image_block: true
+  field_image_desc_block: true
+  field_paragraph_banner: true

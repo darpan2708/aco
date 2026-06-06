@@ -1,0 +1,67 @@
+uuid: c1f4d9ba-0b51-44a6-83bf-af439fa50278
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.contact_page_content_type.field_contact_banner
+    - field.field.node.contact_page_content_type.field_contact_details
+    - field.field.node.contact_page_content_type.field_contact_page_reviews
+    - field.field.node.contact_page_content_type.field_description
+    - field.field.node.contact_page_content_type.field_title
+    - node.type.contact_page_content_type
+  module:
+    - entity_reference_revisions
+    - text
+    - user
+id: node.contact_page_content_type.default
+targetEntityType: node
+bundle: contact_page_content_type
+mode: default
+content:
+  field_contact_banner:
+    type: entity_reference_revisions_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 101
+    region: content
+  field_contact_details:
+    type: entity_reference_revisions_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 103
+    region: content
+  field_contact_page_reviews:
+    type: entity_reference_revisions_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 104
+    region: content
+  field_description:
+    type: text_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 102
+    region: content
+  field_title:
+    type: basic_string
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 101
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden: {  }

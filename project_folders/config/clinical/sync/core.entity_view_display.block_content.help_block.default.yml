@@ -1,0 +1,86 @@
+uuid: d61b4947-a452-4aa6-8529-e23b9883372d
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.help_block
+    - field.field.block_content.help_block.field_help_block_title
+    - field.field.block_content.help_block.field_section_1_description
+    - field.field.block_content.help_block.field_section_1_image
+    - field.field.block_content.help_block.field_section_1_link
+    - field.field.block_content.help_block.field_section_2_description
+    - field.field.block_content.help_block.field_section_2_image
+    - field.field.block_content.help_block.field_section_2_link
+  module:
+    - link
+    - text
+id: block_content.help_block.default
+targetEntityType: block_content
+bundle: help_block
+mode: default
+content:
+  field_help_block_title:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_section_1_description:
+    type: text_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_section_1_image:
+    type: entity_reference_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: false
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_section_1_link:
+    type: link
+    label: above
+    settings:
+      trim_length: 80
+      url_only: false
+      url_plain: false
+      rel: ''
+      target: ''
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  field_section_2_description:
+    type: text_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 5
+    region: content
+  field_section_2_image:
+    type: entity_reference_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: false
+    third_party_settings: {  }
+    weight: 4
+    region: content
+  field_section_2_link:
+    type: link
+    label: above
+    settings:
+      trim_length: 80
+      url_only: false
+      url_plain: false
+      rel: ''
+      target: ''
+    third_party_settings: {  }
+    weight: 6
+    region: content
+hidden: {  }

@@ -1,0 +1,19 @@
+uuid: 2b77fa80-af90-4280-9291-3ff422ee4899
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_location_title
+    - paragraphs.paragraphs_type.location_information
+id: paragraph.location_information.field_location_title
+field_name: field_location_title
+entity_type: paragraph
+bundle: location_information
+label: 'Location Title'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

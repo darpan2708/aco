@@ -1,0 +1,23 @@
+uuid: 2c33989d-b1f7-4f4c-8a73-1943ede18336
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_testimonials_order
+    - node.type.testimonials
+id: node.testimonials.field_testimonials_order
+field_name: field_testimonials_order
+entity_type: node
+bundle: testimonials
+label: 'Testimonials Order'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  min: null
+  max: null
+  prefix: ''
+  suffix: ''
+field_type: integer

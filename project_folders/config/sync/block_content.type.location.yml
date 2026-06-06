@@ -1,0 +1,8 @@
+uuid: 0de9f710-50bb-4580-b553-10bec2ebfa72
+langcode: en
+status: true
+dependencies: {  }
+id: location
+label: Location
+revision: false
+description: null

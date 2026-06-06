@@ -1,0 +1,21 @@
+uuid: 0c6d4196-b3f1-45e3-848a-94e2c917746d
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_top_space
+    - paragraphs.paragraphs_type.card_paragraph
+id: paragraph.card_paragraph.field_top_space
+field_name: field_top_space
+entity_type: paragraph
+bundle: card_paragraph
+label: 'Top Space'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

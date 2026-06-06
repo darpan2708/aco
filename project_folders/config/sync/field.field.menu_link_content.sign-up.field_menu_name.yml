@@ -1,0 +1,19 @@
+uuid: 74a95693-8dc7-46cd-b816-62913da29576
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.menu_link_content.field_menu_name
+    - system.menu.sign-up
+id: menu_link_content.sign-up.field_menu_name
+field_name: field_menu_name
+entity_type: menu_link_content
+bundle: sign-up
+label: Title
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

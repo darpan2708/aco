@@ -1,0 +1,43 @@
+uuid: f2d2829f-1890-461a-bca5-8caef1367481
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.locations.field_location_items
+    - field.field.paragraph.locations.field_location_section_title
+    - field.field.paragraph.locations.field_section_id
+    - paragraphs.paragraphs_type.locations
+id: paragraph.locations.default
+targetEntityType: paragraph
+bundle: locations
+mode: default
+content:
+  field_location_items:
+    type: entity_reference_autocomplete
+    weight: 1
+    region: content
+    settings:
+      match_operator: CONTAINS
+      match_limit: 10
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_location_section_title:
+    type: string_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_section_id:
+    type: string_textfield
+    weight: 2
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+hidden:
+  created: true
+  status: true

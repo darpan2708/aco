@@ -1,0 +1,43 @@
+<section class="courses-block">
+	<div class="container">
+		<div class="courses-carousel swiper carousel nav-left">
+			<div class="swiper-wrapper">
+				{% set rows = rows[0][ "#rows" ]   %}
+				{% for row in rows %}
+					{% set item = row[ "#row" ]._entity %}
+					<div class="course-item swiper-slide flex-start-space-between">
+						<div class="content-wrap flex-column-start">
+							<span class="pre-heading">Featured</span>
+
+							<h4 class="heading42">{{item.title.value  }}</h4>
+							<span class="date">{{item.field_date_and_time.value| date('F, Y')  }}</span>
+							{{item.field_description.value|slice(0, 340)|raw }}
+							{% if description|length > 340 %}...
+							{% endif %}
+							<a href="{{ path('entity.node.canonical', {'node': item.id()}) }}" class="btn btn-primary">Learn more</a>
+						</div>
+						<div
+							class="image-wrap">
+							{# {% set image_entity = item.field_banner_image.entity %} 
+							
+							                                {% set media_entity = image_entity.field_media_image.entity %} 
+							                                <img src="{{file_url(media_entity.uri.value)}}" alt="course image"> #}
+							{% if item.field_banner_img|length %}
+								{% set banner_img = item.field_banner_img[0] %}
+								{% if banner_img %}
+									<img src="{{ file_url(banner_img.entity.uri.value) }}" alt="{{ banner_img.alt }}">
+								{% endif %}
+							{% endif %}
+						</div>
+					</div>
+					<!-- course-item -->
+				{% endfor %}
+			</div>
+			<div class="swiper-pagination"></div>
+			<div class="swiper-nav">
+				<div class="swiper-button-prev"></div>
+				<div class="swiper-button-next"></div>
+			</div>
+		</div>
+	</div>
+</section>

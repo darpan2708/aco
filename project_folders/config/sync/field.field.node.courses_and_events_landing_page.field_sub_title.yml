@@ -1,0 +1,19 @@
+uuid: 5645d7ed-3443-44ad-bf8f-a1dee98301b3
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_sub_title
+    - node.type.courses_and_events_landing_page
+id: node.courses_and_events_landing_page.field_sub_title
+field_name: field_sub_title
+entity_type: node
+bundle: courses_and_events_landing_page
+label: 'Featured Section Title'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

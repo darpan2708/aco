@@ -1,0 +1,26 @@
+uuid: ecf8a8cb-1c56-4c70-9f3d-87cabb59c0ab
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.reports_and_policies.field_banner
+    - field.field.node.reports_and_policies.field_quick_links_reference
+    - field.field.node.reports_and_policies.field_reports_and_policies_refer
+    - node.type.reports_and_policies
+  module:
+    - user
+id: node.reports_and_policies.teaser
+targetEntityType: node
+bundle: reports_and_policies
+mode: teaser
+content:
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  field_banner: true
+  field_quick_links_reference: true
+  field_reports_and_policies_refer: true

@@ -1,0 +1,79 @@
+uuid: 377eb343-90a1-407f-81d9-b00a190ae5ba
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.people.field_body_image
+    - field.field.paragraph.people.field_description
+    - field.field.paragraph.people.field_educational_qualification
+    - field.field.paragraph.people.field_link_text
+    - field.field.paragraph.people.field_role
+    - field.field.paragraph.people.field_sub_title
+    - field.field.paragraph.people.field_title
+    - paragraphs.paragraphs_type.people
+  module:
+    - image
+    - text
+id: paragraph.people.default
+targetEntityType: paragraph
+bundle: people
+mode: default
+content:
+  field_body_image:
+    type: image
+    label: above
+    settings:
+      image_link: ''
+      image_style: ''
+      image_loading:
+        attribute: lazy
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_description:
+    type: text_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_educational_qualification:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 5
+    region: content
+  field_link_text:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 6
+    region: content
+  field_role:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 7
+    region: content
+  field_sub_title:
+    type: basic_string
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 4
+    region: content
+  field_title:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden: {  }

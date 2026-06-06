@@ -1,0 +1,163 @@
+uuid: e467f985-1007-4e20-91d5-89eaadbfa19d
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_location_
+    - node.type.location_new
+    - paragraphs.paragraphs_type.location
+  module:
+    - entity_reference_revisions
+id: node.location_new.field_location_
+field_name: field_location_
+entity_type: node
+bundle: location_new
+label: Location
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      location: location
+    negate: 0
+    target_bundles_drag_drop:
+      accordion:
+        weight: 46
+        enabled: false
+      accordion_reference:
+        weight: 47
+        enabled: false
+      accordion_section:
+        weight: 48
+        enabled: false
+      aco_fellows:
+        weight: 49
+        enabled: false
+      aco_programs:
+        weight: 50
+        enabled: false
+      award_recipients:
+        weight: 51
+        enabled: false
+      banner_paragraph_type:
+        weight: 52
+        enabled: false
+      block_quote_section:
+        weight: 53
+        enabled: false
+      card_items:
+        weight: 54
+        enabled: false
+      card_paragraph:
+        weight: 55
+        enabled: false
+      card_section:
+        weight: 56
+        enabled: false
+      card_slider:
+        weight: 57
+        enabled: false
+      clinical_testimonial_slider:
+        weight: 59
+        enabled: false
+      clinical_testimonials:
+        weight: 58
+        enabled: false
+      contact_listing_card:
+        weight: 60
+        enabled: false
+      content_block_pargraph:
+        weight: 61
+        enabled: false
+      cta_section:
+        weight: 62
+        enabled: false
+      description_section:
+        weight: 63
+        enabled: false
+      file_upload:
+        weight: 64
+        enabled: false
+      get_involved:
+        weight: 65
+        enabled: false
+      hear_from_optometrists:
+        weight: 66
+        enabled: false
+      icon_list:
+        weight: 67
+        enabled: false
+      image_block:
+        weight: 68
+        enabled: false
+      image_section:
+        weight: 69
+        enabled: false
+      life_members:
+        weight: 70
+        enabled: false
+      list_paragraph_type:
+        weight: 71
+        enabled: false
+      location:
+        weight: 72
+        enabled: true
+      members_name:
+        weight: 73
+        enabled: false
+      news_article_body:
+        weight: 74
+        enabled: false
+      nvri_history:
+        weight: 75
+        enabled: false
+      paragraph_section:
+        weight: 76
+        enabled: false
+      patient_stories:
+        weight: 77
+        enabled: false
+      pdf:
+        weight: 78
+        enabled: false
+      quick_links:
+        weight: 79
+        enabled: false
+      reports_and_policies:
+        weight: 80
+        enabled: false
+      researcher_section:
+        weight: 81
+        enabled: false
+      reviews_slider:
+        weight: 82
+        enabled: false
+      sign_up_section:
+        weight: 83
+        enabled: false
+      supported_by_section:
+        weight: 84
+        enabled: false
+      title_description:
+        weight: 85
+        enabled: false
+      title_links_block_paragraph:
+        weight: 86
+        enabled: false
+      video_section:
+        weight: 87
+        enabled: false
+      view_paragraph:
+        weight: 88
+        enabled: false
+      webform_paragraph:
+        weight: 89
+        enabled: false
+      webform_section:
+        weight: 90
+        enabled: false
+field_type: entity_reference_revisions

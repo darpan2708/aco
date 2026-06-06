@@ -1,0 +1,26 @@
+uuid: 56dd210d-a3cd-4408-9518-bd6f90a9832c
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.footer_2
+    - field.storage.block_content.field_footer_text_2
+    - filter.format.basic_html
+    - filter.format.full_html
+  module:
+    - text
+id: block_content.footer_2.field_footer_text_2
+field_name: field_footer_text_2
+entity_type: block_content
+bundle: footer_2
+label: 'Footer Text 2'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats:
+    - basic_html
+    - full_html
+field_type: text

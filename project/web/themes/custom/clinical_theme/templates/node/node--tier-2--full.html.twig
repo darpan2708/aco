@@ -1,0 +1,400 @@
+<main class="tier2-page">
+	<section class="hero-block">
+		<div class="container flex-center-space-between">
+			<div class="fan-image red"></div>
+			<div class="hero-text flex-column">
+				{% set banner = node.field_paragraph_banner.entity %}
+				<h1 class="heading64">{{banner.field_title.value}}</h1>
+				<span class="sub-heading">{{banner.field_sub_title.value}}</span>
+				<p>{{banner.field_description.value|raw}}</p>
+			</div>
+			<div class="image-wrap">
+				{% set banner_image_entity = banner.field_image.entity %}
+				{% set banner_media_entity = banner_image_entity.field_media_image.entity %}
+
+				<img src="{{file_url(banner_media_entity.uri.value)}}" alt="Hero Image">
+			</div>
+		</div>
+	</section>
+
+{% if node.field_quick_links is not empty %}
+    {% set has_valid_link = false %}
+    {% for item in node.field_quick_links %}
+        {% set quick_link = item.entity %}
+        {% if quick_link.field_link.uri and quick_link.field_link.title %}
+            {% set has_valid_link = true %}
+        {% endif %}
+    {% endfor %}
+    
+    {% if has_valid_link %}
+        <section class="type-block quick-links-block bg-secondary">
+            <div class="container flex-column">
+                <h3 class="heading32 text-center">Quick Links</h3>
+                <div class="type-group flex-justify-center flex-wrap">
+                    {% for item in node.field_quick_links %}
+                        {% set quick_link = item.entity %}
+                        {% if quick_link.field_link.uri and quick_link.field_link.title %}
+                            {% set quick_link_uri = quick_link.field_link.uri|split(':')[1] %}
+                            <a href="{{ quick_link_uri }}" class="type-item">{{ quick_link.field_link.title }}</a>
+                        {% endif %}
+                    {% endfor %}
+                </div>
+            </div>
+        </section>
+    {% endif %}
+{% endif %}
+
+
+
+
+{% if node.field_intro_title_description is not empty %}
+    {% set intro_block = node.field_intro_title_description.entity %}
+    {% if intro_block.field_title.value and intro_block.field_description.value %}
+        <section class="general-content-block">
+            <div class="container flex-column">
+                <h3>{{ intro_block.field_title.value }}</h3>
+                <p>{{ intro_block.field_description.value|raw }}</p>
+            </div>
+        </section>
+    {% endif %}
+{% endif %}
+
+
+
+{% if node.field_headline_with_text_and_ima is not empty %}
+    {% set headline_with_text_image = node.field_headline_with_text_and_ima.entity %}
+    {% if headline_with_text_image.field_title.value and headline_with_text_image.field_description.value and headline_with_text_image.field_image.entity %}
+        <section class="image-heading-block">
+            <div class="container flex-column-start">
+                <h3>{{ headline_with_text_image.field_title.value }}</h3>
+                <p>{{ headline_with_text_image.field_description.value|raw }}</p>
+                <figure>
+                    {% set image_entity = headline_with_text_image.field_image.entity %}
+                    {% set media_entity = image_entity.field_media_image.entity %}
+                    <img src="{{ file_url(media_entity.uri.value) }}" alt="">
+                    <figcaption>{{ image_entity.field_media_image.alt }}</figcaption>
+                </figure>
+            </div>
+        </section>
+    {% endif %}
+{% endif %}
+
+
+{% if node.field_image_link_blocks|length > 0 %}
+    {% for section_blocks in node.field_image_link_blocks|slice(0, 2) %}
+        {% set section_block = section_blocks.entity %}
+        <section class="image-text-block mid">
+            <div class="container flex-center-space-between">
+                {% if loop.index == 2 %}
+                    <div class="image-wrap">
+                        {% set image_entity2 = section_block.field_image.entity %}
+                        {% set media_entity2 = image_entity2.field_media_image.entity %}
+                        <img src="{{ file_url(media_entity2.uri.value) }}" alt="general image">
+                    </div>
+                {% endif %}
+                <div class="text-block-content flex-column-start">
+                    <h3 class="heading32">{{ section_block.field_title.value }}</h3>
+                    <p>{{ section_block.field_description.value|raw }}</p>
+                    <a href="{{ section_block.field_link.uri }}" class="btn btn-primary">{{ section_block.field_link.title }}</a>
+                </div>
+                {% if loop.index == 1 %}
+                    <div class="image-wrap">
+                        {% set image_entity1 = section_block.field_image.entity %}
+                        {% set media_entity1 = image_entity1.field_media_image.entity %}
+                        <img src="{{ file_url(media_entity1.uri.value) }}" alt="general image">
+                    </div>
+                {% endif %}
+            </div>
+        </section>
+    {% endfor %}
+{% endif %}
+
+
+
+{% if node.field_accordian|first %}
+    {% for item in node.field_accordian|slice(0,1) %}
+        <section class="accordion-block mid">
+            {% set accordian1 = item.entity %}
+
+            <div class="container flex-column">
+                <h3>{{ accordian1.field_title.value }}</h3>
+                <p>{{ accordian1.field_description.value|raw }}</p>
+
+                <div class="accordions-wrap flex-column">
+                    {% for accordian_items in accordian1.field_accordian_content %}
+                        {% set accordian_item = accordian_items.entity %}
+                        <div class="accordion-item">
+                            <label class="acc-title">{{ accordian_item.field_title.value }}</label>
+                            <div class="acc-content">{{ accordian_item.field_description.value|raw }}</div>
+                        </div>
+                    {% endfor %}
+                </div>
+                <!-- Accordion Wrap -->
+            </div>
+        </section>
+    {% endfor %}
+{% endif %}
+
+
+{% if node.field_icon_list_title_descriptio is not empty and node.field_icon_list_title_descriptio.field_title.value is not empty and node.field_benefits_list|length > 0 %}
+    <section class="list-cards">
+        <div class="container flex-column">
+            {% set icon_list_title_desc = node.field_icon_list_title_descriptio.entity %}
+            <h3>{{ icon_list_title_desc.field_title.value }}</h3>
+            <p>{{ icon_list_title_desc.field_description.value|raw }}</p>
+            <div class="list-cards-wrap flex-column">
+
+                {% for icon_items in node.field_benefits_list %}
+                    {% set icon_item = icon_items.entity %}
+                    <div class="list-card-item flex-center">
+                        <div class="item-icon flex">
+                            {% set icon = icon_item.field_image.entity %}
+                            {% set icon_media = icon.field_media_image.entity %}
+                            <img src="{{ file_url(icon_media.uri.value) }}" alt="icon">
+                        </div>
+                        <div class="item-content">
+                            <p>{{ icon_item.field_title.value }}</p>
+                        </div>
+                    </div>
+                {% endfor %}
+        
+
+            </div>
+        </div>
+    </section>
+{% endif %}
+
+
+
+{% if node.field_optional_card_section %}
+    {% set optional_card_section = node.field_optional_card_section.entity %}
+
+    <section class="two-cards-block">
+        <div class="container flex-column">
+            <h3 class="heading32">{{ optional_card_section.field_card_title.value }}</h3>
+            <p>{{ optional_card_section.field_card_description.value|raw }}</p>
+
+            <div class="two-cards-carousel swiper carousel nav-left nav-bottom">
+                <div class="swiper-wrapper">
+
+                    {% for card_items in optional_card_section.field_card_items %}
+                        {% set card_item = card_items.entity %}
+                        
+                        <div class="two-card-item swiper-slide flex-column">
+                            <div class="image-wrap">
+                                {% set optionalcard_image_entity = card_item.field_card_item_image.entity %}
+                                
+                                {% if optionalcard_image_entity is not empty %}
+                                    {% set optionalcard_media_entity = optionalcard_image_entity.field_media_image.entity %}
+                                    <img src="{{ file_url(optionalcard_media_entity.uri.value) }}" alt="{{ optionalcard_image_entity.field_media_image.alt }}">
+                                {% else %}
+                                    <!-- Optionally, display a default image or nothing -->
+                                    <!-- <img src="path_to_default_image.jpg" alt="default image"> -->
+                                {% endif %}
+                            </div>
+
+                            <div class="content-wrap flex-column-start">
+                                <h6 class="heading20">{{ card_item.field_card_item_title.value }}</h6>
+                                <p>{{ card_item.field_card_item_description.value|raw }}</p>
+                                <a href="{{ card_item.field_card_item_link.uri }}" class="btn btn-primary">{{ card_item.field_card_item_link.title }}</a>
+                            </div>
+                        </div>
+                    {% endfor %}
+                </div>
+                <div class="swiper-nav">
+                <div class="swiper-pagination"></div>
+                    <div class="swiper-button-prev"></div>
+                    <div class="swiper-button-next"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+{% endif %}
+
+
+
+
+{% if node.field_image_link_blocks|length > 1 %}
+    {% set last_section_block = node.field_image_link_blocks|last %}
+    {% set section_block3 = last_section_block.entity %}
+
+    {% if section_block3.field_image.entity and section_block3.field_title.value is not empty %}
+        <section class="image-heading-block">
+            <div class="container flex-column-start">
+                <figure>
+                    {% set image_entity = section_block3.field_image.entity %}
+                    {% set media_entity = image_entity.field_media_image.entity %}
+                    <img src="{{ file_url(media_entity.uri.value) }}" alt="general image">
+                    <figcaption>{{ image_entity.field_media_image.alt }}</figcaption>
+                </figure>
+
+                <h3>{{ section_block3.field_title.value }}</h3>
+                <p>{{ section_block3.field_description.value|raw }}</p>
+                <a href="{{ section_block3.field_link.uri }}" class="btn btn-primary">
+                    {{ section_block3.field_link.title }}
+                </a>
+            </div>
+        </section>
+    {% endif %}
+{% endif %}
+
+
+
+{% if node.field_cta_blocks|length > 0 %}
+    {% for cta_items in node.field_cta_blocks %}
+        {% set cta_item = cta_items.entity %}
+        
+        {% if cta_item.field_cta_title.value is not empty and cta_item.field_cta_description.value is not empty and cta_item.field_cta_link.uri is not empty %}
+            <section class="cta-block bg-secondary">
+                <div class="container flex-column-center text-center">
+                    <h3 class="heading32">{{ cta_item.field_cta_title.value }}</h3>
+                    <p>{{ cta_item.field_cta_description.value|raw }}</p>
+                    <a href="{{ cta_item.field_cta_link.uri }}" class="btn btn-primary">{{ cta_item.field_cta_link.title }}</a>
+                </div>
+            </section>
+        {% endif %}
+    {% endfor %}
+{% endif %}
+
+
+
+
+{% if node.field_accordian|last %}
+    <section class="accordion-block accordion-module flex-column">
+        {% set accordian2_entity = node.field_accordian|last %}
+        <div class="container flex-column">
+            {% set accordian2 = accordian2_entity.entity %}
+            <h3>{{ accordian2.field_title.value }}</h3>
+            <p>{{ accordian2.field_description.value|raw }}</p>
+
+            <div class="accordions-wrap flex-column">
+
+                {% for accordian_items in accordian2.field_accordian_content %}
+                    {% set accordian_item = accordian_items.entity %}
+                    <div class="accordion-item">
+                        <label class="acc-title">{{ accordian_item.field_title.value }}</label>
+                        <div class="acc-content">{{ accordian_item.field_description.value|raw }}</div>
+                    </div>
+                {% endfor %}
+
+            </div>
+            <!-- Accordion Wrap -->
+        </div>
+    </section>
+{% endif %}
+
+
+
+{% if node.field_patient_testimonials|length > 0 %}
+    <section class="testimonials-slider-block">
+        <div class="container flex-column-start">
+            <div class="testimonials-carousel-horizontal swiper carousel nav-center">
+                <div class="swiper-wrapper">
+                    {% for testimonial_entity in node.field_patient_testimonials %}
+                        {% set testimonial_item = testimonial_entity.entity %}
+
+                        <div class="testimonial-item swiper-slide text-center flex-center">
+                            <div class="content-wrap flex-column-center">
+                                <h4 class="heading32">{{ testimonial_item.field_title.value }}</h4>
+                                <p>{{ testimonial_item.field_description.value|raw }}</p>
+                                <div class="author flex-column-center flex-justify-center">
+                                    <h5>{{ testimonial_item.field_card_title.value }}</h5>
+                                    <span>{{ testimonial_item.field_cta_title.value }}</span>
+                                </div>
+                            </div>
+                        </div>
+                    {% endfor %}
+                    <!-- testimonial-item -->
+
+                </div>
+
+                <div class="swiper-nav">
+                <div class="swiper-pagination"></div>
+                    <div class="swiper-button-prev"></div>
+                    <div class="swiper-button-next"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+{% endif %}
+
+
+
+	<section class="feature-cards-block">
+		<div class="container flex-column">
+			<h4 class="heading32">Feature Cards with option for slider</h4>
+			<div class="feature-cards-carousel service-cards-carousel swiper carousel nav-right">
+				<div class="swiper-wrapper">
+					<div class="feature-card-item swiper-slide flex-column">
+						<div class="image-wrap">
+							<img src="images/feature-card-thumb.png" alt="">
+						</div>
+						<div class="content-wrap flex-column-start">
+							<h6 class="heading24">Feature card</h6>
+							<p>Morem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vulputate libero et velit interdum, ac aliquet odio mattis. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos.</p>
+							<a href="#" class="btn btn-primary">view more</a>
+						</div>
+					</div>
+					<!-- feature-item -->
+					<div class="feature-card-item swiper-slide flex-column">
+						<div class="image-wrap">
+							<img src="images/feature-card-thumb.png" alt="">
+						</div>
+						<div class="content-wrap flex-column-start">
+							<h6 class="heading24">Feature card</h6>
+							<p>Morem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vulputate libero et velit interdum, ac aliquet odio mattis. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos.</p>
+							<a href="#" class="btn btn-primary">view more</a>
+						</div>
+					</div>
+					<!-- feature-item -->
+					<div class="feature-card-item swiper-slide flex-column">
+						<div class="image-wrap">
+							<img src="images/feature-card-thumb.png" alt="">
+						</div>
+						<div class="content-wrap flex-column-start">
+							<h6 class="heading24">Feature card</h6>
+							<p>Morem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vulputate libero et velit interdum, ac aliquet odio mattis. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos.</p>
+							<a href="#" class="btn btn-primary">view more</a>
+						</div>
+					</div>
+					<!-- feature-item -->
+					<div class="feature-card-item swiper-slide flex-column">
+						<div class="image-wrap">
+							<img src="images/feature-card-thumb.png" alt="">
+						</div>
+						<div class="content-wrap flex-column-start">
+							<h6 class="heading24">Feature card</h6>
+							<p>Morem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vulputate libero et velit interdum, ac aliquet odio mattis. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos.</p>
+							<a href="#" class="btn btn-primary">view more</a>
+						</div>
+					</div>
+					<!-- feature-item -->
+					<div class="feature-card-item swiper-slide flex-column">
+						<div class="image-wrap">
+							<img src="images/feature-card-thumb.png" alt="">
+						</div>
+						<div class="content-wrap flex-column-start">
+							<h6 class="heading24">Feature card</h6>
+							<p>Morem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vulputate libero et velit interdum, ac aliquet odio mattis. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos.</p>
+							<a href="#" class="btn btn-primary">view more</a>
+						</div>
+					</div>
+					<!-- feature-item -->
+				</div>
+				<div class="swiper-nav">
+				<div class="swiper-pagination"></div>
+					<div class="swiper-button-prev"></div>
+					<div class="swiper-button-next"></div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+
+	{{ drupal_view('product_view', 'tier_1') }}
+
+
+	{{ drupal_entity('webform', 'get_in_touch_clinical') }}
+
+
+</main>

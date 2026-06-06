@@ -1,0 +1,34 @@
+uuid: e7f2cc9a-f7da-4ad6-b708-90acd166073f
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.quick_links.field_link
+    - field.field.paragraph.quick_links.field_title
+    - paragraphs.paragraphs_type.quick_links
+  module:
+    - link
+id: paragraph.quick_links.default
+targetEntityType: paragraph
+bundle: quick_links
+mode: default
+content:
+  field_link:
+    type: link_default
+    weight: 4
+    region: content
+    settings:
+      placeholder_url: ''
+      placeholder_title: ''
+    third_party_settings: {  }
+  field_title:
+    type: string_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+hidden:
+  created: true
+  status: true

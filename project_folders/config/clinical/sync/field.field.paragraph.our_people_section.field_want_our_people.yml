@@ -1,0 +1,21 @@
+uuid: 294f4666-8b7f-4446-b678-e2920a977bf2
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_want_our_people
+    - paragraphs.paragraphs_type.our_people_section
+id: paragraph.our_people_section.field_want_our_people
+field_name: field_want_our_people
+entity_type: paragraph
+bundle: our_people_section
+label: 'Want Our People?'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

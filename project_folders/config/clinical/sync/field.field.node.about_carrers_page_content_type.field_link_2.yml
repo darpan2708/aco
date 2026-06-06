@@ -1,0 +1,23 @@
+uuid: 6e14606a-b488-4b3e-8c49-2321f8a8e11e
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_link_2
+    - node.type.about_carrers_page_content_type
+  module:
+    - link
+id: node.about_carrers_page_content_type.field_link_2
+field_name: field_link_2
+entity_type: node
+bundle: about_carrers_page_content_type
+label: 'Link 2'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  title: 1
+  link_type: 17
+field_type: link

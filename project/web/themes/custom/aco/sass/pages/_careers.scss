@@ -1,0 +1,178 @@
+@use '../vars' as *;
+
+
+.quick-links-block {
+    .container {
+        padding: 50px 0;
+        gap: 24px;
+    }
+
+    .type-group {
+        align-items: unset;
+        gap: 20px;
+        max-width: 640px;
+        margin: 0 auto;    
+
+        .btn {
+            text-align: center;
+            padding: 12px 32px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 200px;
+        }
+    }
+}
+
+// .careers-page {
+
+//     .quick-links-block {
+//         .type-group {
+//             .btn {
+//                 max-width: 200px;
+//             }
+//         }
+//     }
+
+// }
+
+.benefits-list-block {
+    .container {
+        padding: 77px 0;
+        gap: 20px;
+    }
+
+    .content-wrap {
+        width: 50%;
+        padding: 40px;
+        max-width: 522px;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    .benefits-list-wrap {
+        width: 50%;
+        max-width: 600px;
+    }
+}
+
+.benefits-list-wrap {
+
+    ul {
+        margin: 0;
+        padding: 0;
+        gap: 20px;
+    }
+
+
+}
+
+.benefits-list-item {
+    position: relative;
+    padding: 10px 24px;
+    gap: 16px;
+
+    &:after {
+        content: '';
+        position: absolute;
+        left: 0;
+        bottom: -10px;
+        width: 100%;
+        height: 1px;
+        background-color: $color-accent-primary;
+    }
+
+    &:last-child:after {
+        content: none;
+    }
+
+}
+
+.opportunities-block {
+    .container {
+        padding: 74px 0 54px;
+        gap: 30px;
+    }
+}
+
+.careers-frame {
+    // border: 1px solid #000;
+    height: 523px;
+    overflow: auto;
+
+    iframe {
+        height: 100%;
+    }
+}
+
+
+.accordions-wrap {
+    width: 100%;
+    max-width: 1012px;
+    margin: 0 auto;
+}
+
+.accordion-item {
+    width: 100%;
+    border-bottom: 1px solid $color-background-tertiary;
+
+    // &:last-child {
+    //     border: 0;
+    // }
+}
+
+.acc-title {
+    display: block;
+    position: relative;
+    padding: 16px 40px 16px 0;
+    font-family: $font-heading;
+    font-size: 30px;
+    font-style: normal;
+    font-weight: 300;
+    line-height: 140%;
+
+    &::before, &::after {
+        content: '';
+        position: absolute;
+        width: 24px;
+        height: 2px;
+        right: 0;
+        top: calc(50% - 2px);
+        background-color: $color-background-tertiary;
+        transition: all 0.3s ease-in-out;
+        transform-origin: center;
+    }
+
+    &::before {
+        transform: rotate(90deg) scale(1);
+    }
+
+    &::after {
+        transform: scale(1);
+    }
+
+    &.open {
+        &::before {
+            transform: rotate(90deg) scale(0);
+        }
+    }
+}
+
+.acc-content {
+    display: none;
+    padding: 4px 0 20px;
+}
+
+.general-content-block {
+    .container {
+        gap: 16px;
+        padding: 71px 0 40px;
+    }
+
+
+    .accordions-wrap {
+        margin-top: 34px;
+    }
+}

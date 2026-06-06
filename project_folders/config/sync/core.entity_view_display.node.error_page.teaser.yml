@@ -1,0 +1,24 @@
+uuid: 7b76c9c7-fb9f-4c3c-a4fa-38b8781f97bc
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.error_page.field_about_us_cta
+    - field.field.node.error_page.field_image_blocks
+    - node.type.error_page
+  module:
+    - user
+id: node.error_page.teaser
+targetEntityType: node
+bundle: error_page
+mode: teaser
+content:
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  field_about_us_cta: true
+  field_image_blocks: true

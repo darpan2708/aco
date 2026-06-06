@@ -1,0 +1,67 @@
+uuid: a266f4ec-9403-4c04-831f-32c321a2fab8
+dependencies:
+  module:
+    - block
+    - text
+    - user
+entity:
+  id:
+    -
+      value: 9
+  uuid:
+    -
+      value: a266f4ec-9403-4c04-831f-32c321a2fab8
+  revision_id:
+    -
+      value: 9
+  langcode:
+    -
+      value: en
+  type:
+    -
+      target_id: footer_3
+      target_type: block_content_type
+      target_uuid: 13638129-c6eb-4a4b-ac15-ece7e0407698
+  revision_created:
+    -
+      value: '2024-12-23T09:29:02+00:00'
+      format: 'Y-m-d\TH:i:sP'
+  revision_user: {  }
+  status:
+    -
+      value: true
+  info:
+    -
+      value: 'Footer 3'
+  changed:
+    -
+      value: '2024-12-23T12:48:27+00:00'
+      format: 'Y-m-d\TH:i:sP'
+  reusable:
+    -
+      value: true
+  default_langcode:
+    -
+      value: true
+  revision_translation_affected:
+    -
+      value: true
+  field_foooter_3_help_section:
+    -
+      target_id: 20
+      target_type: block_content
+      target_uuid: 25ffb756-45de-4b81-ab5f-3fb5dbfa4165
+      url: /admin/content/block/20
+  field_footer_3_logo_1: {  }
+  field_footer_3_logo_2: {  }
+  field_footer_3_section_1: {  }
+  field_footer_3_section_1_link: {  }
+  field_footer_3_section_2: {  }
+  field_footer_3_section_2_link: {  }
+  field_footer_3_text_1:
+    -
+      value: 'Australian College of Optometry Ltd'
+  field_footer_3_text_2:
+    -
+      value: "ABN:\_18 004 235 250"
+  field_help_section_text: {  }

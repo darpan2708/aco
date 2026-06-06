@@ -1,0 +1,29 @@
+uuid: d06dd3b2-1513-4945-b6cc-073995252e45
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.help_block
+    - field.storage.node.field_sites_block
+    - node.type.clinical_homepage
+id: node.clinical_homepage.field_sites_block
+field_name: field_sites_block
+entity_type: node
+bundle: clinical_homepage
+label: 'Sites Block'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:block_content'
+  handler_settings:
+    target_bundles:
+      help_block: help_block
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: footer_3
+field_type: entity_reference

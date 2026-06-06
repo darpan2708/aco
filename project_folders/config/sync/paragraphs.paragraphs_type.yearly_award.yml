@@ -1,0 +1,10 @@
+uuid: 2896337c-c35e-4043-b68e-41dd5a7d5cf2
+langcode: en
+status: true
+dependencies: {  }
+id: yearly_award
+label: 'Yearly Award'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

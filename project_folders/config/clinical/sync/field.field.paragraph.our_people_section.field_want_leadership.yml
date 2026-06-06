@@ -1,0 +1,21 @@
+uuid: ad1487f4-ea2c-40d6-a975-741b261039af
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_want_leadership
+    - paragraphs.paragraphs_type.our_people_section
+id: paragraph.our_people_section.field_want_leadership
+field_name: field_want_leadership
+entity_type: paragraph
+bundle: our_people_section
+label: 'Want Leadership?'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

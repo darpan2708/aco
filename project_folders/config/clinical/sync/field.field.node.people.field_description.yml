@@ -1,0 +1,26 @@
+uuid: 88f2ea31-1c80-4965-846d-848146868328
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_description
+    - filter.format.basic_html
+    - filter.format.full_html
+    - node.type.people
+  module:
+    - text
+id: node.people.field_description
+field_name: field_description
+entity_type: node
+bundle: people
+label: Bio
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats:
+    - basic_html
+    - full_html
+field_type: text_long

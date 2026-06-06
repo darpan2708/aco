@@ -1,0 +1,835 @@
+uuid: 6ba83776-3859-4fec-ab40-c43bf47504a1
+langcode: en
+status: open
+dependencies: {  }
+weight: 0
+open: null
+close: null
+uid: 1
+template: false
+archive: false
+id: referral_form
+title: 'Referral Form'
+description: ''
+categories: {  }
+elements: |-
+  stage_1:
+    '#type': webform_wizard_page
+    '#title': 'Stage 1'
+    '#attributes':
+      class:
+        - web-form-wizard-stage-1
+    '#next_button_label': 'Next stage'
+    container_06:
+      '#type': container
+      '#attributes':
+        class:
+          - group
+          - flex-column
+      patient_details:
+        '#type': label
+        '#title': 'Patient Details'
+        '#attributes':
+          class:
+            - stage_1_elements
+        '#admin_title': stage_1_elements
+      container:
+        '#type': container
+        '#attributes':
+          class:
+            - group-wrap
+            - flex
+        first_name:
+          '#type': textfield
+          '#title': 'First Name'
+          '#placeholder': 'Enter your first name...'
+          '#required': true
+          '#required_error': 'First Name is required.'
+          '#wrapper_attributes':
+            class:
+              - form-group
+              - flex-column
+        last_name:
+          '#type': textfield
+          '#title': 'Last Name'
+          '#placeholder': 'Enter your last name...'
+          '#required': true
+          '#required_error': 'Last Name is required.'
+          '#wrapper_attributes':
+            class:
+              - form-group
+              - flex-column
+      container_01:
+        '#type': container
+        '#attributes':
+          class:
+            - group-wrap
+            - flex
+        container_02:
+          '#type': container
+          '#attributes':
+            class:
+              - form-group-wrap
+              - flex
+          dater_of_birth:
+            '#type': date
+            '#title': 'Date of Birth'
+            '#required': true
+            '#required_error': 'Date of Birth is required.'
+            '#wrapper_attributes':
+              class:
+                - form-group
+                - flex-column
+          contact_number:
+            '#type': tel
+            '#title': 'Contact Number'
+            '#placeholder': 'Enter your contact number...'
+            '#required': true
+            '#required_error': 'Contact Number is required.'
+            '#wrapper_attributes':
+              class:
+                - form-group
+                - flex-column
+        container_03:
+          '#type': container
+          '#attributes':
+            class:
+              - form-group-wrap
+              - flex
+          gender:
+            '#type': select
+            '#title': Gender
+            '#options':
+              Male: Male
+              Female: Female
+              Non-binary: Non-binary
+              'Prefer not to say': 'Prefer not to say'
+              Others: Others
+            '#required': true
+            '#required_error': 'Gender is required.'
+            '#wrapper_attributes':
+              class:
+                - form-group
+                - flex-column
+          pronouns:
+            '#type': select
+            '#title': Pronouns
+            '#options':
+              he/him: he/him
+              she/her: she/her
+              they/them: they/them
+              Other: Other
+            '#wrapper_attributes':
+              class:
+                - form-group
+                - flex-column
+      container_04:
+        '#type': container
+        '#attributes':
+          class:
+            - group-wrap
+            - flex
+        gender_other_additional_information:
+          '#type': textarea
+          '#title': 'Gender Other Additional Information'
+          '#title_display': invisible
+          '#label_attributes':
+            class:
+              - label-gender-additional-information
+        pronouns_other_additional_information:
+          '#type': textarea
+          '#title': 'Pronouns Other Additional Information'
+          '#title_display': invisible
+          '#label_attributes':
+            class:
+              - label-pronouns-additional-information
+      container_05:
+        '#type': container
+        '#attributes':
+          class:
+            - group-wrap
+            - flex
+        referral_user_address:
+          '#type': textarea
+          '#title': Address
+          '#placeholder': 'Enter your Address...'
+          '#required': true
+          '#required_error': 'Address is required.'
+        suburb:
+          '#type': textfield
+          '#title': Suburb
+          '#placeholder': 'Enter your Suburb...'
+          '#required': true
+          '#required_error': 'Suburb is required.'
+      container_08:
+        '#type': container
+        '#attributes':
+          class:
+            - group-wrap
+            - flex
+        post_code:
+          '#type': number
+          '#title': 'Post Code'
+          '#placeholder': 'Enter your Postcode...'
+          '#required': true
+          '#required_error': 'Post Code is required.'
+          '#wrapper_attributes':
+            class:
+              - form-group
+              - flex-column
+        email:
+          '#type': email
+          '#title': Email
+          '#placeholder': 'Enter your email address...'
+          '#wrapper_attributes':
+            class:
+              - form-group
+              - flex-column
+      container_07:
+        '#type': container
+        '#attributes':
+          class:
+            - group-wrap
+            - flex
+        medicare_number_if_known:
+          '#type': tel
+          '#title': 'Medicare number (if known)'
+          '#placeholder': 'Enter your medicare number...'
+          '#wrapper_attributes':
+            class:
+              - form-group
+              - flex-column
+        concession:
+          '#type': select
+          '#title': Concession
+          '#options':
+            'Health care card': 'Health care card'
+            'Pensioner concession card': 'Pensioner concession card'
+            DVA: DVA
+            'Aboriginal or Torres Strait Islander': 'Aboriginal or Torres Strait Islander'
+            'Refugee/Asylum seeker': 'Refugee/Asylum seeker'
+          '#wrapper_attributes':
+            class:
+              - form-group
+              - flex-column
+      container_09:
+        '#type': container
+        '#attributes':
+          class:
+            - group-wrap
+            - flex
+        concession_number_if_known:
+          '#type': tel
+          '#title': 'Concession Number (if known)'
+          '#placeholder': 'Enter your concession number...'
+          '#wrapper_attributes':
+            class:
+              - form-group
+              - flex-column
+        container_27:
+          '#type': container
+          '#attributes':
+            class:
+              - custom-radio
+              - form-group
+              - flex-column
+              - radios--wrapper
+              - fieldgroup
+              - form-composite
+              - webform-composite-visible-title
+              - js-webform-type-radios
+              - webform-type-radios
+              - js-form-item
+              - form-item
+          will_the_patient_require_an_interpreter:
+            '#type': radios
+            '#title': 'Will the patient require an interpreter?'
+            '#options':
+              'Yes': 'Yes'
+              'No': 'No'
+            '#wrapper_attributes':
+              class:
+                - form-group
+                - flex-column
+            '#attributes':
+              class:
+                - custom-radio
+          language:
+            '#type': textfield
+            '#title': Language
+            '#states':
+              visible:
+                ':input[name="will_the_patient_require_an_interpreter"]':
+                  value: 'Yes'
+      container_10:
+        '#type': container
+        '#attributes':
+          class:
+            - group-wrap
+            - flex
+        clinic_location:
+          '#type': select
+          '#title': 'Clinic Location'
+          '#options':
+            Braybrook: Braybrook
+            Carlton: Carlton
+            Dandenong: Dandenong
+            Darebin: Darebin
+            Hume: Hume
+            Knox: Knox
+            Wyndham: Wyndham
+            VAHS: VAHS
+          '#required': true
+          '#required_error': 'Clinic Location is required.'
+          '#wrapper_attributes':
+            class:
+              - form-group
+              - flex-column
+        reason_for_referral_select:
+          '#type': select
+          '#title': 'Reason for referral'
+          '#options':
+            'Routine eye exam': 'Routine eye exam'
+            'Children’s clinic': 'Children’s clinic'
+            'Myopia control clinic': 'Myopia control clinic'
+            'Glaucoma clinic': 'Glaucoma clinic'
+            'Diabetes eye exam': 'Diabetes eye exam'
+            'Contact lens clinic': 'Contact lens clinic'
+            'Dry eye clinic': 'Dry eye clinic'
+            'Low vision': 'Low vision'
+            Other: Other
+          '#required': true
+          '#required_error': 'Reason for referral is required.'
+          '#wrapper_attributes':
+            class:
+              - form-group
+              - flex-column
+      referral_other_information:
+        '#type': textarea
+        '#title': 'Referral Other Information'
+        '#title_display': invisible
+        '#wrapper_attributes':
+          class:
+            - form-group
+            - flex-column
+        '#label_attributes':
+          class:
+            - label-referral-other-information
+  stage_2:
+    '#type': webform_wizard_page
+    '#title': 'Stage 2'
+    '#attributes':
+      class:
+        - web-form-wizard-stage-2
+    '#prev_button_label': Cancel
+    '#next_button_label': 'Next stage'
+    container_11:
+      '#type': container
+      '#attributes':
+        class:
+          - group
+          - flex-column
+      clinical_information:
+        '#type': label
+        '#title': 'Clinical information'
+      container_12:
+        '#type': container
+        '#attributes':
+          class:
+            - group-wrap
+            - flex
+        reason_for_referral:
+          '#type': textarea
+          '#title': 'Reason for referral'
+        relevant_medical_history:
+          '#type': textarea
+          '#title': 'Relevant medical history'
+      container_13:
+        '#type': container
+        '#attributes':
+          class:
+            - group
+            - flex-column
+        container_14:
+          '#type': container
+          '#attributes':
+            class:
+              - group-wrap
+              - flex
+          container_15:
+            '#type': container
+            '#attributes':
+              class:
+                - form-group
+                - flex-column
+            relevant_ocular_history_findings_if_relevant_available:
+              '#type': radios
+              '#title': 'Relevant ocular history/findings (if relevant/available)'
+              '#options':
+                Cataract: Cataract
+                Glaucoma: Glaucoma
+                'Macular degeneration': 'Macular degeneration'
+                Amblyopia: Amblyopia
+                Strabismus: Strabismus
+                Other: Other
+              '#wrapper_attributes':
+                class:
+                  - form-group
+                  - flex-column
+              '#attributes':
+                class:
+                  - custom-radio
+        container_16:
+          '#type': container
+          '#attributes':
+            class:
+              - group
+              - flex-column
+          visual_aculity_if_known:
+            '#type': label
+            '#title': 'Visual acuity (if known)'
+          container_17:
+            '#type': container
+            '#attributes':
+              class:
+                - form-group-wrap
+                - flex
+            r6:
+              '#type': textfield
+              '#title': R6/
+            l6:
+              '#type': textfield
+              '#title': L6/
+        container_18:
+          '#type': container
+          '#attributes':
+            class:
+              - group
+              - flex-column
+          current_prescription_if_known:
+            '#type': label
+            '#title': 'Current Prescription (if known)'
+          container_19:
+            '#type': container
+            '#attributes':
+              class:
+                - form-group-wrap
+                - flex
+            r:
+              '#type': textfield
+              '#title': R
+            l:
+              '#type': textfield
+              '#title': L
+            add_prescription:
+              '#type': textfield
+              '#title': Add
+        container_20:
+          '#type': container
+          '#attributes':
+            class:
+              - group-wrap
+              - flex
+          under_ophthalmologist_care:
+            '#type': radios
+            '#title': 'Under ophthalmologist care'
+            '#options':
+              'Yes': 'Yes'
+              'No': 'No'
+            '#wrapper_attributes':
+              class:
+                - form-group
+                - flex-column
+            '#attributes':
+              class:
+                - custom-radio
+          if_yes_who_is_the_practitioner:
+            '#type': textfield
+            '#title': 'If yes, who is the practitioner?'
+            '#wrapper_attributes':
+              class:
+                - form-group
+                - flex-column
+  stage_3:
+    '#type': webform_wizard_page
+    '#title': 'Stage 3'
+    '#attributes':
+      class:
+        - web-form-wizard-stage-3
+    '#prev_button_label': Cancel
+    '#next_button_label': 'Next stage'
+    container_21:
+      '#type': container
+      '#attributes':
+        class:
+          - group-wrap
+          - flex
+      container_24:
+        '#type': container
+        '#attributes':
+          class:
+            - form-group-wrap
+            - flex
+        referring_practitioner:
+          '#type': select
+          '#title': 'Referring practitioner'
+          '#options':
+            GP: GP
+            Ophthalmologist: Ophthalmologist
+            Optometrist: Optometrist
+            'Occupational therapist': 'Occupational therapist'
+            'Maternal child health nurse': 'Maternal child health nurse'
+            Teacher: Teacher
+            Other: Other
+          '#required': true
+          '#required_error': 'Referring practitioner is required.'
+          '#wrapper_attributes':
+            class:
+              - form-group
+              - flex-column
+        practice_name:
+          '#type': textfield
+          '#title': 'Practice Name'
+          '#required': true
+          '#required_error': 'Practice Name is required.'
+          '#wrapper_attributes':
+            class:
+              - form-group
+              - flex-column
+    container_22:
+      '#type': container
+      '#attributes':
+        class:
+          - group-wrap
+          - flex
+      container_25:
+        '#type': container
+        '#attributes':
+          class:
+            - form-group-wrap
+            - flex
+        practice_telephone_stage3:
+          '#type': textfield
+          '#title': 'Practice Telephone'
+          '#required': true
+          '#required_error': 'Practice Telephone is required.'
+          '#wrapper_attributes':
+            class:
+              - form-group
+              - flex-column
+        name:
+          '#type': textfield
+          '#title': 'Referrer name'
+          '#wrapper_attributes':
+            class:
+              - form-group
+              - flex-column
+    container_23:
+      '#type': container
+      '#attributes':
+        class:
+          - group-wrap
+          - flex
+      container_26:
+        '#type': container
+        '#attributes':
+          class:
+            - form-group-wrap
+            - flex
+        practice_address_stage3:
+          '#type': textfield
+          '#title': 'Practice address'
+          '#wrapper_attributes':
+            class:
+              - form-group
+              - flex-column
+        practice_email:
+          '#type': textfield
+          '#title': 'Practice Email'
+          '#required': true
+          '#required_error': 'Practice Email is required.'
+          '#wrapper_attributes':
+            class:
+              - form-group
+              - flex-column
+  actions:
+    '#type': webform_actions
+    '#title': 'Submit button(s)'
+    '#submit__attributes':
+      class:
+        - btn
+        - btn-primary
+    '#update__attributes':
+      class:
+        - btn
+        - btn-primary
+    '#wizard_prev__attributes':
+      class:
+        - btn
+        - btn-primary
+    '#wizard_next__attributes':
+      class:
+        - btn
+        - btn-primary
+  captcha:
+    '#type': captcha
+    '#captcha_type': turnstile/Turnstile
+css: ''
+javascript: ''
+settings:
+  ajax: true
+  ajax_scroll_top: form
+  ajax_progress_type: ''
+  ajax_effect: slide
+  ajax_speed: 500
+  page: true
+  page_submit_path: ''
+  page_confirm_path: ''
+  page_theme_name: ''
+  form_title: source_entity_webform
+  form_submit_once: false
+  form_open_message: ''
+  form_close_message: ''
+  form_exception_message: ''
+  form_previous_submissions: false
+  form_confidential: false
+  form_confidential_message: ''
+  form_disable_remote_addr: false
+  form_convert_anonymous: false
+  form_prepopulate: false
+  form_prepopulate_source_entity: false
+  form_prepopulate_source_entity_required: false
+  form_prepopulate_source_entity_type: ''
+  form_unsaved: false
+  form_disable_back: false
+  form_submit_back: false
+  form_disable_autocomplete: false
+  form_novalidate: false
+  form_disable_inline_errors: false
+  form_required: false
+  form_autofocus: false
+  form_details_toggle: false
+  form_reset: false
+  form_access_denied: default
+  form_access_denied_title: ''
+  form_access_denied_message: ''
+  form_access_denied_attributes: {  }
+  form_file_limit: ''
+  form_attributes: {  }
+  form_method: ''
+  form_action: ''
+  share: false
+  share_node: false
+  share_theme_name: ''
+  share_title: true
+  share_page_body_attributes: {  }
+  submission_label: ''
+  submission_exception_message: ''
+  submission_locked_message: ''
+  submission_log: false
+  submission_excluded_elements: {  }
+  submission_exclude_empty: false
+  submission_exclude_empty_checkbox: false
+  submission_views: {  }
+  submission_views_replace: {  }
+  submission_user_columns: {  }
+  submission_user_duplicate: false
+  submission_access_denied: default
+  submission_access_denied_title: ''
+  submission_access_denied_message: ''
+  submission_access_denied_attributes: {  }
+  previous_submission_message: ''
+  previous_submissions_message: ''
+  autofill: false
+  autofill_message: ''
+  autofill_excluded_elements: {  }
+  wizard_progress_bar: true
+  wizard_progress_pages: false
+  wizard_progress_percentage: false
+  wizard_progress_link: false
+  wizard_progress_states: false
+  wizard_start_label: ''
+  wizard_preview_link: false
+  wizard_confirmation: true
+  wizard_confirmation_label: ''
+  wizard_auto_forward: true
+  wizard_auto_forward_hide_next_button: false
+  wizard_keyboard: true
+  wizard_track: ''
+  wizard_prev_button_label: ''
+  wizard_next_button_label: ''
+  wizard_toggle: false
+  wizard_toggle_show_label: ''
+  wizard_toggle_hide_label: ''
+  wizard_page_type: container
+  wizard_page_title_tag: h2
+  preview: 0
+  preview_label: ''
+  preview_title: ''
+  preview_message: ''
+  preview_attributes: {  }
+  preview_excluded_elements: {  }
+  preview_exclude_empty: true
+  preview_exclude_empty_checkbox: false
+  draft: none
+  draft_multiple: false
+  draft_auto_save: false
+  draft_saved_message: ''
+  draft_loaded_message: ''
+  draft_pending_single_message: ''
+  draft_pending_multiple_message: ''
+  confirmation_type: modal
+  confirmation_url: ''
+  confirmation_title: ''
+  confirmation_message: '<p>Form Submitted Successfully</p>'
+  confirmation_attributes: {  }
+  confirmation_back: true
+  confirmation_back_label: ''
+  confirmation_back_attributes: {  }
+  confirmation_exclude_query: false
+  confirmation_exclude_token: false
+  confirmation_update: false
+  limit_total: null
+  limit_total_interval: null
+  limit_total_message: ''
+  limit_total_unique: false
+  limit_user: null
+  limit_user_interval: null
+  limit_user_message: ''
+  limit_user_unique: false
+  entity_limit_total: null
+  entity_limit_total_interval: null
+  entity_limit_user: null
+  entity_limit_user_interval: null
+  purge: none
+  purge_days: null
+  results_disabled: false
+  results_disabled_ignore: false
+  results_customize: false
+  token_view: false
+  token_update: false
+  token_delete: false
+  serial_disabled: false
+access:
+  create:
+    roles:
+      - anonymous
+      - authenticated
+    users: {  }
+    permissions: {  }
+  view_any:
+    roles: {  }
+    users: {  }
+    permissions: {  }
+  update_any:
+    roles: {  }
+    users: {  }
+    permissions: {  }
+  delete_any:
+    roles: {  }
+    users: {  }
+    permissions: {  }
+  purge_any:
+    roles: {  }
+    users: {  }
+    permissions: {  }
+  view_own:
+    roles: {  }
+    users: {  }
+    permissions: {  }
+  update_own:
+    roles: {  }
+    users: {  }
+    permissions: {  }
+  delete_own:
+    roles: {  }
+    users: {  }
+    permissions: {  }
+  administer:
+    roles: {  }
+    users: {  }
+    permissions: {  }
+  test:
+    roles: {  }
+    users: {  }
+    permissions: {  }
+  configuration:
+    roles: {  }
+    users: {  }
+    permissions: {  }
+handlers:
+  email:
+    id: email
+    handler_id: email
+    label: Email
+    notes: ''
+    status: true
+    conditions: {  }
+    weight: 0
+    settings:
+      states:
+        - completed
+      to_mail: appointments@acoeyehealth.org.au
+      to_options: {  }
+      bcc_mail: ''
+      bcc_options: {  }
+      cc_mail: ''
+      cc_options: {  }
+      from_mail: _default
+      from_options: {  }
+      from_name: _default
+      reply_to: ''
+      return_path: ''
+      sender_mail: ''
+      sender_name: ''
+      subject: _default
+      body: '<p>Submitted values are:</p><p>Patient Details :</p><p>First Name: [webform_submission:values:first_name]</p><p>Last Name: [webform_submission:values:last_name]</p><p>Date of birth: [webform_submission:values:dater_of_birth]</p><p>Contact Number: [webform_submission:values:contact_number:raw]</p><p>Gender: [webform_submission:values:gender]</p><p>Pronouns: [webform_submission:values:pronouns]</p><p>Gender other additional information : [webform_submission:values:gender_other_additional_information]</p><p>Pronouns other additional information: [webform_submission:values:pronouns_other_additional_information]</p><p>Address: [webform_submission:values:referral_user_address]</p><p>Suburb: [webform_submission:values:suburb]</p><p>Post code: [webform_submission:values:post_code]</p><p>Email: [webform_submission:values:email:raw]</p><p>Medicare number: [webform_submission:values:medicare_number_if_known:raw]</p><p>Concession: [webform_submission:values:concession]</p><p>Concession number: [webform_submission:values:concession_number_if_known:raw]</p><p>Patient require an interpreter: [webform_submission:values:will_the_patient_require_an_interpreter]</p><p>Language:[webform_submission:values:language]</p><p>Clinic location: [webform_submission:values:clinic_location]</p><p>Reason for referral: [webform_submission:values:reason_for_referral_select]</p><p>Reason for referral other information: [webform_submission:values:referral_other_information]</p><p>Reason for referral other information: [webform_submission:values:referral_other_information]</p><p>Clinical information :</p><p>Reason for referral: [webform_submission:values:reason_for_referral]</p><p>Relevant medical history: [webform_submission:values:relevant_medical_history]</p><p>Relevant medical history: [webform_submission:values:relevant_ocular_history_findings_if_relevant_available]</p><p>Visual aculity</p><p>R6/: [webform_submission:values:r6]</p><p>L6/: [webform_submission:values:l6]</p><p>Current Prescription</p><p>R: [webform_submission:values:r]</p><p>L: [webform_submission:values:l]</p><p>Add: [webform_submission:values:add_prescription]</p><p>Under ophthalmologist care: [webform_submission:values:under_ophthalmologist_care]</p><p>Under ophthalmologist care: [webform_submission:values:under_ophthalmologist_care]</p><p>Under ophthalmologist care: [webform_submission:values:under_ophthalmologist_care]</p><p>Referrer details :</p><p>Referring practitioner: [webform_submission:values:referring_practitioner]</p><p>Practice Name: [webform_submission:values:practice_name]</p><p>Practice Telephone: [webform_submission:values:practice_telephone_stage3:raw]</p><p>Name: [webform_submission:values:name]</p><p>Practice address: [webform_submission:values:practice_address_stage3]</p><p>Practice Email: [webform_submission:values:practice_email:raw]</p>'
+      excluded_elements: {  }
+      ignore_access: false
+      exclude_empty: true
+      exclude_empty_checkbox: false
+      exclude_attachments: false
+      html: true
+      attachments: false
+      twig: false
+      theme_name: ''
+      parameters: {  }
+      debug: false
+  email_1:
+    id: email
+    handler_id: email_1
+    label: Email
+    notes: ''
+    status: true
+    conditions: {  }
+    weight: 0
+    settings:
+      states:
+        - completed
+      to_mail: '[webform_submission:values:practice_email:raw]'
+      to_options: {  }
+      bcc_mail: ''
+      bcc_options: {  }
+      cc_mail: ''
+      cc_options: {  }
+      from_mail: _default
+      from_options: {  }
+      from_name: _default
+      reply_to: ''
+      return_path: ''
+      sender_mail: ''
+      sender_name: ''
+      subject: _default
+      body: '<p>Hi [webform_submission:values:first_name] [webform_submission:values:last_name],</p><p>Thanks for a patient to ACO Eye Health. Our team is reviewing this referral and we will be in touch with your patient shortly to arrange an appointment.</p><p>Please note, if you have requested an interpreter, it may take a little longer to schedule this appointment.<br><br>For any other info or questions, please contact appointments@acoeyehealth.org.au or call 03 9349 7455.</p><p>Kind regards,&nbsp;<br>ACO Eye Health</p>'
+      excluded_elements: {  }
+      ignore_access: false
+      exclude_empty: true
+      exclude_empty_checkbox: false
+      exclude_attachments: false
+      html: true
+      attachments: false
+      twig: false
+      theme_name: ''
+      parameters: {  }
+      debug: false
+variants: {  }

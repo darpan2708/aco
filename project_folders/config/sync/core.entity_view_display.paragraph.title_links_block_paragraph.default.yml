@@ -1,0 +1,36 @@
+uuid: d43466c1-d55e-4499-8720-ce2ca2c1433c
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.title_links_block_paragraph.field_link
+    - field.field.paragraph.title_links_block_paragraph.field_title
+    - paragraphs.paragraphs_type.title_links_block_paragraph
+  module:
+    - link
+id: paragraph.title_links_block_paragraph.default
+targetEntityType: paragraph
+bundle: title_links_block_paragraph
+mode: default
+content:
+  field_link:
+    type: link
+    label: above
+    settings:
+      trim_length: 80
+      url_only: false
+      url_plain: false
+      rel: ''
+      target: ''
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  field_title:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden: {  }

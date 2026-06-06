@@ -1,0 +1,39 @@
+uuid: 2867244a-758e-429a-aded-a7df645ebf3b
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+    - options
+id: node.field_banner_frame_color
+field_name: field_banner_frame_color
+entity_type: node
+type: list_string
+settings:
+  allowed_values:
+    -
+      value: frame-blue
+      label: 'Frame Blue'
+    -
+      value: frame-orange
+      label: 'Frame Orange'
+    -
+      value: frame-green
+      label: 'Frame Green'
+    -
+      value: frame-red
+      label: 'Frame Red'
+    -
+      value: frame-yellow
+      label: 'Frame Yellow'
+    -
+      value: frame-light-blue
+      label: 'Frame Light Blue'
+  allowed_values_function: ''
+module: options
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

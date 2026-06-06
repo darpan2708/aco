@@ -1,0 +1,30 @@
+uuid: c3603f29-df37-4611-8eb3-9475b0396c89
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.view_paragraph.field_section_id
+    - field.field.paragraph.view_paragraph.field_view
+    - paragraphs.paragraphs_type.view_paragraph
+id: paragraph.view_paragraph.default
+targetEntityType: paragraph
+bundle: view_paragraph
+mode: default
+content:
+  field_section_id:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_view:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden: {  }

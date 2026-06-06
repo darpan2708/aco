@@ -1,0 +1,19 @@
+uuid: c08d38cc-eeb6-4296-bef4-b2d75e95a6a8
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_title
+    - paragraphs.paragraphs_type.reviews_slider
+id: paragraph.reviews_slider.field_title
+field_name: field_title
+entity_type: paragraph
+bundle: reviews_slider
+label: 'Author Name'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

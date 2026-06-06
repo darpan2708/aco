@@ -1,0 +1,95 @@
+uuid: 105b407a-c723-41bd-b7a6-53e841939b72
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.card_paragraph.field_bottom_space
+    - field.field.paragraph.card_paragraph.field_description
+    - field.field.paragraph.card_paragraph.field_image
+    - field.field.paragraph.card_paragraph.field_image_placement
+    - field.field.paragraph.card_paragraph.field_link
+    - field.field.paragraph.card_paragraph.field_new_image
+    - field.field.paragraph.card_paragraph.field_reduce_space
+    - field.field.paragraph.card_paragraph.field_section_id
+    - field.field.paragraph.card_paragraph.field_title
+    - field.field.paragraph.card_paragraph.field_top_space
+    - paragraphs.paragraphs_type.card_paragraph
+  module:
+    - link
+    - media_library
+    - text
+id: paragraph.card_paragraph.default
+targetEntityType: paragraph
+bundle: card_paragraph
+mode: default
+content:
+  field_bottom_space:
+    type: boolean_checkbox
+    weight: 6
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+  field_description:
+    type: text_textarea
+    weight: 1
+    region: content
+    settings:
+      rows: 5
+      placeholder: ''
+    third_party_settings: {  }
+  field_image:
+    type: media_library_widget
+    weight: 2
+    region: content
+    settings:
+      media_types: {  }
+    third_party_settings: {  }
+  field_image_placement:
+    type: options_select
+    weight: 4
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_link:
+    type: link_default
+    weight: 3
+    region: content
+    settings:
+      placeholder_url: ''
+      placeholder_title: ''
+    third_party_settings: {  }
+  field_reduce_space:
+    type: boolean_checkbox
+    weight: 7
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+  field_section_id:
+    type: string_textfield
+    weight: 2
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_title:
+    type: string_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_top_space:
+    type: boolean_checkbox
+    weight: 5
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+hidden:
+  created: true
+  field_new_image: true
+  status: true

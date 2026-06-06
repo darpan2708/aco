@@ -1,0 +1,29 @@
+uuid: 22c981c6-3fd3-4dcf-b55f-485eea38ed72
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_location_category_referenc
+    - node.type.location
+    - taxonomy.vocabulary.location_category
+id: node.location.field_location_category_referenc
+field_name: field_location_category_referenc
+entity_type: node
+bundle: location
+label: 'Location Category Reference'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      location_category: location_category
+    sort:
+      field: name
+      direction: asc
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

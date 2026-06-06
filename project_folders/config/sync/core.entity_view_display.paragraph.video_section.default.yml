@@ -1,0 +1,30 @@
+uuid: 7d48ae2e-396a-4877-a997-e2a8d43341e4
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.video_section.field_body_video_caption
+    - field.field.paragraph.video_section.field_video_text
+    - paragraphs.paragraphs_type.video_section
+  module:
+    - text
+id: paragraph.video_section.default
+targetEntityType: paragraph
+bundle: video_section
+mode: default
+content:
+  field_body_video_caption:
+    type: text_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_video_text:
+    type: text_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 2
+    region: content
+hidden: {  }

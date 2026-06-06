@@ -1,0 +1,19 @@
+uuid: 7ebbbb95-e72b-44c1-9233-f88f4fae9e4e
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_title
+    - node.type.contact_page_content_type
+id: node.contact_page_content_type.field_title
+field_name: field_title
+entity_type: node
+bundle: contact_page_content_type
+label: Title
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

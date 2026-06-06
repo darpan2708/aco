@@ -1,0 +1,21 @@
+uuid: 093e4ce4-0866-4ccb-80cc-b6ca1711f800
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_top_space
+    - paragraphs.paragraphs_type.image_block
+id: paragraph.image_block.field_top_space
+field_name: field_top_space
+entity_type: paragraph
+bundle: image_block
+label: 'Top Space'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

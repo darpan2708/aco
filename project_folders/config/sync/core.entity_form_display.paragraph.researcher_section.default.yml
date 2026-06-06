@@ -1,0 +1,30 @@
+uuid: 7d0febf1-37ca-40f5-b7bd-6e8a0c1d8e49
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.researcher_section.field_researcher
+    - field.field.paragraph.researcher_section.field_title
+    - paragraphs.paragraphs_type.researcher_section
+id: paragraph.researcher_section.default
+targetEntityType: paragraph
+bundle: researcher_section
+mode: default
+content:
+  field_researcher:
+    type: options_buttons
+    weight: 0
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_title:
+    type: string_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+hidden:
+  created: true
+  status: true

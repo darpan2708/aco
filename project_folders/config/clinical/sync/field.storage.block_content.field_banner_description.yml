@@ -1,0 +1,19 @@
+uuid: 9bac14e4-23f3-4a43-9273-490c45bbda76
+langcode: en
+status: true
+dependencies:
+  module:
+    - block_content
+    - text
+id: block_content.field_banner_description
+field_name: field_banner_description
+entity_type: block_content
+type: text_long
+settings: {  }
+module: text
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

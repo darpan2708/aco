@@ -1,0 +1,29 @@
+uuid: 7716c57e-5733-4cbe-a1ec-ea981b70474f
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.banner
+    - field.storage.node.field_banner
+    - node.type.reports_and_policies
+id: node.reports_and_policies.field_banner
+field_name: field_banner
+entity_type: node
+bundle: reports_and_policies
+label: ' Banner'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:block_content'
+  handler_settings:
+    target_bundles:
+      banner: banner
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

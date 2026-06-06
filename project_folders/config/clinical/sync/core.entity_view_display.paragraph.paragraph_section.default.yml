@@ -1,0 +1,64 @@
+uuid: f6ad3e9c-5c87-44d7-8bfb-26830b6bf971
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.paragraph_section.field_paragraph_description
+    - field.field.paragraph.paragraph_section.field_paragraph_image
+    - field.field.paragraph.paragraph_section.field_paragraph_link
+    - field.field.paragraph.paragraph_section.field_paragraph_sub_title
+    - field.field.paragraph.paragraph_section.field_paragraph_title
+    - paragraphs.paragraphs_type.paragraph_section
+  module:
+    - link
+    - text
+id: paragraph.paragraph_section.default
+targetEntityType: paragraph
+bundle: paragraph_section
+mode: default
+content:
+  field_paragraph_description:
+    type: text_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_paragraph_image:
+    type: entity_reference_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: false
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_paragraph_link:
+    type: link
+    label: above
+    settings:
+      trim_length: 80
+      url_only: false
+      url_plain: false
+      rel: ''
+      target: ''
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  field_paragraph_sub_title:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 4
+    region: content
+  field_paragraph_title:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden: {  }

@@ -1,0 +1,70 @@
+uuid: 44eb70e1-8aa9-4bd5-877d-b9943e91cefb
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.our_people.body
+    - field.field.node.our_people.field_banner
+    - field.field.node.our_people.field_banner_frame_color
+    - field.field.node.our_people.field_meta_tag
+    - field.field.node.our_people.field_people_reference
+    - field.field.node.our_people.field_quick_links_boolean
+    - node.type.our_people
+  module:
+    - entity_reference_revisions
+    - metatag
+    - options
+    - user
+id: node.our_people.default
+targetEntityType: node
+bundle: our_people
+mode: default
+content:
+  field_banner:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_banner_frame_color:
+    type: list_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 113
+    region: content
+  field_meta_tag:
+    type: metatag_empty_formatter
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 114
+    region: content
+  field_people_reference:
+    type: entity_reference_revisions_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  field_quick_links_boolean:
+    type: boolean
+    label: above
+    settings:
+      format: default
+      format_custom_false: ''
+      format_custom_true: ''
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden:
+  body: true

@@ -1,0 +1,19 @@
+uuid: 68a69b80-e82c-40bc-a83a-b0fead45ec9d
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.education_banner
+    - field.storage.block_content.field_education_banner_title
+id: block_content.education_banner.field_education_banner_title
+field_name: field_education_banner_title
+entity_type: block_content
+bundle: education_banner
+label: 'Education Banner Title'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

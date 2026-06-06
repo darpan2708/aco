@@ -1,0 +1,113 @@
+uuid: 5b93b5e8-756b-4498-a919-1d4f9b7e9e63
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.footer_3
+    - field.field.block_content.footer_3.field_foooter_3_help_section
+    - field.field.block_content.footer_3.field_footer_3_logo_1
+    - field.field.block_content.footer_3.field_footer_3_logo_2
+    - field.field.block_content.footer_3.field_footer_3_section_1
+    - field.field.block_content.footer_3.field_footer_3_section_1_link
+    - field.field.block_content.footer_3.field_footer_3_section_2
+    - field.field.block_content.footer_3.field_footer_3_section_2_link
+    - field.field.block_content.footer_3.field_footer_3_text_1
+    - field.field.block_content.footer_3.field_footer_3_text_2
+    - field.field.block_content.footer_3.field_help_section_text
+  module:
+    - link
+    - text
+id: block_content.footer_3.default
+targetEntityType: block_content
+bundle: footer_3
+mode: default
+content:
+  field_foooter_3_help_section:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 13
+    region: content
+  field_footer_3_logo_1:
+    type: entity_reference_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: false
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  field_footer_3_logo_2:
+    type: entity_reference_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: false
+    third_party_settings: {  }
+    weight: 4
+    region: content
+  field_footer_3_section_1:
+    type: text_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 9
+    region: content
+  field_footer_3_section_1_link:
+    type: link
+    label: above
+    settings:
+      trim_length: 80
+      url_only: false
+      url_plain: false
+      rel: ''
+      target: ''
+    third_party_settings: {  }
+    weight: 11
+    region: content
+  field_footer_3_section_2:
+    type: text_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 10
+    region: content
+  field_footer_3_section_2_link:
+    type: link
+    label: above
+    settings:
+      trim_length: 80
+      url_only: false
+      url_plain: false
+      rel: ''
+      target: ''
+    third_party_settings: {  }
+    weight: 12
+    region: content
+  field_footer_3_text_1:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_footer_3_text_2:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_help_section_text:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 2
+    region: content
+hidden: {  }

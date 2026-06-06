@@ -1,0 +1,42 @@
+<section class="image-text-block get-in-touch">
+	<div class="container flex-center-space-between">
+		{% for item in items %}
+
+			{% set menu = item.entity %}
+
+			<div class="text-block-content flex-column-start">
+				<h2 class="heading64">{{menu.field_menu_name.value}}</h2>
+				{{menu.field_menu_description.value|raw}}
+
+				{% set form_references = menu.field_embedded_form_reference %}
+					{% for item in form_references %}
+						{% set form_entity = item.entity %}
+						{% if form_entity %}
+							<div class="flex-column-center text-center cta-block dialog-cta-block">
+								<a href="" data-id="{{form_entity.field_form_data_id.value}}" class="btn btn-primary">{{form_entity.field_form_link_text.value}}</a>
+							</div>
+
+
+							<section class="dialog" id="dialog" data-id="{{form_entity.field_form_data_id.value}}">
+								<div class="container">
+									<a href="" class="close-btn">close</a>
+
+									{{form_entity.field_form_code.value|raw}}
+
+								</div>
+							</section>
+
+						{% endif %}
+					{% endfor %}
+
+				{# <a href="{{menu.link.0.url}}" class="btn btn-primary">{{menu.title.value}}</a> #}
+			</div>
+			<div class="image-wrap">
+				{% set sign_up_entity = menu.field_icon.entity %}
+				{% set sign_up_media_entity = sign_up_entity.field_media_image.entity %}
+				<img src="{{file_url(sign_up_media_entity.uri.value)}}" alt="membership image">
+			</div>
+		{% endfor %}
+
+	</div>
+</section>

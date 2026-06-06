@@ -1,0 +1,50 @@
+uuid: 573887be-e22a-44f1-8487-de70f3301ada
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.reports_and_policies.field_banner
+    - field.field.node.reports_and_policies.field_quick_links_reference
+    - field.field.node.reports_and_policies.field_reports_and_policies_refer
+    - node.type.reports_and_policies
+  module:
+    - entity_reference_revisions
+    - user
+id: node.reports_and_policies.default
+targetEntityType: node
+bundle: reports_and_policies
+mode: default
+content:
+  field_banner:
+    type: entity_reference_revisions_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 101
+    region: content
+  field_quick_links_reference:
+    type: entity_reference_revisions_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 104
+    region: content
+  field_reports_and_policies_refer:
+    type: entity_reference_revisions_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 103
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden: {  }

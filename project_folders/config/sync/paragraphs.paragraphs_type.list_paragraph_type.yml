@@ -1,0 +1,10 @@
+uuid: 6b9cbc52-d3b7-4de8-b53d-424e176b40c1
+langcode: en
+status: true
+dependencies: {  }
+id: list_paragraph_type
+label: 'List Paragraph Type'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

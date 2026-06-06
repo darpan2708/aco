@@ -1,0 +1,90 @@
+@use '../vars' as *;
+
+.error-block {
+    .container {
+        padding: 80px 0 30px;
+        gap: 27px;
+        max-width: 1016px;
+    }
+}
+
+.nav-cards-block {
+    .container {
+        padding: 30px 0;
+        max-width: 1016px;
+    }
+}
+
+.nav-cards-wrap {
+    gap: 23px 24px;
+
+    .nav-card-item {
+        width: calc(33% - 13px);
+
+        &:nth-child(4), &:nth-child(5),
+        &:nth-child(9), &:nth-child(10),
+        &:nth-child(14), &:nth-child(15),
+        &:nth-child(19), &:nth-child(20) {
+            width: calc(50% - 12px);
+        }
+
+        .image-wrap {
+            background-color: var(--Color, #EAECF4);
+        }
+
+        &:nth-child(2),
+        &:nth-child(7),
+        &:nth-child(12),
+        &:nth-child(17) {
+            .image-wrap {
+                background-color: #FFABB8;
+            }
+        }
+
+        &:nth-child(3),
+        &:nth-child(8),
+        &:nth-child(13),
+        &:nth-child(18) {
+            .image-wrap {
+                background-color: #DCFCFF;
+            }
+        }
+
+        &:nth-child(4),
+        &:nth-child(9),
+        &:nth-child(14),
+        &:nth-child(19) {
+            .image-wrap {
+                background-color: #FFE7A3;
+            }
+        }
+
+        &:nth-child(5),
+        &:nth-child(10),
+        &:nth-child(15),
+        &:nth-child(20) {
+            .image-wrap {
+                background-color: #FFD8A8;
+            }
+        }
+    }
+}
+
+.nav-card-item {
+    color: #000;
+    padding: 13px 23px;
+    border-radius: 15px;
+    background: #FFF;
+    box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
+    gap: 8px;
+
+    .image-wrap {
+        margin-bottom: 7px;
+        width: 73px;
+        border-radius: 50%;
+        max-width: 100%;
+        aspect-ratio: 1 / 1;
+        overflow: hidden;
+        padding: 17px 16px;
+    }
+}

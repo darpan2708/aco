@@ -1,0 +1,27 @@
+uuid: 02aacc4f-ed7e-4ee4-a11e-59be55ac113c
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.menu_link_content.aco-eye-health.field_icon
+    - system.menu.aco-eye-health
+id: menu_link_content.aco-eye-health.default
+targetEntityType: menu_link_content
+bundle: aco-eye-health
+mode: default
+content:
+  children:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_icon:
+    type: entity_reference_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: false
+    third_party_settings: {  }
+    weight: 2
+    region: content
+hidden: {  }

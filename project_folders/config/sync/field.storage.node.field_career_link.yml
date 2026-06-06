@@ -1,0 +1,19 @@
+uuid: 4a09aa60-0d5f-4644-a402-c8a6fcc61230
+langcode: en
+status: true
+dependencies:
+  module:
+    - link
+    - node
+id: node.field_career_link
+field_name: field_career_link
+entity_type: node
+type: link
+settings: {  }
+module: link
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

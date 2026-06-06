@@ -1,0 +1,10 @@
+uuid: 94da5bec-f35b-4cde-8bf5-c1a1ba6ca310
+langcode: en
+status: true
+dependencies: {  }
+id: card_slider
+label: 'Card Slider'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

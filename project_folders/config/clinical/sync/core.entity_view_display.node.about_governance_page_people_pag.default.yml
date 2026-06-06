@@ -1,0 +1,40 @@
+uuid: eaef11b0-c3f2-4165-8162-95d441115b6f
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.about_governance_page_people_pag.field_paragraph_banner
+    - field.field.node.about_governance_page_people_pag.field_quick_links
+    - node.type.about_governance_page_people_pag
+  module:
+    - entity_reference_revisions
+    - user
+id: node.about_governance_page_people_pag.default
+targetEntityType: node
+bundle: about_governance_page_people_pag
+mode: default
+content:
+  field_paragraph_banner:
+    type: entity_reference_revisions_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 107
+    region: content
+  field_quick_links:
+    type: entity_reference_revisions_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 102
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden: {  }

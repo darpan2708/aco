@@ -1,0 +1,105 @@
+@use "fonts";
+@import url(https://use.typekit.net/okv6tpx.css);
+
+$color-white: #FFFFFF;
+$color-background-primary: #F5FAFB;
+$color-background-secondary: #DEE3EB;
+$color-background-tertiary: #001E2F;
+$color-accent-primary: #246488;
+$color-accent-secondary: #004C6E;
+$color-accent-tertiary: #28638A;
+$color-accent-material-green: #076B5B;
+$color-accent-material-orange: #F28D00;
+$color-accent-material-yellow: #F9EC5C;
+$color-accent-material-red: #EA585C;
+$color-accent-material-blue: #009CE2;
+$color-text: #171D1E;
+$color-text-seconday: #242F40;
+$color-text-button: #242F40;
+// $font-heading: 'Source Sans Pro';
+$font-heading: "futura-pt", sans-serif;
+$font-basic: "Century gothic";
+
+
+$heading64: (
+    font-family: $font-heading,
+    font-size: clamp(30px, 7vw, 64px),
+    font-weight: 300,
+    line-height: 120%
+);
+
+$heading52: (
+    font-family: $font-heading,
+    font-size: clamp(42px, 5vw, 52px),
+    font-weight: 300,
+    line-height: 120%
+);
+
+$heading42: (
+    font-family: $font-heading,
+    font-size: clamp(24px, 5vw, 42px),
+    font-weight: 300,
+    line-height: 130%
+);
+
+$heading40: (
+    font-family: $font-heading,
+    font-size: clamp(28px, 5vw, 40px),
+    font-weight: 300,
+    line-height: 140%,
+    letter-spacing: 0.5px
+);
+
+$heading30: (
+    font-family: $font-heading,
+    font-size: clamp(24px, 5vw, 30px),
+    font-weight: 300,
+    line-height: 120%
+);
+
+$heading25: (
+    font-family: $font-heading,
+    font-size: clamp(20px, 3vw, 25px),
+    font-weight: 400,
+    line-height: 150%
+);
+
+$heading20: (
+    font-family: $font-heading,
+    font-size: clamp(16px, 4vw, 20px),
+    font-weight: 400,
+    line-height: 150%
+);
+
+
+@mixin small-phone {
+    @media (max-width: 320px) { @content; }
+}
+@mixin phone-portrait {
+    @media (max-width: 600px) { @content; }
+}
+@mixin phone {
+    @media (max-width: 767px) { @content; }
+}
+@mixin tablet-portrait {
+    @media (max-width: 768px) { @content; }
+}
+@mixin tablet-landscape {
+    @media (max-width: 992px) { @content; }
+}
+@mixin desktop-small {
+    @media (max-width: 1024px) { @content; }
+}
+@mixin desktop {
+    @media (max-width: 1200px) { @content; }
+}
+@mixin desktop-lg {
+    @media (max-width: 1300px) { @content; }
+}
+@mixin desktop-xl {
+    @media (max-width: 1600px) { @content; }
+}
+@mixin big-desktop {
+    @media (min-width: 1600px) { @content; }
+}
+

@@ -1,0 +1,19 @@
+uuid: 7a1f739e-5756-417d-b414-2b681fb68ce8
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_sub_title
+    - paragraphs.paragraphs_type.people
+id: paragraph.people.field_sub_title
+field_name: field_sub_title
+entity_type: paragraph
+bundle: people
+label: 'Sub Title'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

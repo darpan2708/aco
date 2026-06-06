@@ -1,0 +1,19 @@
+uuid: 489851a0-76fc-40a9-a3fe-203e0505697e
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_body_subtitle
+    - paragraphs.paragraphs_type.description_section
+id: paragraph.description_section.field_body_subtitle
+field_name: field_body_subtitle
+entity_type: paragraph
+bundle: description_section
+label: 'Body Subtitle'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

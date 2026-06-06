@@ -1,0 +1,10 @@
+uuid: f525db83-87aa-422a-9c55-ebccd1fcb866
+langcode: en
+status: true
+dependencies: {  }
+id: paragraph_section
+label: 'Paragraph Section'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

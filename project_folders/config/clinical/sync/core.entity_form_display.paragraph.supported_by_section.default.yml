@@ -1,0 +1,35 @@
+uuid: da266069-7bc5-4162-8e7a-2605529a8cd6
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.supported_by_section.field_support_img
+    - field.field.paragraph.supported_by_section.field_title
+    - image.style.thumbnail
+    - paragraphs.paragraphs_type.supported_by_section
+  module:
+    - image
+id: paragraph.supported_by_section.default
+targetEntityType: paragraph
+bundle: supported_by_section
+mode: default
+content:
+  field_support_img:
+    type: image_image
+    weight: 11
+    region: content
+    settings:
+      progress_indicator: throbber
+      preview_image_style: thumbnail
+    third_party_settings: {  }
+  field_title:
+    type: string_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+hidden:
+  created: true
+  status: true

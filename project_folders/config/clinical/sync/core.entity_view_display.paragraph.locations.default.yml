@@ -1,0 +1,39 @@
+uuid: 0487229f-c307-40b8-b7cb-93a169206ab2
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.locations.field_location_items
+    - field.field.paragraph.locations.field_location_section_title
+    - field.field.paragraph.locations.field_section_id
+    - paragraphs.paragraphs_type.locations
+id: paragraph.locations.default
+targetEntityType: paragraph
+bundle: locations
+mode: default
+content:
+  field_location_items:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_location_section_title:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 7
+    region: content
+  field_section_id:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 2
+    region: content
+hidden: {  }

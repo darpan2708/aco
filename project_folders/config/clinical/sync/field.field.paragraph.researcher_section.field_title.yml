@@ -1,0 +1,19 @@
+uuid: 191829bd-e388-463f-b407-5bc977b7a3ff
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_title
+    - paragraphs.paragraphs_type.researcher_section
+id: paragraph.researcher_section.field_title
+field_name: field_title
+entity_type: paragraph
+bundle: researcher_section
+label: 'Research Section Title'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

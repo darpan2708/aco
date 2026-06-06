@@ -1,0 +1,8 @@
+uuid: cb072d21-cf41-498b-a3a6-733ba1845458
+langcode: en
+status: true
+dependencies: {  }
+id: courses-block-menu
+label: 'Courses Block Menu'
+description: ''
+locked: false

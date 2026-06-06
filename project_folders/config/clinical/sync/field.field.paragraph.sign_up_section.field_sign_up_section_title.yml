@@ -1,0 +1,19 @@
+uuid: 3c7a896c-4a49-4a18-bde8-2cbb6046638d
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_sign_up_section_title
+    - paragraphs.paragraphs_type.sign_up_section
+id: paragraph.sign_up_section.field_sign_up_section_title
+field_name: field_sign_up_section_title
+entity_type: paragraph
+bundle: sign_up_section
+label: 'Sign up Section Title'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

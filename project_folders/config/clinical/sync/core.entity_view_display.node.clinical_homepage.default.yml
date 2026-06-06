@@ -1,0 +1,110 @@
+uuid: 5f24f101-a4d4-4fd1-bbb3-9887bab88b86
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.clinical_homepage.field_card_section
+    - field.field.node.clinical_homepage.field_cta_section
+    - field.field.node.clinical_homepage.field_home_cta_link
+    - field.field.node.clinical_homepage.field_image_link_block
+    - field.field.node.clinical_homepage.field_locations_block
+    - field.field.node.clinical_homepage.field_meta_tag
+    - field.field.node.clinical_homepage.field_news_section
+    - field.field.node.clinical_homepage.field_paragraph_banner
+    - field.field.node.clinical_homepage.field_patient_testimonials
+    - field.field.node.clinical_homepage.field_sites_block
+    - node.type.clinical_homepage
+  module:
+    - entity_reference_revisions
+    - metatag
+    - user
+id: node.clinical_homepage.default
+targetEntityType: node
+bundle: clinical_homepage
+mode: default
+content:
+  field_card_section:
+    type: entity_reference_revisions_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 108
+    region: content
+  field_home_cta_link:
+    type: entity_reference_revisions_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 103
+    region: content
+  field_image_link_block:
+    type: entity_reference_revisions_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 110
+    region: content
+  field_locations_block:
+    type: entity_reference_revisions_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 111
+    region: content
+  field_meta_tag:
+    type: metatag_empty_formatter
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 102
+    region: content
+  field_news_section:
+    type: entity_reference_revisions_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 112
+    region: content
+  field_paragraph_banner:
+    type: entity_reference_revisions_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 107
+    region: content
+  field_patient_testimonials:
+    type: entity_reference_revisions_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 108
+    region: content
+  field_sites_block:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 102
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  field_cta_section: true

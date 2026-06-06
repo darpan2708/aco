@@ -1,0 +1,29 @@
+uuid: f50a5247-e6d5-4160-990f-110e966cf090
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_research_status
+    - node.type.research_article
+    - taxonomy.vocabulary.research_status
+id: node.research_article.field_research_status
+field_name: field_research_status
+entity_type: node
+bundle: research_article
+label: 'Research Status'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      research_status: research_status
+    sort:
+      field: name
+      direction: asc
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

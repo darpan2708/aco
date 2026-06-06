@@ -1,0 +1,19 @@
+uuid: f8ae954b-69cb-416c-a370-65a3d01a5b87
+langcode: en
+status: true
+dependencies:
+  module:
+    - paragraphs
+    - text
+id: paragraph.field_aco_programs_description
+field_name: field_aco_programs_description
+entity_type: paragraph
+type: text_long
+settings: {  }
+module: text
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

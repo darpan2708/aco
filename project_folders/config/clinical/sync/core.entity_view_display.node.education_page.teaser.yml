@@ -1,0 +1,38 @@
+uuid: e3145a9c-bfff-4233-ad03-cb1d91a5df2b
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.education_page.field_aco_programs
+    - field.field.node.education_page.field_banner
+    - field.field.node.education_page.field_cta_link
+    - field.field.node.education_page.field_education_paragraph
+    - field.field.node.education_page.field_get_involved
+    - field.field.node.education_page.field_hear_from_optometrists
+    - field.field.node.education_page.field_related_courses
+    - field.field.node.education_page.field_upcoming_events
+    - field.field.node.education_page.field_webform_section
+    - node.type.education_page
+  module:
+    - user
+id: node.education_page.teaser
+targetEntityType: node
+bundle: education_page
+mode: teaser
+content:
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  field_aco_programs: true
+  field_banner: true
+  field_cta_link: true
+  field_education_paragraph: true
+  field_get_involved: true
+  field_hear_from_optometrists: true
+  field_related_courses: true
+  field_upcoming_events: true
+  field_webform_section: true

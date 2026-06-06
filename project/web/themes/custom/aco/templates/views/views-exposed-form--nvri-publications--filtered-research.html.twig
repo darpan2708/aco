@@ -1,0 +1,28 @@
+<div class="middle-block">
+	{{ drupal_menu('research-block-menu') }}
+</div>
+
+<section class="courses-collection-block">
+	<div class="container">
+		<h2 class="heading64">All Research</h2>
+
+		<div class="collection-filters flex-center-space-between">
+			<div class="filters-left flex">
+
+				{{form.field_research_target_id}}
+				{{form.field_nvri_research_year_target_id}}
+
+			</div>
+			<div class="filters-right">
+
+				{{form.sort_bef_combine}}
+
+			</div>
+		</div>
+
+
+		{{form.items_per_page}}
+
+		{{form.actions}}
+
+		{{pager}}

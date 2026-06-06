@@ -1,0 +1,26 @@
+uuid: 19547289-dd0d-4546-b3f5-2f0adafea638
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_accessibilty
+    - filter.format.basic_html
+    - filter.format.full_html
+    - paragraphs.paragraphs_type.getting_here_block
+  module:
+    - text
+id: paragraph.getting_here_block.field_accessibilty
+field_name: field_accessibilty
+entity_type: paragraph
+bundle: getting_here_block
+label: Accessibilty
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats:
+    - basic_html
+    - full_html
+field_type: text_long

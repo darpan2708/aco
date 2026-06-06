@@ -1,0 +1,21 @@
+uuid: c3e10afb-d539-4940-86fb-16342c76e647
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.content_block_pargraph.field_content_block
+    - paragraphs.paragraphs_type.content_block_pargraph
+id: paragraph.content_block_pargraph.default
+targetEntityType: paragraph
+bundle: content_block_pargraph
+mode: default
+content:
+  field_content_block:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden: {  }

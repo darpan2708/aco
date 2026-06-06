@@ -1,0 +1,10 @@
+uuid: c627cdd9-1839-4b1d-8dab-9572c7a2d3f5
+langcode: en
+status: true
+dependencies: {  }
+id: card_paragraph
+label: 'Card Paragraph '
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

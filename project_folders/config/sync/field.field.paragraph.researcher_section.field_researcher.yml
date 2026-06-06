@@ -1,0 +1,29 @@
+uuid: 9fca5c6b-e3d7-477e-80a6-eaef01f74a07
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_researcher
+    - paragraphs.paragraphs_type.researcher_section
+    - taxonomy.vocabulary.researcher
+id: paragraph.researcher_section.field_researcher
+field_name: field_researcher
+entity_type: paragraph
+bundle: researcher_section
+label: Researcher
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      researcher: researcher
+    sort:
+      field: name
+      direction: asc
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

@@ -1,0 +1,9 @@
+uuid: b915d163-989a-4b4a-98a1-74337eb16fdc
+langcode: en
+status: true
+dependencies: {  }
+name: 'CPD Type'
+vid: cpd_type
+description: null
+weight: 0
+new_revision: false

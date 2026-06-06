@@ -1,0 +1,10 @@
+uuid: 23474695-fdb8-4be4-9818-af82d3f689ff
+langcode: en
+status: true
+dependencies: {  }
+id: people_reference
+label: 'People Reference'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

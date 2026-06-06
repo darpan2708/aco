@@ -1,0 +1,19 @@
+uuid: 55ce9630-66ee-4da5-979e-22fe740b15da
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_cpd
+    - node.type.courses_and_events
+id: node.courses_and_events.field_cpd
+field_name: field_cpd
+entity_type: node
+bundle: courses_and_events
+label: CPD
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

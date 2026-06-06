@@ -1,0 +1,19 @@
+uuid: 7ad21f75-b39e-4a8a-9dab-7392f2b8da85
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_story_title
+    - paragraphs.paragraphs_type.patient_stories
+id: paragraph.patient_stories.field_story_title
+field_name: field_story_title
+entity_type: paragraph
+bundle: patient_stories
+label: 'Story Title'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

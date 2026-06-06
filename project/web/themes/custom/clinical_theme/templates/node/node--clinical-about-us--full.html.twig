@@ -1,0 +1,285 @@
+<pre>
+    {{ dump(node) }}
+</pre>
+
+
+<main class="about-page">
+
+	<section class="hero-block">
+		<div class="container flex-center-space-between">
+			<div class="fan-image red"></div>
+			<div class="hero-text flex-column">
+				{% set banner = node.field_paragraph_banner.entity %}
+				<h1 class="heading64">{{banner.field_title.value}}</h1>
+				<span class="sub-heading">{{banner.field_sub_title.value}}</span>
+				<p>{{banner.field_description.value|raw}}</p>
+			</div>
+			<div class="image-wrap">
+				{% set banner_image_entity = banner.field_image.entity %}
+				{% set banner_media_entity = banner_image_entity.field_media_image.entity %}
+
+				<img src="{{file_url(banner_media_entity.uri.value)}}" alt="Hero Image">
+			</div>
+		</div>
+	</section>
+
+	<section class="overview-block">
+		{% set image_block = node.field_image_desc_block.entity %}
+		<div class="container flex-end">
+			{% set banner_image_entity = banner.field_image.entity.field_media_image.entity %}
+			<img src="{{file_url(banner_image_entity.uri.value)}}" alt="about image">
+
+			<div class="floating-content flex-center">
+				<div class="content-wrap flex-column-start">
+					<h2>{{image_block.field_title.value}}</h2>
+					{{image_block.field_description.value|raw}}
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<section class="people-block">
+		<div class="container flex-column">
+			<hgroup class="header-group flex-end-space-between">
+				<div class="text-wrap flex-column">
+					<h2 class="heading42">Our People</h2>
+					<p>Vorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vulputate libero et velit interdum, ac aliquet odio mattis. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos.</p>
+				</div>
+				<a href="#" class="btn btn-primary">View all</a>
+			</hgroup>
+			<div class="people-sliders-wrap">
+				<div class="bio-card-expanded flex-column-start"></div>
+
+				<div class="people-slider swiper swiper-container main-slider nav-left nav-bottom">
+					<div class="swiper-wrapper">
+						<div class="people-item swiper-slide">
+							<div class="item-wrap flex-column-start">
+								<div class="image-wrap">
+									<img src="images/people-image0.png" alt="People Image">
+								</div>
+								<div class="content-wrap flex-column-start">
+									<h4 class="heading24">Example of a long name max 2 lines before cutting off</h4>
+									<p class="pronouns">(He/Him)</p>
+									<span class="role">Corporate person max 1 line before cutting</span>
+									<p>BOptom, GradCertOcTher, LmusTCL, CertGovNFP
+										<br>
+										Email: president@aco.org.au</p>
+									<a href="#" class="btn btn-primary">Show Bio</a>
+								</div>
+							</div>
+						</div>
+						<div class="people-item swiper-slide">
+							<div class="item-wrap flex-column-start">
+								<div class="image-wrap">
+									<img src="images/people-image1.png" alt="People Image">
+								</div>
+								<div class="content-wrap flex-column-start">
+									<h4 class="heading24">Short Name</h4>
+									<p class="pronouns">(He/Him)</p>
+									<span class="role">Corporate person max 1 line before cutting</span>
+									<a href="#" class="btn btn-primary">Show Bio</a>
+								</div>
+							</div>
+						</div>
+						<div class="people-item swiper-slide flex-column-start">
+							<div class="item-wrap flex-column-start">
+								<div class="image-wrap">
+									<img src="images/people-image0.png" alt="People Image">
+								</div>
+								<div class="content-wrap flex-column-start">
+									<h4 class="heading24">Harry Roadley</h4>
+									<p class="pronouns">(He/Him)</p>
+									<span class="role">UX Designer</span>
+									<p>BOptom, GradCertOcTher, LmusTCL, CertGovNFP
+										<br>
+										Email: president@aco.org.au</p>
+									<a href="#" class="btn btn-primary">Show Bio</a>
+								</div>
+							</div>
+						</div>
+						<div class="people-item swiper-slide">
+							<div class="item-wrap flex-column-start">
+								<div class="image-wrap">
+									<img src="images/people-image1.png" alt="People Image">
+								</div>
+								<div class="content-wrap flex-column-start">
+									<h4 class="heading24">Short Name</h4>
+									<p class="pronouns">(He/Him)</p>
+									<span class="role">Corporate person max 1 line before cutting</span>
+									<a href="#" class="btn btn-primary">Show Bio</a>
+								</div>
+							</div>
+						</div>
+						<div class="people-item swiper-slide flex-column-start">
+							<div class="item-wrap flex-column-start">
+								<div class="image-wrap">
+									<img src="images/people-image0.png" alt="People Image">
+								</div>
+								<div class="content-wrap flex-column-start">
+									<h4 class="heading24">Harry Roadley</h4>
+									<p class="pronouns">(He/Him)</p>
+									<span class="role">UX Designer</span>
+									<p>BOptom, GradCertOcTher, LmusTCL, CertGovNFP
+										<br>
+										Email: president@aco.org.au</p>
+									<a href="#" class="btn btn-primary">Show Bio</a>
+								</div>
+							</div>
+						</div>
+					</div>
+					<div class="swiper-nav">
+					<div class="swiper-pagination"></div>
+						<div class="swiper-button-prev"></div>
+						<div class="swiper-button-next"></div>
+					</div>
+				</div>
+			</div>
+
+		</div>
+	</section>
+
+	{% for image_block_items in node.field_image_block %}
+		{% set image_block_item = image_block_items.entity %}
+		<section class="image-text-block {% if loop.index == 2 %}reverse{% endif %}">
+			<div class="container flex-center-end">
+				{% if loop.index == 2 %}
+					<div class="image-wrap">
+               {% set image_block_item_image_entity = image_block_item.field_image.entity.field_media_image.entity %}
+			      <img src="{{file_url(image_block_item_image_entity.uri.value)}}" alt="general image">
+				
+					</div>
+				{% endif %}
+				<div class="text-block-content flex-column-start">
+					<h3>{{image_block_item.field_title.value}}</h3>
+					<p>{{image_block_item.field_description.value|raw}}</p>
+					<a href="{{image_block_item.field_link.uri}}" class="btn btn-primary">{{image_block_item.field_link.title}}</a>
+				</div>
+				{% if loop.index == 1 %}
+					<div class="image-wrap">
+						{% set image_block_item_image_entity = image_block_item.field_image.entity.field_media_image.entity %}
+			      <img src="{{file_url(image_block_item_image_entity.uri.value)}}" alt="general image">
+					</div>
+				{% endif %}
+			</div>
+		</section>
+	{% endfor %}
+	{# 
+		      <section class="image-text-block">
+		        <div class="container flex-center-end">
+		           <div class="text-block-content flex-column-start">
+		              <h3>Diversity & Inclusion</h3>
+		              <p>Dorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vulputate libero et velit interdum, ac aliquet odio mattis. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Curabitur tempus urna at turpis condimentum lobortis.</p>
+		              <a href="#" class="btn btn-primary">view more</a>
+		           </div>
+		           <div class="image-wrap">
+		              <img src="images/general-image0.png" alt="general image">
+		           </div>
+		        </div>
+		     </section>
+		
+		
+		     <section class="image-text-block reverse">
+		        <div class="container flex-center">
+		           <div class="image-wrap">
+		              <img src="images/general-image1.png" alt="general image">
+		           </div>
+		           <div class="text-block-content flex-column-start">
+		              <h3>Policies & Reports</h3>
+		              <p>Dorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vulputate libero et velit interdum, ac aliquet odio mattis. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Curabitur tempus urna at turpis condimentum lobortis.</p>
+		              <a href="#" class="btn btn-primary">view more</a>
+		           </div>
+		        </div>
+		     </section> #}
+
+
+	<section class="cta-block bg-secondary">
+		{% set cta_item = node.field_about_us_cta.entity %}
+
+		<div class="container flex-column-center text-center">
+			<h3 class="heading32">{{cta_item.field_cta_title.value}}</h3>
+			<p>{{cta_item.field_cta_description.value|raw}}</p>
+			<a href="{{cta_item.field_cta_link.uri}}" class="btn btn-primary">{{cta_item.field_cta_link.title}}</a>
+		</div>
+	</section>
+
+	{# <section class="cta-block bg-secondary">
+		        <div class="container flex-column-center text-center">
+		           <h3 class="heading32">Headline about Contact Us</h3>
+		           <p>Borem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vulputate libero et velit interdum, ac aliquet odio mattis. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Curabitur tempus urna at turpis condimentum lobortis.</p>
+		           <a href="#" class="btn btn-primary">Contact us</a>
+		        </div>
+		     </section> #}
+
+	{# <section class="feature-cards-block">
+		<div class="container flex-column">
+			<h4 class="heading32">Services available here</h4>
+			<div class="feature-cards-carousel service-cards-carousel swiper carousel nav-right">
+				<div class="swiper-wrapper">
+					<div class="feature-card-item swiper-slide flex-column">
+						<div class="image-wrap">
+							<img src="images/feature-card-thumb.png" alt="">
+						</div>
+						<div class="content-wrap flex-column-start">
+							<h6 class="heading24">Service</h6>
+							<p>Morem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vulputate libero et velit interdum, ac aliquet odio mattis. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos.</p>
+							<a href="#" class="btn btn-primary">view more</a>
+						</div>
+					</div>
+					<!-- feature-item -->
+					<div class="feature-card-item swiper-slide flex-column">
+						<div class="image-wrap">
+							<img src="images/feature-card-thumb.png" alt="">
+						</div>
+						<div class="content-wrap flex-column-start">
+							<h6 class="heading24">Service</h6>
+							<p>Morem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vulputate libero et velit interdum, ac aliquet odio mattis. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos.</p>
+							<a href="#" class="btn btn-primary">view more</a>
+						</div>
+					</div>
+					<!-- feature-item -->
+					<div class="feature-card-item swiper-slide flex-column">
+						<div class="image-wrap">
+							<img src="images/feature-card-thumb.png" alt="">
+						</div>
+						<div class="content-wrap flex-column-start">
+							<h6 class="heading24">Service</h6>
+							<p>Morem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vulputate libero et velit interdum, ac aliquet odio mattis. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos.</p>
+							<a href="#" class="btn btn-primary">view more</a>
+						</div>
+					</div>
+					<!-- feature-item -->
+					<div class="feature-card-item swiper-slide flex-column">
+						<div class="image-wrap">
+							<img src="images/feature-card-thumb.png" alt="">
+						</div>
+						<div class="content-wrap flex-column-start">
+							<h6 class="heading24">Service</h6>
+							<p>Morem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vulputate libero et velit interdum, ac aliquet odio mattis. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos.</p>
+							<a href="#" class="btn btn-primary">view more</a>
+						</div>
+					</div>
+					<!-- feature-item -->
+					<div class="feature-card-item swiper-slide flex-column">
+						<div class="image-wrap">
+							<img src="images/feature-card-thumb.png" alt="">
+						</div>
+						<div class="content-wrap flex-column-start">
+							<h6 class="heading24">Service</h6>
+							<p>Morem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vulputate libero et velit interdum, ac aliquet odio mattis. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos.</p>
+							<a href="#" class="btn btn-primary">view more</a>
+						</div>
+					</div>
+					<!-- feature-item -->
+				</div>
+				<div class="swiper-nav">
+				<div class="swiper-pagination"></div>
+					<div class="swiper-button-prev"></div>
+					<div class="swiper-button-next"></div>
+				</div>
+			</div>
+		</div>
+	</section> #}
+			{{ drupal_view('service_view', 'block_1') }}
+
+
+</main>

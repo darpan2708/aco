@@ -1,0 +1,26 @@
+uuid: 077525cd-0dfb-48f9-b02d-483213fcc268
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.footer1
+    - field.storage.block_content.field_australian_college_of_opto
+    - system.menu.australian-college-of-optometry
+id: block_content.footer1.field_australian_college_of_opto
+field_name: field_australian_college_of_opto
+entity_type: block_content
+bundle: footer1
+label: 'Australian College of Optometry Menu'
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    target_uuid: 86d4d74b-900d-4667-a251-5000b2318eb0
+default_value_callback: ''
+settings:
+  handler: 'default:menu'
+  handler_settings:
+    target_bundles: null
+    auto_create: false
+field_type: entity_reference

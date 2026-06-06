@@ -1,0 +1,19 @@
+uuid: b32ef169-bb6a-48e0-851b-12ab01c5bfdd
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_sub_title
+    - paragraphs.paragraphs_type.nvri_history
+id: paragraph.nvri_history.field_sub_title
+field_name: field_sub_title
+entity_type: paragraph
+bundle: nvri_history
+label: Date
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

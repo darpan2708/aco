@@ -1,0 +1,10 @@
+uuid: f636c4fc-a338-49c2-91a5-f69f64622044
+langcode: en
+status: true
+dependencies: {  }
+id: card_section
+label: 'Card Section'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

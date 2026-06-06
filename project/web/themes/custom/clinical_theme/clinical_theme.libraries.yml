@@ -1,0 +1,30 @@
+global-styling:
+  version: 1.2.4.x
+  css:
+    theme:
+      css/daterangepicker.css: {}
+      css/swiper.min.css: {}
+      css/select2.min.css: {}
+      css/style.css: {}
+      css/main.min.css: {}
+      css/main.min.css.map: {}
+      css/owl.carousal.min.css: {}
+      css/owl.theme.default.css: {}
+
+  js:
+    js/script.js: {}
+    js/select2.min.js: {}
+    js/daterangepicker.js: {}
+    js/swiper.min.js: {}
+    js/moment.js: {}
+    js/scripts.js: {}
+    js/products.js: {}
+  dependencies:
+    - core/jquery
+    - core/jquery.ui
+google_maps:
+  version: 1.2.0
+  js: { }
+  dependencies:
+    - core/drupal
+    - core/jquery

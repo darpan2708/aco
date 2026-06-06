@@ -1,0 +1,372 @@
+@use '../vars' as *;
+
+.four-column-block {
+    .container {
+        padding: 20px 0 60px;
+        gap: 30px;
+    }
+
+    .column {
+        padding: 20px;
+        width: 25%;
+        gap: 15px;
+
+
+        .content-wrap {
+            gap: 15px;
+
+            .more-link {
+                margin-top: 7px;
+            }
+
+            h4, [class*=heading] {
+                color: $color-accent-primary;
+            }
+        }
+
+        .image-wrap {
+            min-height: 401px;
+            flex: 1;
+        }
+    }
+}
+
+
+
+/** RESERCH DETAIL **/
+
+.big-hero-block {
+    .container {
+        width: 100%;
+        max-width: 100%;
+        height: 23.13vw;
+
+        img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            // object-position: top;
+        }
+    }
+}
+
+.dialog {
+    display: none;
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    left: 0;
+    top: 0;
+    background: rgba(36, 100, 136, 0.50);
+    z-index: 3;
+    padding: 86px 0;
+    overflow: auto;
+
+    .container {
+        position: relative;
+        padding: 60px;
+        max-width: 656px;
+        background-color: $color-white;
+    }
+
+    &#dialog {
+        .container {
+            padding: 60px;
+        }
+    }
+
+    form, .tdn-form {
+        display: flex;
+        flex-direction: column;
+        padding: 20px 0;
+        .form-group {
+            textarea {
+                height: 34px;
+                resize: none;
+            }
+        }
+    }
+    .tdn-form {
+        max-width: unset !important;
+        margin: 0 !important;
+    }
+}
+
+.close-btn {
+    position: absolute;
+    background: url(../images/icon-cross.svg) no-repeat center /contain;
+    width: 32px;
+    height: 32px;
+    text-indent: 9999999px;
+    right: 39px;
+    top: 39px;
+}
+
+.dialog-cta-block {
+    .container {
+        padding: 20px 0;
+        gap: 10px;
+    }
+}
+
+.list-cards, .list-cards-wrap {
+    gap: 20px;
+}
+
+.list-card-item {
+    gap: 16px;
+
+    .image-wrap {
+        width: 95px;
+        height: 95px;
+    }
+
+    .list-card-text {
+        flex: 1;
+    }
+}
+
+.list-card-text {
+
+    h5 {
+        color: $color-accent-primary;
+    }
+}
+
+.content-block {
+
+    .container {
+        padding: 40px 0;
+    }
+
+    &.with-sidebar {
+        .content-body {
+            width: 70%;
+            max-width: 702px;
+        }
+    }
+
+    aside {
+        width: 50%;
+        max-width: 392px;
+        padding-top: 30px;
+    }
+
+    .logo-wrap {
+        justify-content: unset;
+
+        + .event-data {
+            margin-top: 0;
+        }
+    }
+}
+
+.with-sidebar {
+    overflow: unset;
+}
+
+aside {
+    position: sticky;
+    top: 0;
+    gap: 30px;
+
+    .cta-block {
+        padding: 20px;
+        background-color: $color-white;
+    }
+
+    .info-block {
+        padding: 14px 19px;
+
+        span {
+            font-size: 14px;
+            line-height: 178.571%;
+        }
+
+        p {
+            font-weight: 700;
+            line-height: 156.25%;
+        }
+    }
+
+    .doc-block {
+        padding: 10px;
+        gap: 16px;
+        border-bottom: 1px solid var(--Schemes-On-Surface-Variant, #42474E);
+    }
+}
+
+.content-body {
+    gap: 32px;
+
+    .pre-heading {
+        + * {
+            margin-top: -17px;
+        }
+    }
+
+    .sub-heading {
+        @each $property, $value in $heading25 {
+            #{$property}: $value;
+        }
+
+        font-weight: 500;
+    }
+
+    .accordions-wrap {
+        margin: 0;
+        max-width: unset;
+    }
+
+    *:not(a, img) {
+        width: 100%;
+    }
+
+    .accordions-wrap {
+        padding: 20px 0 40px;
+    }
+
+    blockquote {
+        padding: 20px 0;
+    }
+    
+}
+
+figure {
+    width: 100%;
+    margin: 0;
+
+    img {
+        width: 100%;
+    }
+}
+
+.event-info-wrap {
+    gap: 10px;
+}
+
+.event-data {
+    margin-top: 30px;
+    padding: 31px 20px;
+    gap: 30px;
+    border: 1px solid var(--Schemes-On-Surface-Variant, #42474E);
+    background: var(--Schemes-Surface-Variant, #DEE3EB);
+
+    .event-info-wrap {
+        + p {
+            font-family: $font-heading;
+            font-size: 20px;
+            font-weight: 600;
+        }
+    }
+    
+    > p, > h3, > h3, > h4, > h5 {
+        // padding: 0 19px;
+        font-weight: 500;
+
+        + * {
+            margin-top: -18px;
+        }
+    }
+
+    ul {
+        padding-left: 25px;
+    }
+}
+
+
+blockquote {
+    @each $property, $value in $heading25 {
+        #{$property}: $value;
+    }
+
+    color: $color-background-tertiary;
+}
+
+.tags-wrap {
+    &.list-wrap {
+        gap: 10px;
+    }
+
+    .related-tag {
+        cursor: default;
+
+        &:hover, &.active {
+            background-color: inherit;
+            color: inherit;
+            // padding: 8px 20px;
+            border-color: inherit;
+        }
+    }
+}
+
+.partners-wrap {
+    gap: 60px;
+}
+
+.partners-carousel {
+    padding-bottom: 70px;
+}
+
+.partners-item {
+    // flex: 1;
+    // max-width: 146px;
+    img {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+    }
+}
+
+.event-data-block {
+    .container {
+        gap: 24px;
+    }
+
+    .col {
+        flex: 1;
+        gap: 6px;
+
+        span {
+            font-size: 20px;
+            font-weight: 700;
+            line-height: 25px; /* 125% */
+        }
+    }
+}
+
+.research-v2 {
+    .hero-block {
+        .hero-image {
+            .image-wrap {
+                img {
+                    object-fit: contain;
+                    object-position: center;
+                }
+            }
+        }
+    }
+}
+
+
+.nvri-research-landing-page {
+    .courses-collection-block {
+        .views-view-responsive-grid {
+            .views-view-responsive-grid__item {
+                .views-view-responsive-grid__item-inner {
+                    position: relative;
+                    padding-bottom: 30px;
+
+                    .views-field-field-author-name {
+                        + div {
+                            position: absolute;
+                            left: 0;
+                            bottom: 0;
+                            width: 100%;
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

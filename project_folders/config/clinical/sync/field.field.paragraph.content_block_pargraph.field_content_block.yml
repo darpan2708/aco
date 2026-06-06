@@ -1,0 +1,31 @@
+uuid: 083c75e1-b522-4ef1-855f-45dfcf9b01ad
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.help_block
+    - block_content.type.location
+    - field.storage.paragraph.field_content_block
+    - paragraphs.paragraphs_type.content_block_pargraph
+id: paragraph.content_block_pargraph.field_content_block
+field_name: field_content_block
+entity_type: paragraph
+bundle: content_block_pargraph
+label: 'Content Block'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:block_content'
+  handler_settings:
+    target_bundles:
+      help_block: help_block
+      location: location
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: help_block
+field_type: entity_reference

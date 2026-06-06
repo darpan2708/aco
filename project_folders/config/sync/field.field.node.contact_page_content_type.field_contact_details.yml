@@ -1,0 +1,37 @@
+uuid: b34bf31a-bcd6-4472-b2b8-2a46d53846c3
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_contact_details
+    - node.type.contact_page_content_type
+    - paragraphs.paragraphs_type.contact_listing_card
+  module:
+    - entity_reference_revisions
+id: node.contact_page_content_type.field_contact_details
+field_name: field_contact_details
+entity_type: node
+bundle: contact_page_content_type
+label: 'Contact Details '
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      contact_listing_card: contact_listing_card
+    negate: 0
+    target_bundles_drag_drop:
+      banner_paragraph_type:
+        weight: 4
+        enabled: false
+      card_paragraph:
+        weight: 5
+        enabled: false
+      contact_listing_card:
+        weight: 6
+        enabled: true
+field_type: entity_reference_revisions

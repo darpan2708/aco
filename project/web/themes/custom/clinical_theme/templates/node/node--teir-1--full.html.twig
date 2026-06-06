@@ -1,0 +1,635 @@
+<pre>
+    {{ dump(node) }}
+</pre>
+
+
+<main class="tier2-page">
+
+{% if node.field_paragraph_banner is not empty and node.field_paragraph_banner.entity is not empty %}
+<section class="hero-block">
+    <div class="container flex-center-space-between">
+        <div class="fan-image"></div>
+        <div class="hero-text flex-column">
+            {% set banner = node.field_paragraph_banner.entity %}
+            {% if banner is not empty %}
+                <h1 class="heading64">{{ banner.field_title.value }}</h1>
+                <span class="sub-heading">{{ banner.field_sub_title.value }}</span>
+                <p>{{ banner.field_description.value|raw }}</p>
+            {% endif %}
+        </div>
+        <div class="image-wrap">
+            {% if banner.field_image.entity is not empty %}
+                {% set banner_image_entity = banner.field_image.entity %}
+                {% set banner_media_entity = banner_image_entity.field_media_image.entity %}
+
+                {% if banner_media_entity is not empty %}
+                    <img src="{{ file_url(banner_media_entity.uri.value) }}" alt="Hero Image">
+                {% endif %}
+            {% endif %}
+        </div>
+    </div>
+</section>
+{% endif %}
+
+
+
+{% if node.field_patient_testimonials is not empty %}
+<section class="testimonials-slider-block">
+    <div class="container flex-column-start">
+        <div class="testimonials-carousel-horizontal swiper carousel nav-center">
+            <div class="swiper-wrapper">
+                {% for testimonial_entity in node.field_patient_testimonials %}
+                    {% set testimonial_item = testimonial_entity.entity %}
+                    
+                    {% if testimonial_item is not empty %}
+                        <div class="testimonial-item swiper-slide text-center flex-center">
+                            <div class="image-wrap">
+                                {% if testimonial_item.field_image.entity is not empty %}
+                                    {% set patient_testimonial_image_entity = testimonial_item.field_image.entity %}
+                                    {% set patient_testimonial_media_entity = patient_testimonial_image_entity.field_media_image.entity %}
+
+                                    {% if patient_testimonial_media_entity is not empty %}
+                                        <img src="{{ file_url(patient_testimonial_media_entity.uri.value) }}" alt="">
+                                    {% endif %}
+                                {% endif %}
+                            </div>
+                            <div class="content-wrap flex-column-center">
+                                {% if testimonial_item.field_title.value is not empty %}
+                                    <h4 class="heading32">{{ testimonial_item.field_title.value }}</h4>
+                                {% endif %}
+                                {% if testimonial_item.field_description.value is not empty %}
+                                    <p>{{ testimonial_item.field_description.value|raw }}</p>
+                                {% endif %}
+                                <div class="author flex-column-center flex-justify-center">
+                                    {% if testimonial_item.field_card_title.value is not empty %}
+                                        <h5>{{ testimonial_item.field_card_title.value }}</h5>
+                                    {% endif %}
+                                    {% if testimonial_item.field_cta_title.value is not empty %}
+                                        <span>{{ testimonial_item.field_cta_title.value }}</span>
+                                    {% endif %}
+                                </div>
+                            </div>
+                        </div>
+                    {% endif %}
+                {% endfor %}
+            </div>
+
+            <div class="swiper-nav">
+            <div class="swiper-pagination"></div>
+                <div class="swiper-button-prev"></div>
+                <div class="swiper-button-next"></div>
+            </div>
+        </div>
+    </div>
+</section>
+{% endif %}
+
+	{# static #}
+	<section class="feature-cards-block no-carousel">
+		<div class="container flex-column">
+			<h4 class="heading32 text-center">Headline for feature cards</h4>
+			<div class="feature-cards-carousel swiper carousel nav-center">
+				<div class="swiper-wrapper">
+					<div class="feature-card-item swiper-slide flex-column">
+						<div class="image-wrap">
+							<img src="images/feature-card-thumb.png" alt="">
+						</div>
+						<div class="content-wrap flex-column-start">
+							<h6 class="heading24">Managing ischaemia of the eye and visual pathways in practice</h6>
+							<p>Morem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vulputate libero et velit interdum, ac aliquet odio mattis. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos.</p>
+							<a href="#" class="btn btn-primary">view more</a>
+						</div>
+					</div>
+					<!-- feature-item -->
+					<div class="feature-card-item swiper-slide flex-column">
+						<div class="image-wrap">
+							<img src="images/feature-card-thumb.png" alt="">
+						</div>
+						<div class="content-wrap flex-column-start">
+							<h6 class="heading24">Managing ischaemia of the eye and visual pathways in practice</h6>
+							<p>Morem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vulputate libero et velit interdum, ac aliquet odio mattis. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos.</p>
+							<a href="#" class="btn btn-primary">view more</a>
+						</div>
+					</div>
+					<!-- feature-item -->
+					<div class="feature-card-item swiper-slide flex-column">
+						<div class="image-wrap">
+							<img src="images/feature-card-thumb.png" alt="">
+						</div>
+						<div class="content-wrap flex-column-start">
+							<h6 class="heading24">Managing ischaemia of the eye and visual pathways in practice</h6>
+							<p>Morem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vulputate libero et velit interdum, ac aliquet odio mattis. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos.</p>
+							<a href="#" class="btn btn-primary">view more</a>
+						</div>
+					</div>
+					<!-- feature-item -->
+					<div class="feature-card-item swiper-slide flex-column">
+						<div class="image-wrap">
+							<img src="images/feature-card-thumb.png" alt="">
+						</div>
+						<div class="content-wrap flex-column-start">
+							<h6 class="heading24">Managing ischaemia of the eye and visual pathways in practice</h6>
+							<p>Morem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vulputate libero et velit interdum, ac aliquet odio mattis. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos.</p>
+							<a href="#" class="btn btn-primary">view more</a>
+						</div>
+					</div>
+					<!-- feature-item -->
+				</div>
+				<div class="swiper-nav">
+				<div class="swiper-pagination"></div>
+					<div class="swiper-button-prev"></div>
+					<div class="swiper-button-next"></div>
+				</div>
+			</div>
+		</div>
+	</section>
+	{# static #}
+	<section class="location-finder-block">
+		<div class="container flex-column">
+			<div class="title-group">
+				<h3 class="heading32 text-center">Find one of our locations</h3>
+			</div>
+			<div class="locations-wrap flex">
+				<div class="finder-group flex-column">
+					<div class="location-search-group flex-column">
+						<div class="search-header flex-center-space-between">
+							<h4 class="heading24">Find a Location</h4>
+							<a href="#" class="filter-toggle">Filters</a>
+						</div>
+						<form>
+							<input type="text" name="location-search" placeholder="Search by name, location etc...">
+							<input type="submit" value="Search" class="no-text">
+						</form>
+						<div class="flex-start-end">
+							<a href="#" class="geo-location">Use your current location...</a>
+						</div>
+					</div>
+					<div class="locations-list flex-column">
+						{# <div class="location-item flex-column-start">
+							<h4 class="heading24">Location Name</h4>
+							<address class="address pin">123 something st, Melb, VIC, 3000</address>
+							<div class="hours-group time flex-column">
+								<span>Opening hours:</span>
+								<span>Mon: 9am - 5pm</span>
+								<span>Tues-Thurs: 9:30am - 5:00pm</span>
+								<span>Fri: 10:00am - 3:00pm</span>
+							</div>
+							<p>Norem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vulputate libero et velit interdum, ac aliquet odio mattis. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Curabitur tempus urna at turpis condimentum lobortis.</p>
+							<a href="#" class="btn btn-primary">View Location</a>
+						</div>
+						<!-- LOCATION ITEM -->
+						<div class="location-item flex-column-start">
+							<h4 class="heading24">Location Name</h4>
+							<address class="address pin">123 something st, Melb, VIC, 3000</address>
+							<div class="hours-group time flex-column">
+								<span>Opening hours:</span>
+								<span>Mon: 9am - 5pm</span>
+								<span>Tues-Thurs: 9:30am - 5:00pm</span>
+								<span>Fri: 10:00am - 3:00pm</span>
+							</div>
+							<p>Norem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vulputate libero et velit interdum, ac aliquet odio mattis. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Curabitur tempus urna at turpis condimentum lobortis.</p>
+							<a href="#" class="btn btn-primary">View Location</a>
+						</div>
+						<!-- LOCATION ITEM --> #}
+					</div>
+
+					<div class="filters-wrap flex-column-start">
+						<hgroup class="heading-group flex-center-space-between">
+							<h6 class="heading24">Filters</h6>
+							<a href="#" class="back-link">Go Back</a>
+						</hgroup>
+						<div class="category-selector-wrap flex-column">
+							<label for="category-selector">Showing</label>
+							<select name="category-selector" id="category-selector" class="custom-select">
+								<option value="0">Clinics</option>
+								<option value="1">Example</option>
+							</select>
+						</div>
+
+						<div class="services-selectors flex-column">
+							<label>Services</label>
+							<div class="checkboxes-wrap flex-column">
+								<div class="custom-checkbox">
+									<input type="checkbox" name="service0" id="service0">
+									<label for="service0">This is an example of a 350px maximum width in place</label>
+								</div>
+								<div class="custom-checkbox">
+									<input type="checkbox" name="service1" id="service1">
+									<label for="service1">Example of a selected checkbox</label>
+								</div>
+								<div class="custom-checkbox">
+									<input type="checkbox" name="service2" id="service2" disabled>
+									<label for="service2">Unavailable service</label>
+								</div>
+								<div class="custom-checkbox">
+									<input type="checkbox" name="service3" id="service3">
+									<label for="service3">Service</label>
+								</div>
+								<div class="custom-checkbox">
+									<input type="checkbox" name="service4" id="service4">
+									<label for="service4">Long service name example</label>
+								</div>
+							</div>
+						</div>
+						<a href="#" class="btn btn-primary">Apply Filters</a>
+					</div>
+
+					<div class="location-detail-wrap flex-column-start">
+						<hgroup class="heading-group flex-center-space-between">
+							<h6 class="heading24">Location</h6>
+							<a href="#" class="back-link">Go Back</a>
+						</hgroup>
+						<address class="address">123 Something st, Melb, VIC, 3000</address>
+						<p>Rorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vulputate libero et velit interdum, ac aliquet odio mattis. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Curabitur tempus urna at turpis condimentum lobortis.</p>
+						<div class="contact-info flex-column">
+							<label>Contact</label>
+							<span class="phone">04+ 9887 1303</span>
+							<span class="email">LocationNameACO@gmail.com</span>
+						</div>
+						<a href="#" class="btn btn-primary">View Location Page</a>
+					</div>
+
+				</div>
+				<div class="locations-map">
+					<img src="images/map-bg-image.png" alt="">
+				</div>
+			</div>
+		</div>
+	</section>
+
+
+{% if node.field_slider_content is not empty %}
+<section class="community-block">
+    <div class="container">
+        <div class="community-carousel swiper carousel nav-custom">
+            <div class="swiper-wrapper">
+                {% for slider_items in node.field_slider_content %}
+                    {% set slider_item = slider_items.entity %}
+                    
+                    {% if slider_item is not empty %}
+                        <div class="community-item swiper-slide flex">
+                            {% if slider_item.field_card_item_image.entity is not empty %}
+                                {% set slider_image_entity = slider_item.field_card_item_image.entity %}
+                                {% set slider_media_entity = slider_image_entity.field_media_image.entity %}
+
+                                {% if slider_media_entity is not empty %}
+                                    <img src="{{ file_url(slider_media_entity.uri.value) }}" alt="about image">
+                                {% endif %}
+                            {% endif %}
+
+                            <div class="floating-content flex-center">
+                                <div class="content-wrap flex-column-start">
+                                    {% if slider_item.field_card_item_title.value is not empty %}
+                                        <h3 class="heading32">{{ slider_item.field_card_item_title.value }}</h3>
+                                    {% endif %}
+                                    {% if slider_item.field_card_item_description.value is not empty %}
+                                        <p>{{ slider_item.field_card_item_description.value|raw }}</p>
+                                    {% endif %}
+                                    {% if slider_item.field_card_item_link.title is not empty and slider_item.field_card_item_link.uri is not empty %}
+                                        <a href="{{ slider_item.field_card_item_link.uri }}" class="btn btn-primary">
+                                            {{ slider_item.field_card_item_link.title }}
+                                        </a>
+                                    {% endif %}
+                                </div>
+                            </div>
+                        </div>
+                    {% endif %}
+                {% endfor %}
+            </div>
+
+            <div class="swiper-nav">
+            <div class="swiper-pagination"></div>
+                <div class="swiper-button-prev"></div>
+                <div class="swiper-button-next"></div>
+            </div>
+        </div>
+    </div>
+</section>
+{% endif %}
+
+	{{ drupal_view('product_view', 'tier_1') }}
+
+{% if node.field_image_block1 is not empty %}
+    {% set image_block = node.field_image_block1.entity %}
+    
+    <section class="overview-block">
+        <div class="container flex-end">
+            {% if image_block.field_image.entity is not empty %}
+                {% set block_image_entity = image_block.field_image.entity %}
+                {% set block_media_entity = block_image_entity.field_media_image.entity %}
+
+                {% if block_media_entity is not empty %}
+                    <img src="{{ file_url(block_media_entity.uri.value) }}" alt="">
+                {% endif %}
+            {% endif %}
+
+            <div class="floating-content flex-center">
+                <div class="content-wrap flex-column-start">
+                    {% if image_block.field_title.value is not empty %}
+                        <h2>{{ image_block.field_title.value }}</h2>
+                    {% endif %}
+                    {% if image_block.field_description.value is not empty %}
+                        {{ image_block.field_description.value | raw }}
+                    {% endif %}
+                </div>
+            </div>
+        </div>
+    </section>
+{% endif %}
+
+	{# static #}
+	<section class="news-cards-block">
+		<div class="container flex-column">
+			<h4 class="heading32">Latest News</h4>
+			<div class="news-cards-carousel swiper carousel nav-right">
+				<div class="swiper-wrapper">
+					<div class="news-card-item swiper-slide flex-column">
+						<div class="image-wrap">
+							<img src="images/news-card-thumb.png" alt="">
+						</div>
+						<div class="content-wrap flex-column-start">
+							<span class="category">Category</span>
+							<h6 class="heading20">This title can hold up to two lines of text like you are seeing right now</h6>
+							<span class="date">September, 2024</span>
+							<p>Borem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vulputate libero et velit interdum, ac aliquet odio mattis. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Curabitur tempus urna at turpis condimentum lobortis.</p>
+							<a href="#"  class="more-link">View</a>
+						</div>
+					</div>
+					<!-- news card item -->
+					<div class="news-card-item swiper-slide flex-column">
+						<div class="image-wrap">
+							<img src="images/news-card-thumb.png" alt="">
+						</div>
+						<div class="content-wrap flex-column-start">
+							<span class="category">Category</span>
+							<h6 class="heading20">This title can hold up to two lines of text like you are seeing right now</h6>
+							<span class="date">September, 2024</span>
+							<p>Borem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vulputate libero et velit interdum, ac aliquet odio mattis. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Curabitur tempus urna at turpis condimentum lobortis.</p>
+							<a href="#"  class="more-link">View</a>
+						</div>
+					</div>
+					<!-- news card item -->
+					<div class="news-card-item swiper-slide flex-column">
+						<div class="image-wrap">
+							<img src="images/news-card-thumb.png" alt="">
+						</div>
+						<div class="content-wrap flex-column-start">
+							<span class="category">Category</span>
+							<h6 class="heading20">This title can hold up to two lines of text like you are seeing right now</h6>
+							<span class="date">September, 2024</span>
+							<p>Borem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vulputate libero et velit interdum, ac aliquet odio mattis. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Curabitur tempus urna at turpis condimentum lobortis.</p>
+							<a href="#"  class="more-link">View</a>
+						</div>
+					</div>
+					<!-- news card item -->
+					<div class="news-card-item swiper-slide flex-column">
+						<div class="image-wrap">
+							<img src="images/news-card-thumb.png" alt="">
+						</div>
+						<div class="content-wrap flex-column-start">
+							<span class="category">Category</span>
+							<h6 class="heading20">This title can hold up to two lines of text like you are seeing right now</h6>
+							<span class="date">September, 2024</span>
+							<p>Borem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vulputate libero et velit interdum, ac aliquet odio mattis. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Curabitur tempus urna at turpis condimentum lobortis.</p>
+							<a href="#"  class="more-link">View</a>
+						</div>
+					</div>
+					<!-- news card item -->
+					<div class="news-card-item swiper-slide flex-column">
+						<div class="image-wrap">
+							<img src="images/news-card-thumb.png" alt="">
+						</div>
+						<div class="content-wrap flex-column-start">
+							<span class="category">Category</span>
+							<h6 class="heading20">This title can hold up to two lines of text like you are seeing right now</h6>
+							<span class="date">September, 2024</span>
+							<p>Borem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vulputate libero et velit interdum, ac aliquet odio mattis. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Curabitur tempus urna at turpis condimentum lobortis.</p>
+							<a href="#"  class="more-link">View</a>
+						</div>
+					</div>
+					<!-- news card item -->
+				</div>
+				<div class="swiper-nav">
+				<div class="swiper-pagination"></div>
+					<div class="swiper-button-prev"></div>
+					<div class="swiper-button-next"></div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+
+	
+	
+	
+	
+		{# <section class="image-text-block">
+			<div class="container flex-center-end">
+				<div class="text-block-content flex-column-start">
+					<span class="pre-heading">Accessibility</span>
+					<h4 class="heading42">Donate to the ACO</h4>
+					<p>Dorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vulputate libero et velit interdum, ac aliquet odio mattis. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Curabitur tempus urna at turpis condimentum lobortis.</p>
+					<a href="#" class="btn btn-primary">view more</a>
+				</div>
+				<div class="image-wrap">
+					<img src="images/general-image0.png" alt="general image">
+				</div>
+			</div>
+		</section> #}
+
+{% if node.field_image_link_block is not empty %}
+    {% for section_item in node.field_image_link_block %}
+        {% set link_section_blocks = section_item.entity %}
+        
+        <section class="image-text-block {% if loop.index % 2 == 0 %}reverse{% endif %}">
+            <div class="container {% if loop.index % 2 == 0 %}flex-center-end{% else %}flex-center{% endif %}">
+                {% if loop.index == 2 %}
+                    {% if link_section_blocks.field_image.entity is not empty %}
+                        {% set image_entity = link_section_blocks.field_image.entity %}
+                        {% set media_entity = image_entity.field_media_image.entity %}
+                        
+                        {% if media_entity is not empty %}
+                            <div class="image-wrap">
+                                <img src="{{ file_url(media_entity.uri.value) }}" alt="general image" style="width: 150px; height: 150px;">
+                            </div>
+                        {% endif %}
+                    {% endif %}
+                {% endif %}
+
+                <div class="text-block-content flex-column-start">
+                    {% if link_section_blocks.field_title.value is not empty %}
+                        <h4 class="heading42">{{ link_section_blocks.field_title.value }}</h4>
+                    {% endif %}
+                    
+                    {% if link_section_blocks.field_description.value is not empty %}
+                        <p>{{ link_section_blocks.field_description.value | raw }}</p>
+                    {% endif %}
+                    
+                    {% if link_section_blocks.field_link.uri is not empty %}
+                        <a href="{{ link_section_blocks.field_link.uri }}" class="btn btn-primary">
+                            {{ link_section_blocks.field_link.title }}
+                        </a>
+                    {% endif %}
+                </div>
+
+                {% if loop.index == 1 %}
+                    {% if link_section_blocks.field_image.entity is not empty %}
+                        {% set image_entity = link_section_blocks.field_image.entity %}
+                        {% set media_entity = image_entity.field_media_image.entity %}
+                        
+                        {% if media_entity is not empty %}
+                            <div class="image-wrap">
+                                <img src="{{ file_url(media_entity.uri.value) }}" alt="general image" style="width: 150px; height: 150px;">
+                            </div>
+                        {% endif %}
+                    {% endif %}
+                {% endif %}
+            </div>
+        </section>
+    {% endfor %}
+{% endif %}
+
+
+
+	{# <section class="image-text-block reverse">
+			<div class="container flex-center">
+				<div class="image-wrap">
+					<img src="images/general-image1.png" alt="general image">
+				</div>
+				<div class="text-block-content flex-column-start">
+					<h4 class="heading42">Pricing</h4>
+					<p>Dorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vulputate libero et velit interdum, ac aliquet odio mattis. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Curabitur tempus urna at turpis condimentum lobortis.</p>
+					<a href="#" class="btn btn-primary">view more</a>
+				</div>
+			</div>
+		</section> #}
+
+{% if node.field_optional_card_section is not empty %}
+    {% set service_card_section = node.field_optional_card_section.entity %}
+    
+    <section class="two-cards-block large">
+        <div class="container flex-column text-center">
+            {% if service_card_section.field_title.value is not empty %}
+                <h3 class="heading32">{{ service_card_section.field_title.value }}</h3>
+            {% endif %}
+            
+            {% if service_card_section.field_description.value is not empty %}
+                <p>{{ service_card_section.field_description.value }}</p>
+            {% endif %}
+
+            <div class="two-cards-carousel swiper carousel nav-left nav-bottom">
+                <div class="swiper-wrapper">
+
+                    {% for card_items in service_card_section.field_card_items %}
+                        {% set card_item = card_items.entity %}
+                        
+                        {% if card_item is not empty %}
+                            <div class="two-card-item swiper-slide flex-column text-left">
+                                <div class="image-wrap">
+                                    {% if card_item.field_card_item_image.entity is not empty %}
+                                        {% set servicecard_image_entity = card_item.field_card_item_image.entity %}
+                                        {% set servicecard_media_entity = servicecard_image_entity.field_media_image.entity %}
+                                        
+                                        {% if servicecard_media_entity is not empty %}
+                                            <img src="{{ file_url(servicecard_media_entity.uri.value) }}" alt="">
+                                        {% endif %}
+                                    {% endif %}
+                                </div>
+                                <div class="content-wrap flex-column-start">
+                                    {% if card_item.field_card_item_title.value is not empty %}
+                                        <h6 class="heading20">{{ card_item.field_card_item_title.value }}</h6>
+                                    {% endif %}
+                                    {% if card_item.field_card_item_description.value is not empty %}
+                                        <p>{{ card_item.field_card_item_description.value | raw }}</p>
+                                    {% endif %}
+                                    {% if card_item.field_card_item_link.uri is not empty %}
+                                        <a href="{{ card_item.field_card_item_link.uri }}" class="btn btn-primary more-link">
+                                            {{ card_item.field_card_item_link.title }}
+                                        </a>
+                                    {% endif %}
+                                </div>
+                            </div>
+                        {% endif %}
+                    {% endfor %}
+
+                </div>
+                <div class="swiper-nav">
+                <div class="swiper-pagination"></div>
+                    <div class="swiper-button-prev"></div>
+                    <div class="swiper-button-next"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+{% endif %}
+
+
+{% if node.field_cta_blocks is not empty %}
+    {% for cta_items in node.field_cta_blocks %}
+        {% set cta_item = cta_items.entity %}
+        
+        <section class="cta-block bg-secondary">
+            {% if cta_item.field_cta_title.value is not empty %}
+                <div class="container flex-column-center text-center">
+                    <h3 class="heading32">{{ cta_item.field_cta_title.value }}</h3>
+                    
+                    {% if cta_item.field_cta_description.value is not empty %}
+                        <p>{{ cta_item.field_cta_description.value | raw }}</p>
+                    {% endif %}
+                    
+                    {% if cta_item.field_cta_link.uri is not empty %}
+                        <a href="{{ cta_item.field_cta_link.uri }}" class="btn btn-primary">
+                            {{ cta_item.field_cta_link.title }}
+                        </a>
+                    {% endif %}
+                </div>
+            {% endif %}
+        </section>
+    {% endfor %}
+{% endif %}
+
+
+
+
+
+{% if node.field_accordian_section is not empty %}
+    {% set accordian_entity = node.field_accordian_section %}
+    <section class="accordion-block accordion-module flex-column">
+        <div class="container flex-column">
+            {% set accordian = accordian_entity.entity %}
+            
+            {% if accordian.field_title.value is not empty %}
+                <h3>{{ accordian.field_title.value }}</h3>
+            {% endif %}
+            
+            {% if accordian.field_description.value is not empty %}
+                <p>{{ accordian.field_description.value | raw }}</p>
+            {% endif %}
+
+            <div class="accordions-wrap flex-column">
+
+                {% for accordian_items in accordian.field_accordian_content %}
+                    {% set accordian_item = accordian_items.entity %}
+                    
+                    {% if accordian_item.field_title.value is not empty %}
+                        <div class="accordion-item">
+                            <label class="acc-title">{{ accordian_item.field_title.value }}</label>
+                            
+                            {% if accordian_item.field_description.value is not empty %}
+                                <div class="acc-content">{{ accordian_item.field_description.value | raw }}</div>
+                            {% endif %}
+                        </div>
+                    {% endif %}
+                {% endfor %}
+
+            </div>
+            <!-- Accordion Wrap -->
+        </div>
+    </section>
+{% endif %}
+
+
+	{{ drupal_entity('webform', 'get_in_touch_clinical') }}
+
+
+</main>

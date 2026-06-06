@@ -1,0 +1,88 @@
+uuid: 997b819f-5e40-4ccb-9728-2076e5994f31
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_patient_testimonials
+    - node.type.tier_2
+    - paragraphs.paragraphs_type.clinical_testimonials
+  module:
+    - entity_reference_revisions
+id: node.tier_2.field_patient_testimonials
+field_name: field_patient_testimonials
+entity_type: node
+bundle: tier_2
+label: 'Patient Testimonials'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      clinical_testimonials: clinical_testimonials
+    negate: 0
+    target_bundles_drag_drop:
+      accordion_section:
+        weight: 21
+        enabled: false
+      aco_programs:
+        weight: 20
+        enabled: false
+      banner_paragraph_type:
+        weight: 21
+        enabled: false
+      card_items:
+        weight: 22
+        enabled: false
+      card_paragraph:
+        weight: 23
+        enabled: false
+      card_section:
+        weight: 24
+        enabled: false
+      clinical_testimonials:
+        weight: 25
+        enabled: true
+      contact_listing_card:
+        weight: 26
+        enabled: false
+      cta_section:
+        weight: 27
+        enabled: false
+      get_involved:
+        weight: 28
+        enabled: false
+      hear_from_optometrists:
+        weight: 29
+        enabled: false
+      image_block:
+        weight: 30
+        enabled: false
+      list_paragraph_type:
+        weight: 31
+        enabled: false
+      paragraph_section:
+        weight: 32
+        enabled: false
+      patient_stories:
+        weight: 33
+        enabled: false
+      reviews_slider:
+        weight: 34
+        enabled: false
+      sign_up_section:
+        weight: 35
+        enabled: false
+      title_description:
+        weight: 36
+        enabled: false
+      title_links_block_paragraph:
+        weight: 37
+        enabled: false
+      webform_section:
+        weight: 38
+        enabled: false
+field_type: entity_reference_revisions

@@ -1,0 +1,26 @@
+uuid: 3d4b4477-312e-497b-8774-241b2c13c20d
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_location_description
+    - filter.format.basic_html
+    - filter.format.full_html
+    - node.type.location
+  module:
+    - text
+id: node.location.field_location_description
+field_name: field_location_description
+entity_type: node
+bundle: location
+label: 'Location Description'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats:
+    - basic_html
+    - full_html
+field_type: text_long

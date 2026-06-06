@@ -1,0 +1,10 @@
+uuid: 2a0bc6c1-51a8-49d5-a7c2-af7861dc4c35
+langcode: en
+status: true
+dependencies: {  }
+id: accordion_reference
+label: 'Accordion Reference'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

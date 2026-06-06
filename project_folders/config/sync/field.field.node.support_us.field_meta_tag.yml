@@ -1,0 +1,21 @@
+uuid: 1b70ba7a-ec1b-45fe-bab5-51baf470d2b1
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_meta_tag
+    - node.type.support_us
+  module:
+    - metatag
+id: node.support_us.field_meta_tag
+field_name: field_meta_tag
+entity_type: node
+bundle: support_us
+label: 'Meta Tag'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: metatag

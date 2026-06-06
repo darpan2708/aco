@@ -1,0 +1,103 @@
+uuid: 326896b3-0dd3-443d-9191-17923bc4918c
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_paragraph_banner
+    - node.type.diversity_and_inclusion_content
+    - paragraphs.paragraphs_type.banner_paragraph_type
+  module:
+    - entity_reference_revisions
+id: node.diversity_and_inclusion_content.field_paragraph_banner
+field_name: field_paragraph_banner
+entity_type: node
+bundle: diversity_and_inclusion_content
+label: 'Paragraph Banner'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      banner_paragraph_type: banner_paragraph_type
+    negate: 0
+    target_bundles_drag_drop:
+      accordion:
+        weight: 26
+        enabled: false
+      accordion_section:
+        weight: 27
+        enabled: false
+      aco_fellows:
+        weight: 28
+        enabled: false
+      aco_programs:
+        weight: 17
+        enabled: false
+      award_recipients:
+        weight: 30
+        enabled: false
+      banner_paragraph_type:
+        weight: 18
+        enabled: true
+      card_items:
+        weight: 19
+        enabled: false
+      card_paragraph:
+        weight: 20
+        enabled: false
+      card_section:
+        weight: 21
+        enabled: false
+      contact_listing_card:
+        weight: 22
+        enabled: false
+      cta_section:
+        weight: 23
+        enabled: false
+      get_involved:
+        weight: 24
+        enabled: false
+      hear_from_optometrists:
+        weight: 25
+        enabled: false
+      image_block:
+        weight: 39
+        enabled: false
+      life_members:
+        weight: 40
+        enabled: false
+      list_paragraph_type:
+        weight: 26
+        enabled: false
+      members_name:
+        weight: 42
+        enabled: false
+      news_article_body:
+        weight: 43
+        enabled: false
+      paragraph_section:
+        weight: 27
+        enabled: false
+      patient_stories:
+        weight: 28
+        enabled: false
+      reviews_slider:
+        weight: 29
+        enabled: false
+      sign_up_section:
+        weight: 30
+        enabled: false
+      title_description:
+        weight: 31
+        enabled: false
+      title_links_block_paragraph:
+        weight: 32
+        enabled: false
+      webform_section:
+        weight: 50
+        enabled: false
+field_type: entity_reference_revisions

@@ -1,0 +1,7 @@
+uuid: 5940f5ab-37f1-4c00-92fa-433473108005
+langcode: en
+status: false
+dependencies: {  }
+formId: node_awards_form
+captchaType: default
+label: node_awards_form

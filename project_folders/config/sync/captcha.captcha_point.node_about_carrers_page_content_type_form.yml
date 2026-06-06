@@ -1,0 +1,7 @@
+uuid: dec19e5b-9ad8-4a7b-8776-e23c5794adbd
+langcode: en
+status: false
+dependencies: {  }
+formId: node_about_carrers_page_content_type_form
+captchaType: default
+label: node_about_carrers_page_content_type_form

@@ -1,0 +1,7 @@
+uuid: 48c221e7-b1a4-4bd9-8391-4ae3504b4762
+langcode: en
+status: false
+dependencies: {  }
+formId: node_membership_content_type_form
+captchaType: default
+label: node_membership_content_type_form

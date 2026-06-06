@@ -1,0 +1,8 @@
+uuid: 6c45ee71-7335-40aa-b30b-3ed0553c82b3
+langcode: en
+status: true
+dependencies: {  }
+id: research-block-menu
+label: 'Research Block Menu'
+description: ''
+locked: false

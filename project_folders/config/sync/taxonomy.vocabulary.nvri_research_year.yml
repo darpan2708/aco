@@ -1,0 +1,9 @@
+uuid: e68ec9ff-608d-4e97-aacd-36849a3b2916
+langcode: en
+status: true
+dependencies: {  }
+name: 'NVRI Research Year'
+vid: nvri_research_year
+description: null
+weight: 0
+new_revision: false

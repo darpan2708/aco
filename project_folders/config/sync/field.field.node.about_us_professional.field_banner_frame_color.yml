@@ -1,0 +1,23 @@
+uuid: 5001c326-1785-4da9-a03a-b2850a7593c0
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_banner_frame_color
+    - node.type.about_us_professional
+  module:
+    - options
+id: node.about_us_professional.field_banner_frame_color
+field_name: field_banner_frame_color
+entity_type: node
+bundle: about_us_professional
+label: 'Banner Frame Color'
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: frame-green
+default_value_callback: ''
+settings: {  }
+field_type: list_string

@@ -1,0 +1,24 @@
+uuid: cf08cf7a-736c-4fa6-ba2e-455c6e643980
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.about_governance_page_people_pag.field_paragraph_banner
+    - field.field.node.about_governance_page_people_pag.field_quick_links
+    - node.type.about_governance_page_people_pag
+  module:
+    - user
+id: node.about_governance_page_people_pag.teaser
+targetEntityType: node
+bundle: about_governance_page_people_pag
+mode: teaser
+content:
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  field_paragraph_banner: true
+  field_quick_links: true

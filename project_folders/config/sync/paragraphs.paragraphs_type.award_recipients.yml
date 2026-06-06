@@ -1,0 +1,10 @@
+uuid: 6d8b20aa-72ad-4096-b3b8-a6b55f31a719
+langcode: en
+status: true
+dependencies: {  }
+id: award_recipients
+label: 'Award Recipients'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

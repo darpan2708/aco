@@ -1,0 +1,29 @@
+uuid: 18e53717-eb15-4169-83c5-368533c70f88
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_research
+    - node.type.research_article
+    - taxonomy.vocabulary.research
+id: node.research_article.field_research
+field_name: field_research
+entity_type: node
+bundle: research_article
+label: 'Research Topic'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      research: research
+    sort:
+      field: name
+      direction: asc
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

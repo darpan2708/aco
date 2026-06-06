@@ -1,0 +1,19 @@
+uuid: 94e7ca18-8119-4a9d-9700-56af57888745
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_main_tag_class
+    - node.type.generic_structure
+id: node.generic_structure.field_main_tag_class
+field_name: field_main_tag_class
+entity_type: node
+bundle: generic_structure
+label: 'Main Tag Class'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

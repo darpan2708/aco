@@ -1,0 +1,9 @@
+uuid: 5629fee9-4ab3-4289-9b30-9fc0e01fac0f
+langcode: en
+status: false
+dependencies: {  }
+_core:
+  default_config_hash: 2iz3cMg7T1eSKXtNIB9WyaRptfg7wosDDPBSBhXFXl0
+formId: user_register_form
+captchaType: default
+label: user_register_form

@@ -1,0 +1,31 @@
+uuid: d24220e4-84ac-41d8-9d9b-7844104157f8
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_related_courses
+    - node.type.courses_and_events
+    - node.type.homepage_content_type
+  module:
+    - entity_reference_revisions
+id: node.homepage_content_type.field_related_courses
+field_name: field_related_courses
+entity_type: node
+bundle: homepage_content_type
+label: 'Related Courses'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      courses_and_events: courses_and_events
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference_revisions

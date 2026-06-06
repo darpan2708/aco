@@ -1,0 +1,56 @@
+uuid: 3534f99f-b4ec-4397-b95e-663dc7150e05
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.menu_link_content.sign-up.field_embedded_form_reference
+    - field.field.menu_link_content.sign-up.field_icon
+    - field.field.menu_link_content.sign-up.field_menu_description
+    - field.field.menu_link_content.sign-up.field_menu_name
+    - system.menu.sign-up
+  module:
+    - entity_reference_revisions
+id: menu_link_content.sign-up.default
+targetEntityType: menu_link_content
+bundle: sign-up
+mode: default
+content:
+  children:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_embedded_form_reference:
+    type: entity_reference_revisions_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 4
+    region: content
+  field_icon:
+    type: entity_reference_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: false
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_menu_description:
+    type: basic_string
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  field_menu_name:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 2
+    region: content
+hidden: {  }

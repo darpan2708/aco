@@ -1,0 +1,33 @@
+uuid: f8bc79e1-94d3-45c3-b19a-52a152b42413
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_related_research
+    - node.type.news_content
+    - node.type.research_article
+    - node.type.research_landing
+  module:
+    - entity_reference_revisions
+id: node.research_landing.field_related_research
+field_name: field_related_research
+entity_type: node
+bundle: research_landing
+label: 'Related Research'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      news_content: news_content
+      research_article: research_article
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: news_content
+field_type: entity_reference_revisions

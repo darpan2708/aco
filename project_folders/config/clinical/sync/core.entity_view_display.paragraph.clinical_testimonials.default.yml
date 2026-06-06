@@ -1,0 +1,59 @@
+uuid: 89e26e62-d898-4e74-89ec-4527023e3880
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.clinical_testimonials.field_card_title
+    - field.field.paragraph.clinical_testimonials.field_cta_title
+    - field.field.paragraph.clinical_testimonials.field_description
+    - field.field.paragraph.clinical_testimonials.field_image
+    - field.field.paragraph.clinical_testimonials.field_title
+    - paragraphs.paragraphs_type.clinical_testimonials
+  module:
+    - text
+id: paragraph.clinical_testimonials.default
+targetEntityType: paragraph
+bundle: clinical_testimonials
+mode: default
+content:
+  field_card_title:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_cta_title:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_description:
+    type: text_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_image:
+    type: entity_reference_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: false
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_title:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden: {  }

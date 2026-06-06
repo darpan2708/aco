@@ -1,0 +1,19 @@
+uuid: 6fd623f3-a33b-463c-affd-cd6dba9ac02b
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_webform_title
+    - paragraphs.paragraphs_type.webform_paragraph
+id: paragraph.webform_paragraph.field_webform_title
+field_name: field_webform_title
+entity_type: paragraph
+bundle: webform_paragraph
+label: 'Webform Title'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

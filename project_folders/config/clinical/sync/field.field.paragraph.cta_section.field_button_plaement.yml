@@ -1,0 +1,21 @@
+uuid: 37ffc3d8-651a-44d1-b005-200f786df425
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_button_plaement
+    - paragraphs.paragraphs_type.cta_section
+  module:
+    - options
+id: paragraph.cta_section.field_button_plaement
+field_name: field_button_plaement
+entity_type: paragraph
+bundle: cta_section
+label: 'Button Plaement'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

@@ -1,0 +1,62 @@
+uuid: 32367d7b-2d33-4081-8dab-c2ae42e4ee74
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.courses_and_events.field_author_name
+    - field.field.node.courses_and_events.field_banner_img
+    - field.field.node.courses_and_events.field_body_reference
+    - field.field.node.courses_and_events.field_course_type
+    - field.field.node.courses_and_events.field_cpd
+    - field.field.node.courses_and_events.field_cpd_type
+    - field.field.node.courses_and_events.field_cta_section
+    - field.field.node.courses_and_events.field_delivery_method
+    - field.field.node.courses_and_events.field_description
+    - field.field.node.courses_and_events.field_duration
+    - field.field.node.courses_and_events.field_embedded_form_reference
+    - field.field.node.courses_and_events.field_features_description
+    - field.field.node.courses_and_events.field_hear_from_optometrists
+    - field.field.node.courses_and_events.field_location
+    - field.field.node.courses_and_events.field_member_exclusive
+    - field.field.node.courses_and_events.field_meta_tag
+    - field.field.node.courses_and_events.field_published_date
+    - field.field.node.courses_and_events.field_related_courses
+    - field.field.node.courses_and_events.field_sub_title
+    - field.field.node.courses_and_events.field_testimonial_title
+    - field.field.node.courses_and_events.field_webform_reference
+    - node.type.courses_and_events
+  module:
+    - user
+id: node.courses_and_events.teaser
+targetEntityType: node
+bundle: courses_and_events
+mode: teaser
+content:
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  field_author_name: true
+  field_banner_img: true
+  field_body_reference: true
+  field_course_type: true
+  field_cpd: true
+  field_cpd_type: true
+  field_cta_section: true
+  field_delivery_method: true
+  field_description: true
+  field_duration: true
+  field_embedded_form_reference: true
+  field_features_description: true
+  field_hear_from_optometrists: true
+  field_location: true
+  field_member_exclusive: true
+  field_meta_tag: true
+  field_published_date: true
+  field_related_courses: true
+  field_sub_title: true
+  field_testimonial_title: true
+  field_webform_reference: true

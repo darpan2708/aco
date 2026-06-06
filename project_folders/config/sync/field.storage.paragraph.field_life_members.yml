@@ -1,0 +1,19 @@
+uuid: 1306f2b9-7581-4a10-8e09-66b432fdeff0
+langcode: en
+status: true
+dependencies:
+  module:
+    - paragraphs
+    - text
+id: paragraph.field_life_members
+field_name: field_life_members
+entity_type: paragraph
+type: text_long
+settings: {  }
+module: text
+locked: false
+cardinality: -1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

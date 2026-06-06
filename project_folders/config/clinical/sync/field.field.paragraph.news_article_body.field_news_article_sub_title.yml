@@ -1,0 +1,19 @@
+uuid: 04ce7760-5612-4b75-82b2-f210eb9aab0e
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_news_article_sub_title
+    - paragraphs.paragraphs_type.news_article_body
+id: paragraph.news_article_body.field_news_article_sub_title
+field_name: field_news_article_sub_title
+entity_type: paragraph
+bundle: news_article_body
+label: 'News Article Sub Title'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

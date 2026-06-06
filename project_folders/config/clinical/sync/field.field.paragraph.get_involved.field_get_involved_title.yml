@@ -1,0 +1,19 @@
+uuid: 2cd8b144-7679-4e42-b939-de05b5b03a9b
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_get_involved_title
+    - paragraphs.paragraphs_type.get_involved
+id: paragraph.get_involved.field_get_involved_title
+field_name: field_get_involved_title
+entity_type: paragraph
+bundle: get_involved
+label: 'Get Involved Title'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

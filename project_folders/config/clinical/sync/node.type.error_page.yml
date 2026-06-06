@@ -1,0 +1,18 @@
+uuid: 72b88b36-597b-45b8-bef6-d803d7425eef
+langcode: en
+status: true
+dependencies:
+  module:
+    - menu_ui
+third_party_settings:
+  menu_ui:
+    available_menus:
+      - main
+    parent: 'main:'
+name: 'Error Page'
+type: error_page
+description: null
+help: null
+new_revision: true
+preview_mode: 1
+display_submitted: true

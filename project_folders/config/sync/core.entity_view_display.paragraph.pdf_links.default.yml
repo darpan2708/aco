@@ -1,0 +1,31 @@
+uuid: be34cb5f-8b0f-4e23-a309-11d40c0f8aa2
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.pdf_links.field_pdf
+    - field.field.paragraph.pdf_links.field_title
+    - paragraphs.paragraphs_type.pdf_links
+id: paragraph.pdf_links.default
+targetEntityType: paragraph
+bundle: pdf_links
+mode: default
+content:
+  field_pdf:
+    type: entity_reference_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: false
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_title:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden: {  }

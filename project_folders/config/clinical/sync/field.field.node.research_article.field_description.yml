@@ -1,0 +1,26 @@
+uuid: 92d67d72-2104-4dbd-8bbe-0f911d229bd6
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_description
+    - filter.format.basic_html
+    - filter.format.full_html
+    - node.type.research_article
+  module:
+    - text
+id: node.research_article.field_description
+field_name: field_description
+entity_type: node
+bundle: research_article
+label: Description
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats:
+    - basic_html
+    - full_html
+field_type: text_long

@@ -1,0 +1,24 @@
+uuid: ae13fdeb-e52d-455b-9333-0e2370893771
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.outreach_page.field_image_blocks
+    - field.field.node.outreach_page.field_paragraph_banner
+    - node.type.outreach_page
+  module:
+    - user
+id: node.outreach_page.teaser
+targetEntityType: node
+bundle: outreach_page
+mode: teaser
+content:
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  field_image_blocks: true
+  field_paragraph_banner: true

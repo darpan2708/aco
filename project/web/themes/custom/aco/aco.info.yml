@@ -1,0 +1,17 @@
+name: 'ACO Custom Theme'
+type: theme
+description: 'A Custom theme'
+package: Other
+core_version_requirement: ^9 || ^10
+base theme: false
+libraries: 
+  - aco/global-styling
+regions:
+  topheader: 'Top Header'
+  header: 'Header'
+  banner: 'Main Banner'
+  featured: 'Featured Section'
+  content: 'Content'
+  footer1: 'Footer 1'
+  footer2: 'Footer 2'
+  footer3: 'Footer 3'

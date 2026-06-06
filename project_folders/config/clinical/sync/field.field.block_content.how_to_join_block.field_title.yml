@@ -1,0 +1,19 @@
+uuid: 8e8e0346-4ae3-4539-9f25-79cf26e9108a
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.how_to_join_block
+    - field.storage.block_content.field_title
+id: block_content.how_to_join_block.field_title
+field_name: field_title
+entity_type: block_content
+bundle: how_to_join_block
+label: Title
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

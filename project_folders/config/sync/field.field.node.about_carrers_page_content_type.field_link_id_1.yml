@@ -1,0 +1,19 @@
+uuid: b6ce4fe9-1e5c-4396-a9bc-e70a6f96e3bb
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_link_id_1
+    - node.type.about_carrers_page_content_type
+id: node.about_carrers_page_content_type.field_link_id_1
+field_name: field_link_id_1
+entity_type: node
+bundle: about_carrers_page_content_type
+label: 'Link ID 1'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

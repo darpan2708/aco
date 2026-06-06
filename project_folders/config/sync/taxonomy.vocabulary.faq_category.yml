@@ -1,0 +1,9 @@
+uuid: 58257467-5bf3-41ad-b07e-b85bc2b6ae2b
+langcode: en
+status: true
+dependencies: {  }
+name: 'Faq Category'
+vid: faq_category
+description: null
+weight: 0
+new_revision: false

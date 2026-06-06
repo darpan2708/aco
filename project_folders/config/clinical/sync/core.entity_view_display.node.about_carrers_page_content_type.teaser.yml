@@ -1,0 +1,46 @@
+uuid: 67c1e9b1-522e-42cb-b68f-85b655484bba
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.about_carrers_page_content_type.field_benefits_list
+    - field.field.node.about_carrers_page_content_type.field_benefits_title_description
+    - field.field.node.about_carrers_page_content_type.field_contact_banner
+    - field.field.node.about_carrers_page_content_type.field_contact_page_reviews
+    - field.field.node.about_carrers_page_content_type.field_current_opportunities
+    - field.field.node.about_carrers_page_content_type.field_how_to_apply_accordian
+    - field.field.node.about_carrers_page_content_type.field_how_to_apply_title_descrip
+    - field.field.node.about_carrers_page_content_type.field_link_1
+    - field.field.node.about_carrers_page_content_type.field_link_2
+    - field.field.node.about_carrers_page_content_type.field_link_id_1
+    - field.field.node.about_carrers_page_content_type.field_link_id_2
+    - field.field.node.about_carrers_page_content_type.field_paragraph_banner
+    - field.field.node.about_carrers_page_content_type.field_quick_links
+    - node.type.about_carrers_page_content_type
+  module:
+    - user
+id: node.about_carrers_page_content_type.teaser
+targetEntityType: node
+bundle: about_carrers_page_content_type
+mode: teaser
+content:
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  field_benefits_list: true
+  field_benefits_title_description: true
+  field_contact_banner: true
+  field_contact_page_reviews: true
+  field_current_opportunities: true
+  field_how_to_apply_accordian: true
+  field_how_to_apply_title_descrip: true
+  field_link_1: true
+  field_link_2: true
+  field_link_id_1: true
+  field_link_id_2: true
+  field_paragraph_banner: true
+  field_quick_links: true

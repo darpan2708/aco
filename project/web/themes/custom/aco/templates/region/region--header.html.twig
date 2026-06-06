@@ -1,0 +1,64 @@
+<div class="logo ">
+	<div class="logo-wrapper flex-center">
+		<a href="/">
+			<img src="{{file_url(selection_data.logo_2)}}" alt="ACO Logo">
+		</a>
+		<a href="#" class="site-toggle">DD</a>
+	</div>
+	<div class="site-list help-block text-center">
+		<h4 class="heading25">{{selection_data.help_text}}</h4>
+		<div class="help-card help-card-left flex-center">
+			<img src="{{file_url(selection_data.logo_1)}}" alt="ACO EYE">
+			<div class="flex-column-center">
+				<p>{{selection_data.section1_text|raw}}</p>
+				<a href="{{ selection_data.section1_uri | replace({'internal:': '', 'entity:': ''}) }}" class="btn btn-primary">{{selection_data.section1_title}}</a>
+			</div>
+		</div>
+		<div class="help-card help-card-right flex-center">
+			<img src="{{file_url(selection_data.logo_2)}}" alt="ACO Logo">
+			<div class="flex-column-center">
+				<p>{{selection_data.section2_text|raw}}</p>
+				<span>You are here!</span>
+			</div>
+		</div>
+	</div>
+</div>
+
+<div class="nav-container">
+	<div class="header-top flex-center-end">
+		<div class="top-nav flex-center-space-between">
+			{% for item in topheader_menu %}
+				<a href="{{item.url}}">{{item.title}}</a>
+
+			{% endfor %}
+		</div>
+	</div>
+
+	<div class="header-bottom flex-center-space-between">
+		<nav class="">
+			<ul class="flex">
+				{% for item in main_menu %}
+					<li>
+						<a href="{{item.url}}">{{item.title}}</a>
+						{% if item[ "submenu" ] %}
+							<div class="sub-menu">
+								<ul class="links-wrap">
+									{% for submenu in item[ "submenu" ] %}
+										<li>
+											<a href="{{submenu.url}}">{{submenu.title}}</a>
+										</li>
+									{% endfor %}
+								</ul>
+							</div>
+						{% endif %}
+					</li>
+				{% endfor %}
+			</ul>
+		</nav>
+		
+
+
+		{{ drupal_menu('login') }}
+
+	</div>
+</div>

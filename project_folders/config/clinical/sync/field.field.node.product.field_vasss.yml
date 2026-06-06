@@ -1,0 +1,21 @@
+uuid: 1a64a1b6-598b-4f55-a4f6-60e9f2659b88
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_vasss
+    - node.type.product
+  module:
+    - options
+id: node.product.field_vasss
+field_name: field_vasss
+entity_type: node
+bundle: product
+label: VASSS
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

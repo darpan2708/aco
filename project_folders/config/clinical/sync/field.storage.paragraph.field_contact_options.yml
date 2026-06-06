@@ -1,0 +1,30 @@
+uuid: f85ccd52-2252-4e35-8fcd-d129c9101ad9
+langcode: en
+status: true
+dependencies:
+  module:
+    - options
+    - paragraphs
+id: paragraph.field_contact_options
+field_name: field_contact_options
+entity_type: paragraph
+type: list_string
+settings:
+  allowed_values:
+    -
+      value: phone
+      label: Phone
+    -
+      value: mail
+      label: Mail
+    -
+      value: fa
+      label: Fax
+  allowed_values_function: ''
+module: options
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

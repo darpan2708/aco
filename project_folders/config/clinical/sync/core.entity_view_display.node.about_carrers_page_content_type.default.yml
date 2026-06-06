@@ -1,0 +1,154 @@
+uuid: 4e4307f8-1ae4-4b8a-ac28-ad0d3fcec504
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.about_carrers_page_content_type.field_benefits_list
+    - field.field.node.about_carrers_page_content_type.field_benefits_title_description
+    - field.field.node.about_carrers_page_content_type.field_contact_banner
+    - field.field.node.about_carrers_page_content_type.field_contact_page_reviews
+    - field.field.node.about_carrers_page_content_type.field_current_opportunities
+    - field.field.node.about_carrers_page_content_type.field_how_to_apply_accordian
+    - field.field.node.about_carrers_page_content_type.field_how_to_apply_title_descrip
+    - field.field.node.about_carrers_page_content_type.field_link_1
+    - field.field.node.about_carrers_page_content_type.field_link_2
+    - field.field.node.about_carrers_page_content_type.field_link_id_1
+    - field.field.node.about_carrers_page_content_type.field_link_id_2
+    - field.field.node.about_carrers_page_content_type.field_paragraph_banner
+    - field.field.node.about_carrers_page_content_type.field_quick_links
+    - node.type.about_carrers_page_content_type
+  module:
+    - entity_reference_revisions
+    - link
+    - text
+    - user
+id: node.about_carrers_page_content_type.default
+targetEntityType: node
+bundle: about_carrers_page_content_type
+mode: default
+content:
+  field_benefits_list:
+    type: entity_reference_revisions_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 104
+    region: content
+  field_benefits_title_description:
+    type: entity_reference_revisions_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 103
+    region: content
+  field_contact_banner:
+    type: entity_reference_revisions_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 101
+    region: content
+  field_contact_page_reviews:
+    type: entity_reference_revisions_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 104
+    region: content
+  field_current_opportunities:
+    type: text_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 112
+    region: content
+  field_how_to_apply_accordian:
+    type: entity_reference_revisions_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 106
+    region: content
+  field_how_to_apply_title_descrip:
+    type: entity_reference_revisions_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 105
+    region: content
+  field_link_1:
+    type: link
+    label: above
+    settings:
+      trim_length: 80
+      url_only: false
+      url_plain: false
+      rel: ''
+      target: ''
+    third_party_settings: {  }
+    weight: 108
+    region: content
+  field_link_2:
+    type: link
+    label: above
+    settings:
+      trim_length: 80
+      url_only: false
+      url_plain: false
+      rel: ''
+      target: ''
+    third_party_settings: {  }
+    weight: 109
+    region: content
+  field_link_id_1:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 110
+    region: content
+  field_link_id_2:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 111
+    region: content
+  field_paragraph_banner:
+    type: entity_reference_revisions_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 107
+    region: content
+  field_quick_links:
+    type: entity_reference_revisions_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 102
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden: {  }

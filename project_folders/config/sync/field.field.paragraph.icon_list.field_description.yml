@@ -1,0 +1,26 @@
+uuid: e6cf5c19-d592-4011-8369-f5a6490dc9bf
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_description
+    - filter.format.basic_html
+    - filter.format.full_html
+    - paragraphs.paragraphs_type.icon_list
+  module:
+    - text
+id: paragraph.icon_list.field_description
+field_name: field_description
+entity_type: paragraph
+bundle: icon_list
+label: 'Icon List Description'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats:
+    - basic_html
+    - full_html
+field_type: text_long

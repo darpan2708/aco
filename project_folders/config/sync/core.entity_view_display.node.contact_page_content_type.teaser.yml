@@ -1,0 +1,34 @@
+uuid: 3091f406-cff0-4107-a1c7-3a7d56b5cbce
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.contact_page_content_type.field_banner_frame_color
+    - field.field.node.contact_page_content_type.field_contact_banner
+    - field.field.node.contact_page_content_type.field_contact_details
+    - field.field.node.contact_page_content_type.field_contact_page_reviews
+    - field.field.node.contact_page_content_type.field_description
+    - field.field.node.contact_page_content_type.field_meta_tag
+    - field.field.node.contact_page_content_type.field_title
+    - node.type.contact_page_content_type
+  module:
+    - user
+id: node.contact_page_content_type.teaser
+targetEntityType: node
+bundle: contact_page_content_type
+mode: teaser
+content:
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  field_banner_frame_color: true
+  field_contact_banner: true
+  field_contact_details: true
+  field_contact_page_reviews: true
+  field_description: true
+  field_meta_tag: true
+  field_title: true

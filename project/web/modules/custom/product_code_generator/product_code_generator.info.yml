@@ -1,0 +1,7 @@
+name: 'Product Code Generator'
+type: module
+description: 'Generates a unique product code for each product node.'
+core_version_requirement: ^9 || ^10
+package: Custom
+dependencies:
+  - drupal:node

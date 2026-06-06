@@ -1,0 +1,30 @@
+uuid: e6729a24-6a94-4ade-ac5b-3bf52caabec9
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.testimonials.field_banner_img
+    - field.field.node.testimonials.field_description
+    - field.field.node.testimonials.field_meta_tag
+    - field.field.node.testimonials.field_sub_title
+    - field.field.node.testimonials.field_testimonials_order
+    - node.type.testimonials
+  module:
+    - user
+id: node.testimonials.teaser
+targetEntityType: node
+bundle: testimonials
+mode: teaser
+content:
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  field_banner_img: true
+  field_description: true
+  field_meta_tag: true
+  field_sub_title: true
+  field_testimonials_order: true

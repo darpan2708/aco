@@ -1,0 +1,49 @@
+uuid: 01821857-f49e-4f96-b056-d174ce9e61eb
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_video_section
+    - node.type.homepage_content_type
+    - paragraphs.paragraphs_type.card_paragraph
+  module:
+    - entity_reference_revisions
+id: node.homepage_content_type.field_video_section
+field_name: field_video_section
+entity_type: node
+bundle: homepage_content_type
+label: 'Video Section'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      card_paragraph: card_paragraph
+    negate: 0
+    target_bundles_drag_drop:
+      banner_paragraph_type:
+        weight: 8
+        enabled: false
+      card_paragraph:
+        weight: 9
+        enabled: true
+      contact_listing_card:
+        weight: 10
+        enabled: false
+      list_paragraph_type:
+        weight: 11
+        enabled: false
+      reviews_slider:
+        weight: 12
+        enabled: false
+      title_description:
+        weight: 13
+        enabled: false
+      title_links_block_paragraph:
+        weight: 14
+        enabled: false
+field_type: entity_reference_revisions

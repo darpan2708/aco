@@ -1,0 +1,32 @@
+uuid: 4670e2b3-5e85-4b38-9b04-0ffde4515d12
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.awards.field_aco_fellows_reference
+    - field.field.node.awards.field_award_recipients
+    - field.field.node.awards.field_fellows_title
+    - field.field.node.awards.field_life_member_title
+    - field.field.node.awards.field_life_members_reference
+    - field.field.node.awards.field_meta_tag
+    - node.type.awards
+  module:
+    - user
+id: node.awards.teaser
+targetEntityType: node
+bundle: awards
+mode: teaser
+content:
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  field_aco_fellows_reference: true
+  field_award_recipients: true
+  field_fellows_title: true
+  field_life_member_title: true
+  field_life_members_reference: true
+  field_meta_tag: true

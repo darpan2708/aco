@@ -1,0 +1,10 @@
+uuid: 00d8840d-b0cc-4090-9e51-d94e885383c4
+langcode: en
+status: true
+dependencies: {  }
+id: image_block
+label: 'Image Block'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

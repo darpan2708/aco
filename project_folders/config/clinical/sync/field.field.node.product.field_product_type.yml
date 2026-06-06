@@ -1,0 +1,23 @@
+uuid: dac198f9-e97f-41ef-b2d9-c82a05929c87
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_product_type
+    - node.type.product
+  module:
+    - options
+id: node.product.field_product_type
+field_name: field_product_type
+entity_type: node
+bundle: product
+label: 'Product Type'
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: adults_s
+default_value_callback: ''
+settings: {  }
+field_type: list_string

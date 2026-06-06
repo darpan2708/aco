@@ -1,0 +1,29 @@
+uuid: 8f53b1e4-be3d-49c2-8789-cf8e5c1c70a8
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_sign_up_section_image
+    - media.type.image
+    - paragraphs.paragraphs_type.sign_up_section
+id: paragraph.sign_up_section.field_sign_up_section_image
+field_name: field_sign_up_section_image
+entity_type: paragraph
+bundle: sign_up_section
+label: 'Sign up Section Image'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:media'
+  handler_settings:
+    target_bundles:
+      image: image
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

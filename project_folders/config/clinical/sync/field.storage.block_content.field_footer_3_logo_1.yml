@@ -1,0 +1,20 @@
+uuid: c93d0fe0-6f51-46ed-82cf-098486e1f138
+langcode: en
+status: true
+dependencies:
+  module:
+    - block_content
+    - media
+id: block_content.field_footer_3_logo_1
+field_name: field_footer_3_logo_1
+entity_type: block_content
+type: entity_reference
+settings:
+  target_type: media
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

@@ -1,0 +1,19 @@
+uuid: a1b62fdd-9a90-4862-95a6-316d6d9d829a
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_feature_card_item_title
+    - paragraphs.paragraphs_type.our_people_section_items
+id: paragraph.our_people_section_items.field_feature_card_item_title
+field_name: field_feature_card_item_title
+entity_type: paragraph
+bundle: our_people_section_items
+label: 'Feature card item title'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

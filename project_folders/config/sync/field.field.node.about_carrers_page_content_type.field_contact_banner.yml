@@ -1,0 +1,49 @@
+uuid: 28762684-262b-4a37-a780-1a75c22d3be9
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_contact_banner
+    - node.type.about_carrers_page_content_type
+    - paragraphs.paragraphs_type.banner_paragraph_type
+  module:
+    - entity_reference_revisions
+id: node.about_carrers_page_content_type.field_contact_banner
+field_name: field_contact_banner
+entity_type: node
+bundle: about_carrers_page_content_type
+label: 'Bottom Blocks'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      banner_paragraph_type: banner_paragraph_type
+    negate: 0
+    target_bundles_drag_drop:
+      banner_paragraph_type:
+        weight: 4
+        enabled: true
+      card_paragraph:
+        weight: 5
+        enabled: false
+      contact_listing_card:
+        weight: 6
+        enabled: false
+      list_paragraph_type:
+        weight: 11
+        enabled: false
+      reviews_slider:
+        weight: 12
+        enabled: false
+      title_description:
+        weight: 13
+        enabled: false
+      title_links_block_paragraph:
+        weight: 14
+        enabled: false
+field_type: entity_reference_revisions

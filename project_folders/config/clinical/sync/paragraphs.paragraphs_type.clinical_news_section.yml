@@ -1,0 +1,10 @@
+uuid: abe40a02-efc6-4d3a-be86-752334cbb048
+langcode: en
+status: true
+dependencies: {  }
+id: clinical_news_section
+label: 'Clinical News Section'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

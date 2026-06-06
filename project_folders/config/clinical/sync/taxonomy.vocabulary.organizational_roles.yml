@@ -1,0 +1,9 @@
+uuid: c54845e2-2f37-4e6c-9401-ff70df2cafb8
+langcode: en
+status: true
+dependencies: {  }
+name: 'Organizational Roles'
+vid: organizational_roles
+description: null
+weight: 0
+new_revision: false

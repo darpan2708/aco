@@ -1,0 +1,23 @@
+uuid: 16bd5cf7-0189-460f-bb0c-34f23d25b09a
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.contact_opening_hours.field_days_and_timing
+    - paragraphs.paragraphs_type.contact_opening_hours
+id: paragraph.contact_opening_hours.default
+targetEntityType: paragraph
+bundle: contact_opening_hours
+mode: default
+content:
+  field_days_and_timing:
+    type: string_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+hidden:
+  created: true
+  status: true

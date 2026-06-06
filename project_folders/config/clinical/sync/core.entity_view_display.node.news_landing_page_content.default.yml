@@ -1,0 +1,30 @@
+uuid: 6a2c76ff-ca8a-4c65-8c26-0b3675e71128
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.news_landing_page_content.field_benefits_blocks
+    - node.type.news_landing_page_content
+  module:
+    - entity_reference_revisions
+    - user
+id: node.news_landing_page_content.default
+targetEntityType: node
+bundle: news_landing_page_content
+mode: default
+content:
+  field_benefits_blocks:
+    type: entity_reference_revisions_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden: {  }

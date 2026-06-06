@@ -1,0 +1,22 @@
+uuid: 25a2844a-8863-4b4d-be7e-c56fc914fd58
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.location_new.field_location_
+    - node.type.location_new
+  module:
+    - user
+id: node.location_new.teaser
+targetEntityType: node
+bundle: location_new
+mode: teaser
+content:
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  field_location_: true

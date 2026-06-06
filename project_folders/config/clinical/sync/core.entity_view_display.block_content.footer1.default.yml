@@ -1,0 +1,50 @@
+uuid: 1fe679da-a3d4-4fa9-aae0-27ba5cbaf6b2
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.footer1
+    - field.field.block_content.footer1.field_aco_eye_health_menu
+    - field.field.block_content.footer1.field_australian_college_of_opto
+    - field.field.block_content.footer1.field_footer_logo_1
+    - field.field.block_content.footer1.field_footer_logo_2
+id: block_content.footer1.default
+targetEntityType: block_content
+bundle: footer1
+mode: default
+content:
+  field_aco_eye_health_menu:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_australian_college_of_opto:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_footer_logo_1:
+    type: entity_reference_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: false
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_footer_logo_2:
+    type: entity_reference_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: false
+    third_party_settings: {  }
+    weight: 3
+    region: content
+hidden: {  }

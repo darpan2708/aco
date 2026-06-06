@@ -1,0 +1,19 @@
+uuid: c9cd57b2-28cf-4f94-bde2-f2c7374d1f46
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_designation
+    - node.type.people
+id: node.people.field_designation
+field_name: field_designation
+entity_type: node
+bundle: people
+label: Designation
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

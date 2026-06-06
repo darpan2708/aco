@@ -1,0 +1,18 @@
+google_maps:
+  version: 1.1.5
+  js:
+    https://maps.googleapis.com/maps/api/js?key=MAPS_KEY&libraries=places,geometry,marker&callback=Drupal.behaviors.customMap.attach:
+      type: external
+      attributes:
+        async: true
+        defer: true
+    js/custom_map.js:
+      type: file
+      scope: footer
+  css:
+    theme:
+      css/custom_map.css: {} 
+  dependencies:
+    - core/jquery
+    - core/drupal
+    - core/drupalSettings

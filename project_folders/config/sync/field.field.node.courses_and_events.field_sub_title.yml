@@ -1,0 +1,19 @@
+uuid: f4175630-a005-4cf3-b468-03068b68b634
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_sub_title
+    - node.type.courses_and_events
+id: node.courses_and_events.field_sub_title
+field_name: field_sub_title
+entity_type: node
+bundle: courses_and_events
+label: 'Sub Title'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

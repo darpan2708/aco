@@ -1,0 +1,19 @@
+uuid: d13a0326-1ddb-455b-86cc-bd319583aca0
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_form_link_text
+    - paragraphs.paragraphs_type.embedded_form
+id: paragraph.embedded_form.field_form_link_text
+field_name: field_form_link_text
+entity_type: paragraph
+bundle: embedded_form
+label: 'Form Link Text'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

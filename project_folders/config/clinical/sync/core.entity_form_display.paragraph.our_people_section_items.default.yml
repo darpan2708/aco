@@ -1,0 +1,71 @@
+uuid: dab39ad5-039e-4880-99c0-6e0a067b5134
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.our_people_section_items.field_feature_card_item_descript
+    - field.field.paragraph.our_people_section_items.field_feature_card_item_designat
+    - field.field.paragraph.our_people_section_items.field_feature_card_item_image
+    - field.field.paragraph.our_people_section_items.field_feature_card_item_link
+    - field.field.paragraph.our_people_section_items.field_feature_card_item_pronouns
+    - field.field.paragraph.our_people_section_items.field_feature_card_item_title
+    - paragraphs.paragraphs_type.our_people_section_items
+  module:
+    - link
+    - media_library
+    - text
+id: paragraph.our_people_section_items.default
+targetEntityType: paragraph
+bundle: our_people_section_items
+mode: default
+content:
+  field_feature_card_item_descript:
+    type: text_textarea
+    weight: 1
+    region: content
+    settings:
+      rows: 5
+      placeholder: ''
+    third_party_settings: {  }
+  field_feature_card_item_designat:
+    type: string_textfield
+    weight: 5
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_feature_card_item_image:
+    type: media_library_widget
+    weight: 3
+    region: content
+    settings:
+      media_types: {  }
+    third_party_settings: {  }
+  field_feature_card_item_link:
+    type: link_default
+    weight: 2
+    region: content
+    settings:
+      placeholder_url: ''
+      placeholder_title: ''
+    third_party_settings: {  }
+  field_feature_card_item_pronouns:
+    type: string_textfield
+    weight: 4
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_feature_card_item_title:
+    type: string_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+hidden:
+  created: true
+  status: true

@@ -1,0 +1,53 @@
+@use '../vars' as *;
+
+
+.document-cards-block {
+    .container {
+        padding: 40px 0 80px;
+        gap: 20px;
+
+        h3 {
+            font-size: 42px;
+        }
+
+        *:not(.document-cards-wrap):not(.document-cards-wrap *) {
+            max-width: 842px;
+        }
+    }
+}
+
+.document-cards-wrap {
+    gap: 24px;
+    margin-top: 40px;
+}
+
+.document-item {
+    width: calc(25% - 18px);
+    padding: 20px;
+    border: 1px solid transparent;
+    border-bottom: 1px solid #000;
+    gap: 12px;
+    transition: all 0.3s ease-in-out;
+
+    h5 {
+        min-height: 86px;
+        font-weight: 300;
+        color: $color-background-tertiary;
+    }
+
+    .more-link {
+        font-size: 14px;
+        background-size: 14px;
+    }
+
+    &:hover {
+        border-color: #000;
+
+        .more-link {
+            // color: #00A9C3;
+            filter: invert(47%) sepia(72%) saturate(3764%) hue-rotate(159deg) brightness(101%) contrast(101%);
+    
+        }
+    }
+}
+

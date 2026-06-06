@@ -1,0 +1,172 @@
+uuid: 2615f46d-7e1c-498b-9053-01b0f071d909
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_feature_card_items
+    - paragraphs.paragraphs_type.feature_card_items
+    - paragraphs.paragraphs_type.feature_card_section
+  module:
+    - entity_reference_revisions
+id: paragraph.feature_card_section.field_feature_card_items
+field_name: field_feature_card_items
+entity_type: paragraph
+bundle: feature_card_section
+label: 'Feature card Items'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      feature_card_items: feature_card_items
+    negate: 0
+    target_bundles_drag_drop:
+      accordion:
+        weight: 49
+        enabled: false
+      accordion_reference:
+        weight: 50
+        enabled: false
+      accordion_section:
+        weight: 51
+        enabled: false
+      aco_fellows:
+        weight: 52
+        enabled: false
+      aco_programs:
+        weight: 53
+        enabled: false
+      award_recipients:
+        weight: 54
+        enabled: false
+      banner_paragraph_type:
+        weight: 55
+        enabled: false
+      block_quote_section:
+        weight: 56
+        enabled: false
+      card_items:
+        weight: 57
+        enabled: false
+      card_paragraph:
+        weight: 58
+        enabled: false
+      card_section:
+        weight: 59
+        enabled: false
+      card_slider:
+        weight: 60
+        enabled: false
+      clinical_testimonial_slider:
+        weight: 62
+        enabled: false
+      clinical_testimonials:
+        weight: 61
+        enabled: false
+      contact_listing_card:
+        weight: 63
+        enabled: false
+      content_block_pargraph:
+        weight: 64
+        enabled: false
+      cta_section:
+        weight: 65
+        enabled: false
+      description_section:
+        weight: 66
+        enabled: false
+      feature_card_items:
+        weight: 67
+        enabled: true
+      feature_card_section:
+        weight: 68
+        enabled: false
+      file_upload:
+        weight: 69
+        enabled: false
+      get_involved:
+        weight: 70
+        enabled: false
+      hear_from_optometrists:
+        weight: 71
+        enabled: false
+      icon_list:
+        weight: 72
+        enabled: false
+      image_block:
+        weight: 73
+        enabled: false
+      image_section:
+        weight: 74
+        enabled: false
+      life_members:
+        weight: 75
+        enabled: false
+      list_paragraph_type:
+        weight: 76
+        enabled: false
+      location:
+        weight: 77
+        enabled: false
+      members_name:
+        weight: 78
+        enabled: false
+      news_article_body:
+        weight: 79
+        enabled: false
+      nvri_history:
+        weight: 80
+        enabled: false
+      paragraph_section:
+        weight: 81
+        enabled: false
+      patient_stories:
+        weight: 82
+        enabled: false
+      pdf:
+        weight: 83
+        enabled: false
+      quick_links:
+        weight: 84
+        enabled: false
+      reports_and_policies:
+        weight: 85
+        enabled: false
+      researcher_section:
+        weight: 86
+        enabled: false
+      reviews_slider:
+        weight: 87
+        enabled: false
+      sign_up_section:
+        weight: 88
+        enabled: false
+      supported_by_section:
+        weight: 89
+        enabled: false
+      title_description:
+        weight: 90
+        enabled: false
+      title_links_block_paragraph:
+        weight: 91
+        enabled: false
+      video_section:
+        weight: 92
+        enabled: false
+      view_paragraph:
+        weight: 93
+        enabled: false
+      webform_paragraph:
+        weight: 94
+        enabled: false
+      webform_section:
+        weight: 95
+        enabled: false
+      yearly_award:
+        weight: 96
+        enabled: false
+field_type: entity_reference_revisions

@@ -1,0 +1,10 @@
+uuid: 4c44c3d3-54d0-4e77-b269-acceee1069e7
+langcode: en
+status: true
+dependencies: {  }
+id: title_description
+label: Title-Description
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

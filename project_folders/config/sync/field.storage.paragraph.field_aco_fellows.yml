@@ -1,0 +1,19 @@
+uuid: b05c83cc-92f8-467e-a89a-3952ee2e2666
+langcode: en
+status: true
+dependencies:
+  module:
+    - paragraphs
+    - text
+id: paragraph.field_aco_fellows
+field_name: field_aco_fellows
+entity_type: paragraph
+type: text_long
+settings: {  }
+module: text
+locked: false
+cardinality: -1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

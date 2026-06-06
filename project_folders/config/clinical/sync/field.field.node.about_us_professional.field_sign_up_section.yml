@@ -1,0 +1,55 @@
+uuid: a15b1177-d079-4da7-9f51-09692b3b51f5
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_sign_up_section
+    - node.type.about_us_professional
+    - paragraphs.paragraphs_type.sign_up_section
+  module:
+    - entity_reference_revisions
+id: node.about_us_professional.field_sign_up_section
+field_name: field_sign_up_section
+entity_type: node
+bundle: about_us_professional
+label: 'Sign up Section'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      sign_up_section: sign_up_section
+    negate: 0
+    target_bundles_drag_drop:
+      about_us_our_mission:
+        weight: 10
+        enabled: false
+      aco_programs:
+        weight: 11
+        enabled: false
+      banner_paragraph_type:
+        weight: 12
+        enabled: false
+      cta_section:
+        weight: 13
+        enabled: false
+      get_involved:
+        weight: 14
+        enabled: false
+      hear_from_optometrists:
+        weight: 15
+        enabled: false
+      our_mission_items:
+        weight: 16
+        enabled: false
+      paragraph_section:
+        weight: 17
+        enabled: false
+      sign_up_section:
+        weight: 18
+        enabled: true
+field_type: entity_reference_revisions
