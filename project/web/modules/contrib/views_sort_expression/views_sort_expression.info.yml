@@ -1,0 +1,12 @@
+name: Views Sort Expression
+type: module
+description: 'Allows you to define an expression of existing fields as a sorting element.'
+core_version_requirement: ^9 || ^10
+dependencies:
+  - drupal:views
+package: Views
+
+# Information added by Drupal.org packaging script on 2024-05-09
+version: '2.0.1'
+project: 'views_sort_expression'
+datestamp: 1715277491
